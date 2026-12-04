@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oil field — Zavod</title><link rel="stylesheet" href="../style.css?v=23c4e2dc"></head><body><header><h1><a href="../index.html" style="color:inherit;text-decoration:none">Zavod</a></h1><span class="sub">engineer's handbook</span><nav class="top"><a href="index.html">Home</a><a href="machines.html">Machines</a><a href="changes.html">What changed</a><a href="recipes.html">Recipes</a><a href="ores.html">Ores</a><a href="oil.html" class="on">Oil</a><a href="../pack/play.html">Download</a></nav><a class="lang" href="../oil.html">Русский</a></header><main><p class="lead">How to find oil, drill, produce, distill and upgrade it to gasoline — and what to take from a salt dome. Numbers come from the mod code.</p>
+<div class="view"><img class="cover" src="../img/oilfield_on.png" alt=""><div class="cap">The field: oil well with derrick → Shukhov column → HP reactor; in front — Frasch well → evaporator.</div></div>
+<h2>Flow chart</h2>
+<svg class="flow" viewBox="0 0 1220 634" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Oil field flow chart">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.h{fill:#c98a3a;font:bold 14px sans-serif;text-transform:uppercase;letter-spacing:.06em}.nm{fill:#d6d3cc;font:13px sans-serif;text-anchor:middle}.lb{fill:#8d8a84;font:12px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.6;opacity:.85}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#33363d}.pt{fill:#fff;font:13px sans-serif}a:hover .nm{fill:#c98a3a}</style>
+<text x="40" y="18" class="h">Survey</text>
+<text x="250" y="18" class="h">Extraction</text>
+<text x="500" y="18" class="h">Distillation</text>
+<text x="730" y="18" class="h">Upgrading</text>
+<text x="1050" y="18" class="h">Products</text>
+<path d="M120,80 C185,80 185,202 250,202" class="ln d" marker-end="url(#ad)"/>
+<path d="M120,240 C185,240 185,202 250,202" class="ln d" marker-end="url(#ad)"/>
+<path d="M120,400 C185,400 185,202 250,202" class="ln d" marker-end="url(#ad)"/>
+<path d="M120,400 C185,400 185,522 250,522" class="ln d" marker-end="url(#ad)"/>
+<path d="M354,202 C427,202 427,162 500,162" class="ln" marker-end="url(#ar)"/>
+<path d="M302,150 C302,54 502,54 1050,54" class="ln" marker-end="url(#ar)"/>
+<path d="M354,522 C702,522 702,502 1050,502" class="ln" marker-end="url(#ar)"/>
+<path d="M354,522 C427,522 427,552 500,552" class="ln" marker-end="url(#ar)"/>
+<path d="M604,552 C827,552 827,558 1050,558" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,54 1050,54" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,110 1050,110" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,166 1050,166" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,222 1050,222" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,278 1050,278" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C667,162 667,267 730,267" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C667,162 667,452 730,452" class="ln" marker-end="url(#ar)"/>
+<path d="M834,267 C942,267 942,110 1050,110" class="ln" marker-end="url(#ar)"/>
+<path d="M834,267 C942,267 942,446 1050,446" class="ln" marker-end="url(#ar)"/>
+<path d="M834,267 C942,267 942,502 1050,502" class="ln" marker-end="url(#ar)"/>
+<path d="M834,452 C942,452 942,334 1050,334" class="ln" marker-end="url(#ar)"/>
+<path d="M834,452 C942,452 942,390 1050,390" class="ln" marker-end="url(#ar)"/>
+<path d="M834,452 C942,452 942,110 1050,110" class="ln" marker-end="url(#ar)"/>
+<image href="../img/it_oil_seep.png" x="40" y="40" width="80" height="80" class="px"/>
+<text x="80" y="136" class="nm">Oil seep</text>
+<image href="../img/it_geo_kit.png" x="40" y="200" width="80" height="80" class="px"/>
+<text x="80" y="296" class="nm">Geologist&#x27;s kit</text>
+<image href="../img/it_seismograph.png" x="40" y="360" width="80" height="80" class="px"/>
+<text x="80" y="456" class="nm">Seismic station</text>
+<a href="oil_well.html"><image href="../img/mb_oil_well.png" x="250" y="150" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="302" y="270" class="nm">Oil Well</text></a>
+<a href="frasch_well.html"><image href="../img/frasch_well.png" x="250" y="470" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="302" y="590" class="nm">Frasch Well</text></a>
+<a href="oil_column.html"><image href="../img/mb_oil_column.png" x="500" y="110" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="552" y="230" class="nm">Shukhov Column</text></a>
+<a href="evaporator.html"><image href="../img/evaporator.png" x="500" y="500" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="552" y="620" class="nm">Evaporator</text></a>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="730" y="215" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="782" y="335" class="nm">HP Reactor</text></a>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="730" y="400" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="782" y="520" class="nm">Chemical Reactor</text></a>
+<g><rect x="1050" y="40" width="150" height="28" rx="3" class="pill"/><text x="1060" y="59" class="pt">petroleum gas</text></g>
+<g><rect x="1050" y="96" width="150" height="28" rx="3" class="pill"/><text x="1060" y="115" class="pt">gasoline</text></g>
+<g><rect x="1050" y="152" width="150" height="28" rx="3" class="pill"/><text x="1060" y="171" class="pt">kerosene</text></g>
+<g><rect x="1050" y="208" width="150" height="28" rx="3" class="pill"/><text x="1060" y="227" class="pt">diesel</text></g>
+<g><rect x="1050" y="264" width="150" height="28" rx="3" class="pill"/><text x="1060" y="283" class="pt">fuel oil</text></g>
+<g><rect x="1050" y="320" width="150" height="28" rx="3" class="pill"/><text x="1060" y="339" class="pt">lubricant</text></g>
+<g><rect x="1050" y="376" width="150" height="28" rx="3" class="pill"/><text x="1060" y="395" class="pt">bitumen</text></g>
+<g><rect x="1050" y="432" width="150" height="28" rx="3" class="pill"/><text x="1060" y="451" class="pt">petroleum coke</text></g>
+<g><rect x="1050" y="488" width="150" height="28" rx="3" class="pill"/><text x="1060" y="507" class="pt">sulfur</text></g>
+<g><rect x="1050" y="544" width="150" height="28" rx="3" class="pill"/><text x="1060" y="563" class="pt">salt</text></g>
+<text x="185" y="136" class="lb">shallow and rich</text>
+<text x="185" y="216" class="lb">signs of oil</text>
+<text x="185" y="296" class="lb">trap, depth</text>
+<text x="185" y="456" class="lb">salt dome</text>
+<text x="427" y="177" class="lb">oil, up to 10 mB/t</text>
+<text x="452" y="49" class="lb">associated gas</text>
+<text x="702" y="507" class="lb">steam → 4 sulfur</text>
+<text x="427" y="532" class="lb">water → brine</text>
+<text x="827" y="550" class="lb">steam</text>
+<text x="948" y="58" class="lb">120</text>
+<text x="948" y="109" class="lb">800</text>
+<text x="948" y="160" class="lb">480</text>
+<text x="948" y="211" class="lb">1000</text>
+<text x="948" y="263" class="lb">1600</text>
+<text x="676" y="225" class="lb">fuel oil</text>
+<text x="662" y="280" class="lb">fuel oil, diesel</text>
+<text x="942" y="183" class="lb">+H₂ → 600</text>
+<text x="933" y="338" class="lb">cracking → coke</text>
+<text x="996" y="472" class="lb">2 sulfur</text>
+<text x="1007" y="336" class="lb">300</text>
+<text x="1007" y="388" class="lb">×2</text>
+<text x="907" y="373" class="lb">Houdry 700</text>
+</svg>
+<p class="dim">Dashed — survey, solid — fluids and products; numbers at the column are mB per batch. Click a machine for its page.</p>
+<div class="steps">
+<h3>1. Find it</h3><p>Oil sits in <b>traps</b> — one per 64×64-block district, 25 % of districts have one. 60 % of traps hold oil, the rest water: you drill and it is dry. There are no oil blocks in the world — the reserve is a number in the save.</p><p><b>Oil seeps</b> (black puddles) mark a shallow (down to 600 m) and rich (2000+ buckets) deposit. Found a seep — drill next to it.</p><p><b>Geologist's kit</b>: click stone for “signs of oil” in 4 grades, hot-and-cold. Leads you to an oil district.</p><p><b>Seismic station</b> (1 TNT per shot): is there a trap underfoot and its top depth ±25 m; traps around in a 320×320 square — distance, direction, depth. It sees a <b>salt dome</b>. It does not know oil from water. An empty map in the inventory turns into a map with a cross.</p>
+<h3>2. Drill</h3><p><a href="oil_well.html">Oil Well</a> anywhere in the district, a drilling derrick stack of 4+ blocks above it. Slot: well casing, one per 20 m step. A step is 200 ticks, 250 mB of water (drilling mud) and a 6 hp shaft or 400 mB of steam.</p><p>The reservoir top is 150–1500 m. The deepest takes 75 casings and about 12 minutes. At the top oil flows or it is “dry” (water in the trap). No trap — dry at the depth limit.</p>
+<h3>3. Produce</h3><p>A deposit holds 500–5000 buckets, 10 % are giants ×4. Above 50 % pressure a <b>gusher</b> flows with no drive: up to 10 mB/t at full pressure, 200 mB per 20-tick batch. Below it — the <b>pump jack</b>: a 4 hp shaft or 400 mB of steam per 100-tick batch, 600 mB at the threshold, then falling with pressure.</p><p>Gas comes with the oil: associated — 100 mB per 1000 oil, 40 % of deposits have a gas cap — 1000. Gas tank full — it is flared. Pipe it to a gas turbine or a tank.</p><p>The derrick can go after drilling: the gusher and the pump do not need it.</p>
+<h3>4. Dome: sulfur and salt</h3><p>40 % of traps are <b>salt domes</b>. Each holds salt for 20–80k buckets of brine; 60 % of oil-bearing domes also have a <b>sulfur cap</b>: 500–3000 sulfur. A dry dome has no sulfur — oil makes it out of the anhydrite above the salt.</p><p><a href="frasch_well.html">Frasch Well</a> over the dome: 1000 mB steam → 4 sulfur in 10 s (sulfur blocks below the well first, then the cap). No steam or no sulfur — 1000 mB water → 1000 mB brine in 5 s, no drive. Brine is sea water: <a href="salt_pan.html">salt pan</a> or <a href="evaporator.html">evaporator</a>, salt with no sea.</p><p>Oil, sulfur and salt of a dome are three separate reserves and do not interfere. Waila on the well shows what is left.</p>
+<h3>5. Distill</h3><p><a href="oil_column.html">Shukhov Column</a> is a 2×2 tower: the still at the bottom and 4 layers of sections (assembly — on its page). A batch: 4000 mB oil + 2000 mB steam in 100 ticks → gas 120, gasoline 800, kerosene 480, diesel 1000, fuel oil 1600. Pipe each cut from its own layer, fuel oil — from the still.</p><p>The column takes 40 mB/t — one handles 4 gushers at full pressure. One fluid per pipe at a time: a separate line for each cut.</p>
+<h3>6. Upgrade</h3><p>Fuel oil is the biggest cut — upgrade it in the <a href="hp_reactor.html">high-pressure reactor</a> and <a href="chem_reactor.html">chemical reactor</a>: hydrotreating with hydrogen and cracking give gasoline, vacuum distillation gives lubricant and bitumen. Diesel with clay — Houdry cracking to gasoline. Hydrogen comes from the same gas by steam reforming. Exact recipes — in the reference below.</p>
+</div>
+<details><summary>Reference: all numbers, upgrading recipes, who uses what</summary><h3>Numbers</h3><table><tr><th>Deposit district</th><td>64×64</td></tr><tr><th>Trap / oil in a trap</th><td>25 % / 60 %</td></tr><tr><th>Reserve, buckets</th><td>500–5000 (10 % ×4)</td></tr><tr><th>Reservoir top, m</th><td>150–1500</td></tr><tr><th>Drilling step</th><td>20 m, 200 t, 250 mB water, 6 hp / 400 mB steam</td></tr><tr><th>Gusher</th><td>&gt; 50 %, 10 mB/t</td></tr><tr><th>Pump jack</th><td>600 mB / 100 t, 4 hp / 400 mB steam</td></tr><tr><th>Gas per 1000 oil</th><td>100 (cap 40 %: 1000)</td></tr><tr><th>Dome / sulfur in oil dome</th><td>40 % / 60 %</td></tr><tr><th>Dome salt, buckets of brine</th><td>20000–80000</td></tr><tr><th>Sulfur cap, pcs</th><td>500–3000</td></tr><tr><th>Column batch</th><td>4000 mB oil + 2000 mB steam / 100 t</td></tr></table>
+<h3>Upgrading in reactors</h3><table class="ores"><tr><th>In</th><th>Out</th><th>Where</th></tr><tr><td>fuel oil 1000 mB + hydrogen 500 mB + steam 250 mB</td><td>gasoline 600 mB + sulfur ×2</td><td>high-pressure reactor only</td></tr><tr><td>petroleum gas 500 mB + water 500 mB + steam 250 mB</td><td>hydrogen 1000 mB</td><td>high-pressure reactor only, iron — catalyst</td></tr><tr><td>fuel oil 1000 mB + steam 250 mB</td><td>gasoline 400 mB + petroleum coke ×1</td><td>high-pressure reactor only</td></tr><tr><td>fuel oil 1000 mB + steam 500 mB</td><td>lubricant 300 mB + bitumen ×2</td><td>chemical or high-pressure reactor</td></tr><tr><td>diesel 1000 mB + clay ×1 + steam 250 mB</td><td>gasoline 700 mB</td><td>chemical or high-pressure reactor</td></tr></table>
+<h3>Who uses it</h3><table class="ores"><tr><th>Product</th><th>Where to</th></tr><tr><td><b>petroleum gas</b></td><td><a href="gas_turbine.html">gas turbine</a>, <a href="gas_furnace.html">gas furnace</a>, <a href="hp_reactor.html">hydrogen by steam reforming, cumene phenol</a>, Railcraft boilers</td></tr><tr><td><b>gasoline</b></td><td>BuildCraft combustion engine — gasoline only, <a href="chem_reactor.html">toluene (TNT)</a></td></tr><tr><td><b>kerosene</b></td><td><a href="launch_vehicle.html">rocket fuel</a>, <a href="gas_turbine.html">gas turbine</a>, Railcraft boilers</td></tr><tr><td><b>diesel</b></td><td><a href="diesel.html">diesel engine</a>, <a href="chem_reactor.html">Houdry cracking to gasoline</a>, Railcraft boilers</td></tr><tr><td><b>fuel oil</b></td><td><a href="hp_reactor.html">hydrotreating and cracking to gasoline</a>, <a href="chem_reactor.html">vacuum distillation: lubricant + bitumen</a>, <a href="diesel.html">diesel engine — 60 % power</a>, Railcraft boilers</td></tr><tr><td><b>lubricant</b></td><td><a href="turbine.html">turbine gearbox</a></td></tr><tr><td><b>bitumen</b></td><td>IC2 cable insulation, graphite carbon blank</td></tr><tr><td><b>petroleum coke</b></td><td><a href="aluminum_cell.html">electrolysis cell anode, graphite</a></td></tr><tr><td><b>sulfur</b></td><td><a href="lead_chamber.html">sulfuric acid in the lead chamber</a>, <a href="contact_apparatus.html">sulfuric acid by the contact process</a>, <a href="autoclave.html">rubber vulcanization</a></td></tr><tr><td><b>salt</b></td><td><a href="retort.html">retort</a></td></tr></table>
+<p class="dim">Config — [oil] in config/zavod.cfg. Do not change domes (domePct, sulfurPct) mid-world: they reshuffle and the leftovers of tapped domes go wrong.</p></details></main><footer>Generated by tools/guide.py from the mod sources. Recipes are in NEI.</footer></body></html>

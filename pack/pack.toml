@@ -1,0 +1,13 @@
+name = "Zavod"
+author = "zavod"
+version = "1.57.62"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4f8b3b4c3d687f323f96ee33e8c0457ec647c278e9c698ac8fb8ead5284da0c0"
+
+[versions]
+minecraft = "1.7.10"
+forge = "10.13.4.1614"
