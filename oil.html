@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Нефтепромысел — Zavod</title><link rel="stylesheet" href="style.css?v=23c4e2dc"></head><body><header><h1><a href="index.html" style="color:inherit;text-decoration:none">Zavod</a></h1><span class="sub">справочник инженера</span><nav class="top"><a href="index.html">Главная</a><a href="machines.html">Машины</a><a href="changes.html">Что изменено</a><a href="recipes.html">Рецепты</a><a href="ores.html">Руды</a><a href="oil.html" class="on">Нефть</a><a href="pack/play.html">Скачать</a></nav><a class="lang" href="en/oil.html">English</a></header><main><p class="lead">Как найти нефть, пробурить, качать, перегнать и довести до бензина — и что брать из соляного купола. Числа — из кода мода.</p>
+<div class="view"><img class="cover" src="img/oilfield_on.png" alt=""><div class="cap">Промысел: скважина с вышкой → колонна Шухова → реактор ВД; впереди скважина Фраша → выпарной аппарат.</div></div>
+<h2>Схема</h2>
+<svg class="flow" viewBox="0 0 1220 634" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема нефтепромысла">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.h{fill:#c98a3a;font:bold 14px sans-serif;text-transform:uppercase;letter-spacing:.06em}.nm{fill:#d6d3cc;font:13px sans-serif;text-anchor:middle}.lb{fill:#8d8a84;font:12px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.6;opacity:.85}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#33363d}.pt{fill:#fff;font:13px sans-serif}a:hover .nm{fill:#c98a3a}</style>
+<text x="40" y="18" class="h">Разведка</text>
+<text x="250" y="18" class="h">Добыча</text>
+<text x="500" y="18" class="h">Перегонка</text>
+<text x="730" y="18" class="h">Доводка</text>
+<text x="1050" y="18" class="h">Продукты</text>
+<path d="M120,80 C185,80 185,202 250,202" class="ln d" marker-end="url(#ad)"/>
+<path d="M120,240 C185,240 185,202 250,202" class="ln d" marker-end="url(#ad)"/>
+<path d="M120,400 C185,400 185,202 250,202" class="ln d" marker-end="url(#ad)"/>
+<path d="M120,400 C185,400 185,522 250,522" class="ln d" marker-end="url(#ad)"/>
+<path d="M354,202 C427,202 427,162 500,162" class="ln" marker-end="url(#ar)"/>
+<path d="M302,150 C302,54 502,54 1050,54" class="ln" marker-end="url(#ar)"/>
+<path d="M354,522 C702,522 702,502 1050,502" class="ln" marker-end="url(#ar)"/>
+<path d="M354,522 C427,522 427,552 500,552" class="ln" marker-end="url(#ar)"/>
+<path d="M604,552 C827,552 827,558 1050,558" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,54 1050,54" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,110 1050,110" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,166 1050,166" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,222 1050,222" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C827,162 827,278 1050,278" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C667,162 667,267 730,267" class="ln" marker-end="url(#ar)"/>
+<path d="M604,162 C667,162 667,452 730,452" class="ln" marker-end="url(#ar)"/>
+<path d="M834,267 C942,267 942,110 1050,110" class="ln" marker-end="url(#ar)"/>
+<path d="M834,267 C942,267 942,446 1050,446" class="ln" marker-end="url(#ar)"/>
+<path d="M834,267 C942,267 942,502 1050,502" class="ln" marker-end="url(#ar)"/>
+<path d="M834,452 C942,452 942,334 1050,334" class="ln" marker-end="url(#ar)"/>
+<path d="M834,452 C942,452 942,390 1050,390" class="ln" marker-end="url(#ar)"/>
+<path d="M834,452 C942,452 942,110 1050,110" class="ln" marker-end="url(#ar)"/>
+<image href="img/it_oil_seep.png" x="40" y="40" width="80" height="80" class="px"/>
+<text x="80" y="136" class="nm">Кир</text>
+<image href="img/it_geo_kit.png" x="40" y="200" width="80" height="80" class="px"/>
+<text x="80" y="296" class="nm">Набор геолога</text>
+<image href="img/it_seismograph.png" x="40" y="360" width="80" height="80" class="px"/>
+<text x="80" y="456" class="nm">Сейсмостанция</text>
+<a href="oil_well.html"><image href="img/mb_oil_well.png" x="250" y="150" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="302" y="270" class="nm">Нефтяная скважина</text></a>
+<a href="frasch_well.html"><image href="img/frasch_well.png" x="250" y="470" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="302" y="590" class="nm">Скважина Фраша</text></a>
+<a href="oil_column.html"><image href="img/mb_oil_column.png" x="500" y="110" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="552" y="230" class="nm">Колонна Шухова</text></a>
+<a href="evaporator.html"><image href="img/evaporator.png" x="500" y="500" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="552" y="620" class="nm">Выпарной аппарат</text></a>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="730" y="215" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="782" y="335" class="nm">Реактор ВД</text></a>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="730" y="400" width="104" height="104" preserveAspectRatio="xMidYMid meet" class="px"/><text x="782" y="520" class="nm">Химреактор</text></a>
+<g><rect x="1050" y="40" width="150" height="28" rx="3" class="pill"/><text x="1060" y="59" class="pt">нефтяной газ</text></g>
+<g><rect x="1050" y="96" width="150" height="28" rx="3" class="pill"/><text x="1060" y="115" class="pt">бензин</text></g>
+<g><rect x="1050" y="152" width="150" height="28" rx="3" class="pill"/><text x="1060" y="171" class="pt">керосин</text></g>
+<g><rect x="1050" y="208" width="150" height="28" rx="3" class="pill"/><text x="1060" y="227" class="pt">солярка</text></g>
+<g><rect x="1050" y="264" width="150" height="28" rx="3" class="pill"/><text x="1060" y="283" class="pt">мазут</text></g>
+<g><rect x="1050" y="320" width="150" height="28" rx="3" class="pill"/><text x="1060" y="339" class="pt">смазочное масло</text></g>
+<g><rect x="1050" y="376" width="150" height="28" rx="3" class="pill"/><text x="1060" y="395" class="pt">битум</text></g>
+<g><rect x="1050" y="432" width="150" height="28" rx="3" class="pill"/><text x="1060" y="451" class="pt">нефтекокс</text></g>
+<g><rect x="1050" y="488" width="150" height="28" rx="3" class="pill"/><text x="1060" y="507" class="pt">сера</text></g>
+<g><rect x="1050" y="544" width="150" height="28" rx="3" class="pill"/><text x="1060" y="563" class="pt">соль</text></g>
+<text x="185" y="136" class="lb">мелкая и богатая</text>
+<text x="185" y="216" class="lb">признаки нефти</text>
+<text x="185" y="296" class="lb">ловушка, глубина</text>
+<text x="185" y="456" class="lb">соляной купол</text>
+<text x="427" y="177" class="lb">нефть, до 10 mB/т</text>
+<text x="452" y="49" class="lb">попутный газ</text>
+<text x="702" y="507" class="lb">пар → 4 серы</text>
+<text x="427" y="532" class="lb">вода → рассол</text>
+<text x="827" y="550" class="lb">пар</text>
+<text x="948" y="58" class="lb">120</text>
+<text x="948" y="109" class="lb">800</text>
+<text x="948" y="160" class="lb">480</text>
+<text x="948" y="211" class="lb">1000</text>
+<text x="948" y="263" class="lb">1600</text>
+<text x="676" y="225" class="lb">мазут</text>
+<text x="662" y="280" class="lb">мазут, солярка</text>
+<text x="942" y="183" class="lb">+H₂ → 600</text>
+<text x="933" y="338" class="lb">крекинг → кокс</text>
+<text x="996" y="472" class="lb">2 серы</text>
+<text x="1007" y="336" class="lb">300</text>
+<text x="1007" y="388" class="lb">×2</text>
+<text x="907" y="373" class="lb">Гудри 700</text>
+</svg>
+<p class="dim">Пунктир — разведка, сплошные — жидкости и продукты; числа у колонны — mB с партии. Клик по машине — её страница.</p>
+<div class="steps">
+<h3>1. Найти</h3><p>Нефть лежит в <b>ловушках</b> — по одной на район 64×64 блоков, ловушка есть у 25 % районов. Нефть — в 60 % ловушек, в остальных вода: бурил — пусто. Блоков нефти в мире нет, запас — цифра в сохранении.</p><p><b>Кир</b> на поверхности (чёрные лужи) — над мелкой (до 600 м) и богатой (от 2000 вёдер) залежью. Нашёл кир — бури рядом.</p><p><b>Набор геолога</b>: клик по камню — «признаки нефти» в 4 ступени, горячо-холодно. Ведёт к нефтеносному району.</p><p><b>Сейсмостанция</b> (1 TNT за выстрел): есть ли ловушка под ногами и глубина кровли ±25 м; ловушки вокруг в квадрате 320×320 — расстояние, направление, глубина. Видит <b>соляной купол</b>. Нефть там или вода — не знает. Пустая карта в инвентаре — получишь карту с крестом.</p>
+<h3>2. Пробурить</h3><p><a href="oil_well.html">Нефтяная скважина</a> в любом месте района, над ней буровая вышка столбом от 4 блоков. В слот — обсадные трубы: одна на шаг 20 м. Шаг — 200 тиков, 250 mB воды (буровой раствор) и вал 6 л.с. или 400 mB пара.</p><p>Кровля пласта — 150–1500 м. До самой глубокой — 75 труб и около 12 минут. Дошёл до кровли — пошла нефть или «сухо» (в ловушке вода). Без ловушки — сухо на предельной глубине.</p>
+<h3>3. Качать</h3><p>Запас залежи — 500–5000 вёдер, у 10 % — гиганты ×4. Пока давление выше 50 %, бьёт <b>фонтан</b> без привода: до 10 mB/т на полном давлении, 200 mB за партию 20 тиков. Ниже — <b>качалка</b>: вал 4 л.с. или 400 mB пара на партию 100 тиков, 600 mB на пороге, дальше дебит падает вместе с давлением.</p><p>Газ идёт вместе с нефтью: попутный — 100 mB на 1000 нефти, у 40 % залежей газовая шапка — 1000. Бак газа полон — газ уходит на факел. Выведи трубу на газовую турбину или в бак.</p><p>Вышку после бурения можно снять: фонтану и качалке она не нужна.</p>
+<h3>4. Купол: сера и соль</h3><p>40 % ловушек — <b>соляные купола</b>. В каждом — соль на 20–80 тыс. вёдер рассола; у 60 % нефтяных куполов ещё и <b>серная шапка</b>: 500–3000 серы. У сухого купола серы нет — её делает нефть из ангидрита над солью.</p><p><a href="frasch_well.html">Скважина Фраша</a> над куполом: пар 1000 mB → 4 серы за 10 с (сперва блоки серы под скважиной, потом шапка). Нет пара или серы — вода 1000 mB → 1000 mB рассола за 5 с, без привода. Рассол = морская вода: <a href="salt_pan.html">солеварня</a> или <a href="evaporator.html">выпарной аппарат</a>, соль без моря.</p><p>Нефть, сера и соль купола — три разных запаса, друг другу не мешают. Остатки видно в Waila скважины.</p>
+<h3>5. Перегнать</h3><p><a href="oil_column.html">Колонна Шухова</a> — башня 2×2: куб внизу и 4 слоя секций (сборка — на её странице). Партия: 4000 mB нефти + 2000 mB пара за 100 тиков → газ 120, бензин 800, керосин 480, солярка 1000, мазут 1600. Каждую фракцию — трубой со своего слоя, мазут — с куба.</p><p>Колонна берёт 40 mB/т — одна переварит 4 фонтана на полном давлении. Одна жидкость в трубе за раз: на каждую фракцию своя линия.</p>
+<h3>6. Довести</h3><p>Мазута больше всего — его доводят в <a href="hp_reactor.html">реакторе ВД</a> и <a href="chem_reactor.html">химреакторе</a>: гидроочистка с водородом и крекинг дают бензин, вакуумная перегонка — смазку и битум. Солярка с глиной — крекинг Гудри в бензин. Водород — из того же газа паровой конверсией. Точные рецепты — в справочнике ниже.</p>
+</div>
+<details><summary>Справочник: все числа, рецепты доводки, кто что ест</summary><h3>Числа</h3><table><tr><th>Район залежи</th><td>64×64</td></tr><tr><th>Ловушка / нефть в ловушке</th><td>25 % / 60 %</td></tr><tr><th>Запас, вёдер</th><td>500–5000 (10 % ×4)</td></tr><tr><th>Кровля пласта, м</th><td>150–1500</td></tr><tr><th>Шаг бурения</th><td>20 м, 200 т, 250 mB воды, 6 л.с. / 400 mB пара</td></tr><tr><th>Фонтан</th><td>&gt; 50 %, 10 mB/т</td></tr><tr><th>Качалка</th><td>600 mB / 100 т, 4 л.с. / 400 mB пара</td></tr><tr><th>Газ на 1000 нефти</th><td>100 (шапка 40 %: 1000)</td></tr><tr><th>Купол / сера у нефтяного</th><td>40 % / 60 %</td></tr><tr><th>Соль купола, вёдер рассола</th><td>20000–80000</td></tr><tr><th>Серная шапка, шт.</th><td>500–3000</td></tr><tr><th>Колонна, партия</th><td>4000 mB нефти + 2000 mB пара / 100 т</td></tr></table>
+<h3>Доводка в реакторах</h3><table class="ores"><tr><th>Вход</th><th>Выход</th><th>Где</th></tr><tr><td>мазут 1000 mB + водород 500 mB + пар 250 mB</td><td>бензин 600 mB + сера ×2</td><td>только реактор ВД</td></tr><tr><td>нефтяной газ 500 mB + вода 500 mB + пар 250 mB</td><td>водород 1000 mB</td><td>только реактор ВД, железо — катализатор</td></tr><tr><td>мазут 1000 mB + пар 250 mB</td><td>бензин 400 mB + нефтекокс ×1</td><td>только реактор ВД</td></tr><tr><td>мазут 1000 mB + пар 500 mB</td><td>смазочное масло 300 mB + битум ×2</td><td>химреактор или ВД</td></tr><tr><td>солярка 1000 mB + глина ×1 + пар 250 mB</td><td>бензин 700 mB</td><td>химреактор или ВД</td></tr></table>
+<h3>Кто ест</h3><table class="ores"><tr><th>Продукт</th><th>Куда</th></tr><tr><td><b>нефтяной газ</b></td><td><a href="gas_turbine.html">газовая турбина</a>, <a href="gas_furnace.html">газовая печь</a>, <a href="hp_reactor.html">водород паровой конверсией, кумольный фенол</a>, котлы Railcraft</td></tr><tr><td><b>бензин</b></td><td>ДВС BuildCraft — только бензин, <a href="chem_reactor.html">толуол (тротил)</a></td></tr><tr><td><b>керосин</b></td><td><a href="launch_vehicle.html">топливо ракеты</a>, <a href="gas_turbine.html">газовая турбина</a>, котлы Railcraft</td></tr><tr><td><b>солярка</b></td><td><a href="diesel.html">дизель</a>, <a href="chem_reactor.html">крекинг Гудри в бензин</a>, котлы Railcraft</td></tr><tr><td><b>мазут</b></td><td><a href="hp_reactor.html">гидроочистка и крекинг в бензин</a>, <a href="chem_reactor.html">вакуумная перегонка: смазка + битум</a>, <a href="diesel.html">дизель — 60 % мощности</a>, котлы Railcraft</td></tr><tr><td><b>смазочное масло</b></td><td><a href="turbine.html">редуктор турбины</a></td></tr><tr><td><b>битум</b></td><td>изоляция кабеля IC2, угольная заготовка графита</td></tr><tr><td><b>нефтекокс</b></td><td><a href="aluminum_cell.html">анод электролизной ванны, графит</a></td></tr><tr><td><b>сера</b></td><td><a href="lead_chamber.html">серная кислота в свинцовой камере</a>, <a href="contact_apparatus.html">серная кислота контактным способом</a>, <a href="autoclave.html">вулканизация резины</a></td></tr><tr><td><b>соль</b></td><td><a href="retort.html">реторта</a></td></tr></table>
+<p class="dim">Конфиг — [oil] в config/zavod.cfg. Купола (domePct, sulfurPct) не меняй посреди мира: перетасуются, а остатки начатых куполов начнут врать.</p></details></main><footer>Генерирует tools/guide.py из docs/game, MACHINES.md, balance и lang мода. Рецепты — в NEI.</footer></body></html>
