@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chemistry — Zavod</title><link rel="stylesheet" href="../style.css?v=e3fba9a2"></head><body><header><h1><a href="../index.html" style="color:inherit;text-decoration:none">Zavod</a></h1><span class="sub">engineer's handbook</span><nav class="top"><a href="index.html">Home</a><a href="machines.html">Machines</a><a href="changes.html">What changed</a><a href="recipes.html">Recipes</a><a href="ores.html">Ores</a><a href="oil.html">Oil</a><a href="chem.html" class="on">Chemistry</a><a href="mods.html">Mods</a><a href="planner.html">Planner</a><a href="../pack/play.html">Download</a></nav><a class="lang" href="../chem.html">Русский</a></header><main><p class="lead">What is made from what and where — by process, from ash and saltpeter to uranium. Numbers come from the recipes in the mod code.</p>
+<p class="dim">A pill is a product, a picture is a machine (click for its page), a dashed box is the workbench, a furnace or a barrel. The number at an arrow is per batch, “/” — per variant of the pill. Under a machine — era, steam and water per batch. Blue dashes — a loop back. Steam, water and fuel are not drawn — they are the plant’s common lines.</p>
+<ul class="toc"><li><a href="#alkali">Alkalis, salt, lime</a></li><li><a href="#sulfur">Sulfur and sulfuric acid</a></li><li><a href="#nitrogen">Nitrogen: saltpeter, nitric acid, ammonia</a></li><li><a href="#wood">Wood chemistry</a></li><li><a href="#coke">Coal chemistry</a></li><li><a href="#petro">Petrochemistry</a></li><li><a href="#plastics">Plastics, varnish, rubber, building</a></li><li><a href="#explosives">Explosives</a></li><li><a href="#metals">Metals: flotation, leaching, refining</a></li><li><a href="#alu_u">Alumina and uranium</a></li><li><a href="#ferment">Fermentation, alcohol, gases</a></li></ul>
+<h2 id="alkali">Alkalis, salt, lime</h2>
+<p>The very start: ash, lye, potash, salt and lime — all on fire, no acids. Fireboxes give little ash: the ash pit burns straw, leaves and saplings for it. Potash goes to the saltpeter bed and optical glass, salt to the retort, lime to wood vinegar, the autoclave and concrete.</p>
+<svg class="flow" viewBox="0 0 1735 564" style="max-width:1735px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alkalis, salt, lime">
+<defs><marker id="aralkali" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adalkali" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M365,72 C436,72 436,72 507,72" class="ln" marker-end="url(#aralkali)"/>
+<path d="M591,72 C664,72 664,72 736,72" class="ln" marker-end="url(#aralkali)"/>
+<path d="M820,72 C880,72 880,253 940,253" class="ln" marker-end="url(#aralkali)"/>
+<path d="M823,376 C881,376 881,253 940,253" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1024,253 C1091,253 1091,310 1157,310" class="ln" marker-end="url(#aralkali)"/>
+<path d="M820,72 C880,72 880,367 940,367" class="ln" marker-end="url(#aralkali)"/>
+<path d="M823,376 C881,376 881,367 940,367" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1024,367 C1091,367 1091,310 1157,310" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1241,310 C1308,310 1308,292 1374,292" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1458,292 C1527,292 1527,349 1596,349" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1241,310 C1297,310 1297,406 1353,406" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1480,406 C1538,406 1538,349 1596,349" class="ln" marker-end="url(#aralkali)"/>
+<path d="M248,250 C354,250 354,186 461,186" class="ln" marker-end="url(#aralkali)"/>
+<path d="M638,186 C687,186 687,250 736,250" class="ln" marker-end="url(#aralkali)"/>
+<path d="M248,250 C367,250 367,315 486,315" class="ln" marker-end="url(#aralkali)"/>
+<path d="M613,315 C674,315 674,250 736,250" class="ln" marker-end="url(#aralkali)"/>
+<path d="M252,417 C363,417 363,417 474,417" class="ln" marker-end="url(#aralkali)"/>
+<path d="M624,417 C679,417 679,430 734,430" class="ln" marker-end="url(#aralkali)"/>
+<path d="M823,430 C871,430 871,469 919,469" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1046,469 C1094,469 1094,469 1142,469" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1257,469 C1315,469 1315,508 1374,508" class="ln" marker-end="url(#aralkali)"/>
+<path d="M823,376 C1098,376 1098,508 1374,508" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1458,508 C1517,508 1517,508 1576,508" class="ln" marker-end="url(#aralkali)"/>
+<rect x="24" y="52" width="341" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_straw.png" x="30" y="56" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_treeleaves.png" x="64" y="56" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_treesapling.png" x="98" y="56" width="32" height="32" class="px"/>
+<text x="248" y="76" class="pt">Straw / leaves / saplings / chaff</text>
+<a href="ash_pit.html"><image href="../img/ash_pit.png" x="517" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="549" y="118" class="nm">Ash Pit</text></a><text x="549" y="133" class="ut">era 1</text>
+<rect x="736" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_ash.png" x="742" y="56" width="32" height="32" class="px"/>
+<text x="798" y="76" class="pt">Ash</text>
+<rect x="734" y="356" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="740" y="360" width="32" height="32" class="px"/>
+<text x="798" y="380" class="pt">Water</text>
+<a href="leach_vat.html"><image href="../img/leach_vat.png" x="950" y="221" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="982" y="299" class="nm">Leach Vat</text></a><text x="982" y="314" class="ut">era 1</text>
+<rect x="1157" y="290" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_lye.png" x="1163" y="294" width="32" height="32" class="px"/>
+<text x="1219" y="314" class="pt">Lye</text>
+<a href="mixer.html"><image href="../img/mixer.png" x="950" y="335" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="982" y="413" class="nm">Mixer</text></a><text x="982" y="428" class="ut">era 2</text>
+<a href="salt_pan.html"><image href="../img/salt_pan.png" x="1384" y="260" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1416" y="338" class="nm">Salt Pan</text></a><text x="1416" y="353" class="ut">era 1</text>
+<rect x="1596" y="329" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_potash.png" x="1602" y="333" width="32" height="32" class="px"/>
+<text x="1663" y="353" class="pt">Potash</text>
+<a href="evaporator.html"><image href="../img/mb_evaporator.png" x="1384" y="374" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1416" y="452" class="nm">Evaporator</text></a><text x="1416" y="467" class="ut">era 2 · steam 250</text>
+<rect x="140" y="230" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_saltwater.png" x="146" y="234" width="32" height="32" class="px"/>
+<text x="214" y="254" class="pt">Seawater</text>
+<a href="salt_pan.html"><image href="../img/salt_pan.png" x="517" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="549" y="232" class="nm">Salt Pan</text></a><text x="549" y="247" class="nt">or fresh water by the sea</text><text x="549" y="262" class="ut">era 1 · steam 250</text>
+<rect x="736" y="230" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_salt.png" x="742" y="234" width="32" height="32" class="px"/>
+<text x="798" y="254" class="pt">Salt</text>
+<a href="evaporator.html"><image href="../img/mb_evaporator.png" x="517" y="283" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="549" y="361" class="nm">Evaporator</text></a><text x="549" y="376" class="ut">era 2 · steam 250</text>
+<rect x="137" y="397" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_limestone.png" x="143" y="401" width="32" height="32" class="px"/>
+<text x="214" y="421" class="pt">Limestone</text>
+<rect x="479" y="397" width="140" height="40" rx="4" class="hs"/><text x="549" y="422" class="ht">workbench + hammer</text>
+<rect x="734" y="410" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_chalk.png" x="740" y="414" width="32" height="32" class="px"/>
+<text x="798" y="434" class="pt">Chalk</text>
+<rect x="924" y="449" width="117" height="40" rx="4" class="hs"/><text x="982" y="474" class="ht">furnace</text><text x="982" y="503" class="nt">or limestone → ×2</text>
+<rect x="1142" y="449" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_quicklime.png" x="1148" y="453" width="32" height="32" class="px"/>
+<text x="1219" y="473" class="pt">Quicklime</text>
+<rect x="1379" y="488" width="74" height="40" rx="4" class="hs"/><text x="1416" y="513" class="ht">barrel</text>
+<rect x="1576" y="488" width="135" height="40" rx="3" class="pill"/>
+<image href="../img/ci_limemilk.png" x="1582" y="492" width="32" height="32" class="px"/>
+<text x="1663" y="512" class="pt">Milk of Lime</text>
+<text x="472" y="68" class="lb">×4 / ×8 / ×2</text>
+<text x="700" y="68" class="lb">×1</text>
+<text x="880" y="158" class="lb">×8</text>
+<text x="881" y="311" class="lb">1000 mB</text>
+<text x="1057" y="255" class="lb">1000 mB</text>
+<text x="880" y="215" class="lb">×1</text>
+<text x="881" y="368" class="lb">150 mB</text>
+<text x="1057" y="357" class="lb">150 mB</text>
+<text x="1341" y="290" class="lb">1000 mB</text>
+<text x="1492" y="294" class="lb">×2</text>
+<text x="1325" y="392" class="lb">1000 mB</text>
+<text x="1508" y="396" class="lb">×2</text>
+<text x="408" y="188" class="lb">1000 mB</text>
+<text x="662" y="188" class="lb">×1</text>
+<text x="427" y="304" class="lb">1000 mB</text>
+<text x="643" y="304" class="lb">×1</text>
+<text x="706" y="425" class="lb">×2</text>
+<text x="895" y="461" class="lb">×1</text>
+<text x="1118" y="465" class="lb">×1</text>
+<text x="1546" y="504" class="lb">250 mB</text>
+</svg>
+<h2 id="sulfur">Sulfur and sulfuric acid</h2>
+<p>Sulfuric acid is the hub of all chemistry: no retort acid, vitriol, fertilizer, alumina or uranium without it. Sulfur comes from ore, the Frasch well (see “Oil”) and as a by-product of coal gasification and fuel oil hydrotreating. The lead chamber eats saltpeter as a catalyst, the contact apparatus water and platinum — four times faster.</p>
+<svg class="flow" viewBox="0 0 1665 380" style="max-width:1665px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sulfur and sulfuric acid">
+<defs><marker id="arsulfur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adsulfur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M120,72 C180,72 180,72 240,72" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M122,126 C181,126 181,72 240,72" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M367,72 C440,72 440,72 513,72" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M367,72 C421,72 421,136 476,136" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M132,201 C180,201 180,201 228,201" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M132,255 C180,255 180,201 228,201" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M380,201 C448,201 448,244 516,244" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M380,201 C428,201 428,136 476,136" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M665,136 C713,136 713,282 761,282" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M628,298 C694,298 694,282 761,282" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M888,282 C956,282 956,225 1024,225" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M665,136 C713,136 713,168 761,168" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M661,190 C711,190 711,168 761,168" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M122,126 C441,126 441,168 761,168" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M888,168 C956,168 956,225 1024,225" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M1206,279 C1254,279 1254,234 1302,234" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M1165,225 C1233,225 1233,234 1302,234" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M1423,234 C1471,234 1471,234 1519,234" class="ln" marker-end="url(#arsulfur)"/>
+<rect x="36" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_coal.png" x="42" y="56" width="32" height="32" class="px"/>
+<text x="98" y="76" class="pt">Coal</text>
+<rect x="33" y="106" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="39" y="110" width="32" height="32" class="px"/>
+<text x="98" y="130" class="pt">Water</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="272" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="304" y="118" class="nm">Chemical Reactor</text></a><text x="304" y="133" class="nt">coal gasification</text><text x="304" y="148" class="ut">era 2 · steam 500</text>
+<rect x="513" y="52" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_syngas.png" x="519" y="56" width="32" height="32" class="px"/>
+<text x="590" y="76" class="pt">Water gas</text>
+<rect x="476" y="116" width="189" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsulfur.png" x="482" y="120" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_orepyrite.png" x="516" y="120" width="32" height="32" class="px"/>
+<text x="607" y="140" class="pt">Sulfur / pyrite</text>
+<rect x="24" y="181" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mazut.png" x="30" y="185" width="32" height="32" class="px"/>
+<text x="98" y="205" class="pt">Fuel oil</text>
+<rect x="24" y="235" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_hydrogen.png" x="30" y="239" width="32" height="32" class="px"/>
+<text x="98" y="259" class="pt">Hydrogen</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="272" y="169" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="304" y="247" class="nm">High-Pressure Reactor</text></a><text x="304" y="262" class="nt">hydrotreating</text><text x="304" y="277" class="ut">era 4 · steam 250</text>
+<rect x="516" y="224" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_fuel.png" x="522" y="228" width="32" height="32" class="px"/>
+<text x="590" y="248" class="pt">Gasoline</text>
+<rect x="513" y="278" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsaltpeter.png" x="519" y="282" width="32" height="32" class="px"/>
+<text x="590" y="302" class="pt">Saltpeter</text>
+<a href="lead_chamber.html"><image href="../img/mb_lead_chamber.png" x="792" y="250" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="824" y="328" class="nm">Lead Chamber</text></a><text x="824" y="343" class="ut">era 2 · steam 500</text>
+<rect x="1024" y="205" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_sulfuricacid.png" x="1030" y="209" width="32" height="32" class="px"/>
+<text x="1115" y="229" class="pt">Sulfuric Acid</text>
+<rect x="480" y="170" width="181" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_nuggetplatinum.png" x="486" y="174" width="32" height="32" class="px"/>
+<text x="590" y="194" class="pt">Platinum — catalyst</text>
+<a href="contact_apparatus.html"><image href="../img/mb_contact_apparatus.png" x="792" y="136" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="824" y="214" class="nm">Contact Apparatus</text></a><text x="824" y="229" class="ut">era 3 · steam 100</text>
+<rect x="984" y="259" width="222" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_phosphor.png" x="990" y="263" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_dyewhite.png" x="1024" y="263" width="32" height="32" class="px"/>
+<text x="1132" y="283" class="pt">Phosphor / bone meal</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1330" y="202" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1362" y="280" class="nm">Chemical Reactor</text></a><text x="1362" y="295" class="ut">era 2</text>
+<rect x="1519" y="214" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_fertilizercompound.png" x="1525" y="218" width="32" height="32" class="px"/>
+<text x="1600" y="238" class="pt">Fertilizer</text>
+<text x="149" y="68" class="lb">×4</text>
+<text x="181" y="95" class="lb">1000 mB</text>
+<text x="476" y="68" class="lb">96 mB</text>
+<text x="421" y="100" class="lb">×1</text>
+<text x="155" y="197" class="lb">1000 mB</text>
+<text x="155" y="245" class="lb">500 mB</text>
+<text x="482" y="235" class="lb">600 mB</text>
+<text x="428" y="164" class="lb">×2</text>
+<text x="713" y="205" class="lb">×1</text>
+<text x="660" y="292" class="lb">×1</text>
+<text x="921" y="272" class="lb">400 mB</text>
+<text x="713" y="148" class="lb">×1</text>
+<text x="685" y="184" class="lb">×1</text>
+<text x="441" y="143" class="lb">500 mB</text>
+<text x="921" y="170" class="lb">500 mB</text>
+<text x="1229" y="270" class="lb">×2 / ×4</text>
+<text x="1199" y="222" class="lb">500 mB</text>
+<text x="1495" y="230" class="lb">×4</text>
+</svg>
+<h2 id="nitrogen">Nitrogen: saltpeter, nitric acid, ammonia</h2>
+<p>Early nitrogen is only the saltpeter bed: organics with ash rot for a day. Nitric acid comes from saltpeter and sulfuric acid in the retort; some of it can go back into saltpeter through ash. Ammonia is first a coking by-product, in era 4 Haber, and Ostwald turns ammonia into nitric acid with no saltpeter.</p>
+<svg class="flow" viewBox="0 0 1721 677" style="max-width:1721px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nitrogen: saltpeter, nitric acid, ammonia">
+<defs><marker id="arnitrogen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adnitrogen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M220,88 C280,88 280,88 341,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M206,142 C273,142 273,88 341,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M166,250 C253,250 253,88 341,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M443,88 C520,88 520,88 597,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M712,88 C790,88 790,137 869,137" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M192,196 C530,196 530,137 869,137" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M965,137 C1027,137 1027,229 1089,229" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1195,435 C1254,435 1254,435 1313,435" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1217,229 C1265,229 1265,435 1313,435" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1440,435 C1500,671 654,671 654,108" class="ln d" marker-end="url(#adnitrogen)"/>
+<path d="M164,304 C254,304 254,231 344,231" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M192,196 C268,196 268,231 344,231" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M440,231 C505,231 505,231 570,231" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M164,358 C246,358 246,345 328,345" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M455,345 C529,345 529,409 603,409" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M176,474 C246,474 246,474 316,474" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M176,528 C246,528 246,474 316,474" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M199,582 C257,582 257,474 316,474" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M468,474 C535,474 535,409 603,409" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M705,409 C773,409 773,321 841,321" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M745,321 C793,321 793,321 841,321" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M166,250 C503,250 503,321 841,321" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M993,321 C1041,321 1041,229 1089,229" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1217,229 C1275,229 1275,207 1334,207" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M192,196 C763,196 763,207 1334,207" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1418,207 C1487,207 1487,207 1555,207" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1217,229 C1275,229 1275,321 1334,321" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M738,231 C1036,231 1036,321 1334,321" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1418,321 C1487,321 1487,321 1555,321" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M705,409 C1009,409 1009,549 1313,549" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1217,229 C1265,229 1265,549 1313,549" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1440,549 C1488,549 1488,549 1536,549" class="ln" marker-end="url(#arnitrogen)"/>
+<rect x="24" y="68" width="196" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_fertilizerbio.png" x="30" y="72" width="32" height="32" class="px"/>
+<image href="../img/ci_forestry_mulch.png" x="64" y="72" width="32" height="32" class="px"/>
+<image href="../img/ci_minecraft_rotten_flesh.png" x="98" y="72" width="32" height="32" class="px"/>
+<text x="176" y="92" class="pt">Organics ×4</text>
+<rect x="37" y="122" width="169" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_ash.png" x="43" y="126" width="32" height="32" class="px"/>
+<image href="../img/ci_zavod_potash.png" x="77" y="126" width="32" height="32" class="px"/>
+<text x="159" y="146" class="pt">Ash / potash</text>
+<rect x="77" y="230" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="83" y="234" width="32" height="32" class="px"/>
+<text x="142" y="254" class="pt">Water</text>
+<a href="saltpeter_bed.html"><image href="../img/saltpeter_bed.png" x="360" y="56" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="392" y="134" class="nm">Saltpeter Bed</text></a><text x="392" y="149" class="nt">one day</text><text x="392" y="164" class="ut">era 1</text>
+<rect x="597" y="68" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsaltpeter.png" x="603" y="72" width="32" height="32" class="px"/>
+<text x="674" y="92" class="pt">Saltpeter</text>
+<rect x="51" y="176" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_sulfuricacid.png" x="57" y="180" width="32" height="32" class="px"/>
+<text x="142" y="200" class="pt">Sulfuric Acid</text>
+<a href="retort.html"><image href="../img/retort.png" x="885" y="105" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="917" y="183" class="nm">Brick Retort</text></a><text x="917" y="198" class="ut">era 1</text>
+<rect x="1089" y="209" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitricacid.png" x="1095" y="213" width="32" height="32" class="px"/>
+<text x="1173" y="233" class="pt">Nitric Acid</text>
+<rect x="1111" y="415" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_ash.png" x="1117" y="419" width="32" height="32" class="px"/>
+<text x="1173" y="439" class="pt">Ash</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1344" y="403" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1376" y="481" class="nm">Chemical Reactor</text></a><text x="1376" y="496" class="ut">era 2 · steam 100</text>
+<rect x="80" y="284" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_salt.png" x="86" y="288" width="32" height="32" class="px"/>
+<text x="142" y="308" class="pt">Salt</text>
+<a href="retort.html"><image href="../img/retort.png" x="360" y="199" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="392" y="277" class="nm">Brick Retort</text></a><text x="392" y="292" class="ut">era 1</text>
+<rect x="570" y="211" width="168" height="40" rx="3" class="pill"/>
+<image href="../img/ci_hydrochloricacid.png" x="576" y="215" width="32" height="32" class="px"/>
+<text x="674" y="235" class="pt">Hydrochloric Acid</text>
+<rect x="80" y="338" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_coal.png" x="86" y="342" width="32" height="32" class="px"/>
+<text x="142" y="362" class="pt">Coal</text>
+<a href="coke_chamber.html"><image href="../img/mb_coke_chamber.png" x="360" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="392" y="391" class="nm">Coke Oven Battery</text></a><text x="392" y="406" class="nt">coking by-product</text><text x="392" y="421" class="ut">era 2</text>
+<rect x="603" y="389" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ammonia.png" x="609" y="393" width="32" height="32" class="px"/>
+<text x="674" y="413" class="pt">Ammonia</text>
+<rect x="68" y="454" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_hydrogen.png" x="74" y="458" width="32" height="32" class="px"/>
+<text x="142" y="478" class="pt">Hydrogen</text>
+<rect x="68" y="508" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitrogen.png" x="74" y="512" width="32" height="32" class="px"/>
+<text x="142" y="532" class="pt">Nitrogen</text>
+<rect x="44" y="562" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustiron.png" x="50" y="566" width="32" height="32" class="px"/>
+<text x="142" y="586" class="pt">Iron — catalyst</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="360" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="392" y="520" class="nm">High-Pressure Reactor</text></a><text x="392" y="535" class="nt">Haber</text><text x="392" y="550" class="ut">era 4 · steam 500</text>
+<rect x="564" y="301" width="181" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_nuggetplatinum.png" x="570" y="305" width="32" height="32" class="px"/>
+<text x="674" y="325" class="pt">Platinum — catalyst</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="885" y="289" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="917" y="367" class="nm">High-Pressure Reactor</text></a><text x="917" y="382" class="nt">Ostwald</text><text x="917" y="397" class="ut">era 4 · steam 250</text>
+<a href="mixer.html"><image href="../img/mixer.png" x="1344" y="175" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1376" y="253" class="nm">Mixer</text></a><text x="1376" y="268" class="ut">era 2</text>
+<rect x="1555" y="187" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mixedacid.png" x="1561" y="191" width="32" height="32" class="px"/>
+<text x="1636" y="211" class="pt">Mixed Acid</text>
+<a href="mixer.html"><image href="../img/mixer.png" x="1344" y="289" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1376" y="367" class="nm">Mixer</text></a><text x="1376" y="382" class="ut">era 2</text>
+<rect x="1555" y="301" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_aquaregia.png" x="1561" y="305" width="32" height="32" class="px"/>
+<text x="1636" y="325" class="pt">Aqua Regia</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1344" y="517" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1376" y="595" class="nm">Chemical Reactor</text></a><text x="1376" y="610" class="ut">era 2 · steam 100</text>
+<rect x="1536" y="529" width="161" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_ammonium_nitrate.png" x="1542" y="533" width="32" height="32" class="px"/>
+<text x="1636" y="553" class="pt">Ammonium Nitrate</text>
+<text x="250" y="84" class="lb">×4</text>
+<text x="239" y="132" class="lb">×1</text>
+<text x="253" y="165" class="lb">1000 mB</text>
+<text x="481" y="84" class="lb">×1</text>
+<text x="750" y="89" class="lb">×1</text>
+<text x="530" y="162" class="lb">500 mB</text>
+<text x="995" y="142" class="lb">350 mB</text>
+<text x="1224" y="431" class="lb">×1</text>
+<text x="1265" y="328" class="lb">750 mB</text>
+<text x="1381" y="542" class="lb">×1</text>
+<text x="208" y="292" class="lb">×1</text>
+<text x="268" y="209" class="lb">500 mB</text>
+<text x="538" y="227" class="lb">500 mB</text>
+<text x="287" y="342" class="lb">×128</text>
+<text x="492" y="347" class="lb">640 mB</text>
+<text x="210" y="470" class="lb">1500 mB</text>
+<text x="210" y="518" class="lb">500 mB</text>
+<text x="228" y="566" class="lb">×1</text>
+<text x="501" y="463" class="lb">1000 mB</text>
+<text x="773" y="361" class="lb">1000 mB</text>
+<text x="768" y="317" class="lb">×1</text>
+<text x="503" y="282" class="lb">250 mB</text>
+<text x="1016" y="307" class="lb">500 mB</text>
+<text x="1275" y="214" class="lb">500 mB</text>
+<text x="763" y="198" class="lb">500 mB</text>
+<text x="1521" y="203" class="lb">1000 mB</text>
+<text x="1275" y="271" class="lb">250 mB</text>
+<text x="886" y="236" class="lb">750 mB</text>
+<text x="1521" y="317" class="lb">1000 mB</text>
+<text x="1009" y="475" class="lb">500 mB</text>
+<text x="1265" y="385" class="lb">500 mB</text>
+<text x="1512" y="545" class="lb">×2</text>
+</svg>
+<h2 id="wood">Wood chemistry</h2>
+<p>The pyrolysis oven turns logs into charcoal, gas, creosote and wood vinegar — numbers below are per log. Wood vinegar gives methanol and calcium acetate, the acetate gives acetone (the chalk goes back round) or acetic acid. Methanol goes to formalin. Conifers give turpentine and rosin.</p>
+<svg class="flow" viewBox="0 0 1718 689" style="max-width:1718px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wood chemistry">
+<defs><marker id="arwood" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adwood" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M133,72 C194,72 194,72 255,72" class="ln" marker-end="url(#arwood)"/>
+<path d="M382,72 C476,72 476,72 571,72" class="ln" marker-end="url(#arwood)"/>
+<path d="M382,72 C476,72 476,126 571,126" class="ln" marker-end="url(#arwood)"/>
+<path d="M382,72 C466,72 466,180 551,180" class="ln" marker-end="url(#arwood)"/>
+<path d="M382,72 C461,72 461,234 541,234" class="ln" marker-end="url(#arwood)"/>
+<path d="M773,396 C821,396 821,297 869,297" class="ln" marker-end="url(#arwood)"/>
+<path d="M709,234 C789,234 789,297 869,297" class="ln" marker-end="url(#arwood)"/>
+<path d="M996,297 C1055,297 1055,297 1115,297" class="ln" marker-end="url(#arwood)"/>
+<path d="M996,297 C1044,297 1044,351 1092,351" class="ln" marker-end="url(#arwood)"/>
+<path d="M1247,351 C1295,351 1295,333 1343,333" class="ln" marker-end="url(#arwood)"/>
+<path d="M1470,333 C1524,333 1524,333 1579,333" class="ln" marker-end="url(#arwood)"/>
+<path d="M1470,333 C1530,683 625,683 625,416" class="ln d" marker-end="url(#adwood)"/>
+<path d="M1247,351 C1302,351 1302,447 1358,447" class="ln" marker-end="url(#arwood)"/>
+<path d="M1240,465 C1299,465 1299,447 1358,447" class="ln" marker-end="url(#arwood)"/>
+<path d="M1454,447 C1510,447 1510,447 1566,447" class="ln" marker-end="url(#arwood)"/>
+<path d="M1223,297 C1283,297 1283,561 1343,561" class="ln" marker-end="url(#arwood)"/>
+<path d="M1214,579 C1278,579 1278,561 1343,561" class="ln" marker-end="url(#arwood)"/>
+<path d="M1470,561 C1523,561 1523,561 1576,561" class="ln" marker-end="url(#arwood)"/>
+<path d="M159,201 C207,201 207,201 255,201" class="ln" marker-end="url(#arwood)"/>
+<path d="M382,201 C473,201 473,288 564,288" class="ln" marker-end="url(#arwood)"/>
+<path d="M382,201 C481,201 481,342 581,342" class="ln" marker-end="url(#arwood)"/>
+<path d="M686,288 C777,288 777,411 869,411" class="ln" marker-end="url(#arwood)"/>
+<path d="M689,450 C779,450 779,411 869,411" class="ln" marker-end="url(#arwood)"/>
+<path d="M996,411 C1057,411 1057,411 1118,411" class="ln" marker-end="url(#arwood)"/>
+<path d="M670,342 C771,342 771,525 872,525" class="ln" marker-end="url(#arwood)"/>
+<path d="M729,525 C800,525 800,525 872,525" class="ln" marker-end="url(#arwood)"/>
+<path d="M993,525 C1052,525 1052,525 1112,525" class="ln" marker-end="url(#arwood)"/>
+<rect x="49" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_logwood.png" x="55" y="56" width="32" height="32" class="px"/>
+<text x="111" y="76" class="pt">Logs</text>
+<a href="pyrolysis_oven.html"><image href="../img/mb_pyrolysis_oven.png" x="286" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="318" y="118" class="nm">Wood Distillation</text><text x="318" y="133" class="nm">Retort</text></a><text x="318" y="148" class="ut">era 2</text>
+<rect x="571" y="52" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_coal_1.png" x="577" y="56" width="32" height="32" class="px"/>
+<text x="645" y="76" class="pt">Charcoal</text>
+<rect x="571" y="106" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_woodgas.png" x="577" y="110" width="32" height="32" class="px"/>
+<text x="645" y="130" class="pt">Wood Gas</text>
+<rect x="551" y="160" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_creosote.png" x="557" y="164" width="32" height="32" class="px"/>
+<text x="645" y="184" class="pt">Creosote (tar)</text>
+<rect x="541" y="214" width="168" height="40" rx="3" class="pill"/>
+<image href="../img/ci_pyroligneous.png" x="547" y="218" width="32" height="32" class="px"/>
+<text x="645" y="238" class="pt">Pyroligneous Acid</text>
+<rect x="478" y="376" width="295" height="40" rx="3" class="pill"/>
+<image href="../img/ci_forestry_ash.png" x="484" y="380" width="32" height="32" class="px"/>
+<image href="../img/ci_zavod_chalk.png" x="518" y="380" width="32" height="32" class="px"/>
+<image href="../img/ci_limemilk.png" x="552" y="380" width="32" height="32" class="px"/>
+<text x="679" y="400" class="pt">Ash / chalk / milk of lime</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="900" y="265" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="932" y="343" class="nm">Chemical Reactor</text></a><text x="932" y="358" class="ut">era 2 · steam 250</text>
+<rect x="1115" y="277" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_methanol.png" x="1121" y="281" width="32" height="32" class="px"/>
+<text x="1189" y="301" class="pt">Methanol</text>
+<rect x="1092" y="331" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_calcium_acetate.png" x="1098" y="335" width="32" height="32" class="px"/>
+<text x="1189" y="355" class="pt">Calcium Acetate</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1374" y="301" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1406" y="379" class="nm">Chemical Reactor</text></a><text x="1406" y="394" class="ut">era 2 · steam 250</text>
+<rect x="1579" y="313" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_acetone.png" x="1585" y="317" width="32" height="32" class="px"/>
+<text x="1650" y="337" class="pt">Acetone</text>
+<rect x="1099" y="445" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_sulfuricacid.png" x="1105" y="449" width="32" height="32" class="px"/>
+<text x="1189" y="469" class="pt">Sulfuric Acid</text>
+<a href="retort.html"><image href="../img/retort.png" x="1374" y="415" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1406" y="493" class="nm">Brick Retort</text></a><text x="1406" y="508" class="ut">era 1</text>
+<rect x="1566" y="427" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_aceticacid.png" x="1572" y="431" width="32" height="32" class="px"/>
+<text x="1650" y="451" class="pt">Acetic Acid</text>
+<rect x="1125" y="559" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="1131" y="563" width="32" height="32" class="px"/>
+<text x="1189" y="583" class="pt">Water</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1374" y="529" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1406" y="607" class="nm">Chemical Reactor</text></a><text x="1406" y="622" class="ut">era 2 · steam 100</text>
+<rect x="1576" y="541" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_formaldehyde.png" x="1582" y="545" width="32" height="32" class="px"/>
+<text x="1650" y="565" class="pt">Formalin</text>
+<rect x="24" y="181" width="135" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_logconifer.png" x="30" y="185" width="32" height="32" class="px"/>
+<text x="111" y="205" class="pt">Conifer logs</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="286" y="169" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="318" y="247" class="nm">Chemical Reactor</text></a><text x="318" y="262" class="ut">era 2 · steam 250</text>
+<rect x="564" y="268" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_turpentine.png" x="570" y="272" width="32" height="32" class="px"/>
+<text x="645" y="292" class="pt">Turpentine</text>
+<rect x="581" y="322" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_rosin.png" x="587" y="326" width="32" height="32" class="px"/>
+<text x="645" y="346" class="pt">Rosin</text>
+<rect x="561" y="430" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitricacid.png" x="567" y="434" width="32" height="32" class="px"/>
+<text x="645" y="454" class="pt">Nitric Acid</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="900" y="379" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="932" y="457" class="nm">Chemical Reactor</text></a><text x="932" y="472" class="ut">era 2 · steam 250</text>
+<rect x="1118" y="391" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_camphor.png" x="1124" y="395" width="32" height="32" class="px"/>
+<text x="1189" y="415" class="pt">Camphor</text>
+<rect x="521" y="505" width="208" height="40" rx="3" class="pill"/>
+<image href="../img/ci_fuel.png" x="527" y="509" width="32" height="32" class="px"/>
+<image href="../img/ci_bioethanol.png" x="561" y="509" width="32" height="32" class="px"/>
+<text x="662" y="529" class="pt">Gasoline / ethanol</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="900" y="493" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="932" y="571" class="nm">Chemical Reactor</text></a><text x="932" y="586" class="ut">era 2</text>
+<rect x="1112" y="505" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2_itemharz.png" x="1118" y="509" width="32" height="32" class="px"/>
+<text x="1189" y="529" class="pt">IC2 resin</text>
+<text x="224" y="68" class="lb">×1</text>
+<text x="524" y="68" class="lb">×1</text>
+<text x="524" y="116" class="lb">40 mB</text>
+<text x="509" y="164" class="lb">20 mB</text>
+<text x="501" y="213" class="lb">100 mB</text>
+<text x="796" y="381" class="lb">×1 / 250 mB</text>
+<text x="749" y="236" class="lb">1000 mB</text>
+<text x="1085" y="293" class="lb">100 mB</text>
+<text x="1068" y="341" class="lb">×1</text>
+<text x="1319" y="330" class="lb">×2</text>
+<text x="1551" y="329" class="lb">250 mB</text>
+<text x="719" y="539" class="lb">×1</text>
+<text x="1302" y="395" class="lb">×1</text>
+<text x="1269" y="459" class="lb">500 mB</text>
+<text x="1538" y="443" class="lb">500 mB</text>
+<text x="1253" y="320" class="lb">500 mB</text>
+<text x="1245" y="573" class="lb">500 mB</text>
+<text x="1549" y="557" class="lb">1000 mB</text>
+<text x="231" y="197" class="lb">×4</text>
+<text x="519" y="274" class="lb">100 mB</text>
+<text x="531" y="323" class="lb">×1</text>
+<text x="731" y="296" class="lb">500 mB</text>
+<text x="734" y="441" class="lb">100 mB</text>
+<text x="1088" y="407" class="lb">×2</text>
+<text x="720" y="357" class="lb">×1</text>
+<text x="764" y="521" class="lb">500 mB / 1000 mB</text>
+<text x="1082" y="521" class="lb">×4 / ×3</text>
+</svg>
+<h2 id="coke">Coal chemistry</h2>
+<p>The coke battery gives everything at once: coke, coke oven gas, tar and ammonia. The Shukhov column splits the tar into naphthalene and pitch; tar with lye gives phenol. Coke gives water gas, the HP reactor turns it into hydrogen; coke with steam gives producer nitrogen for Haber.</p>
+<svg class="flow" viewBox="0 0 1583 616" style="max-width:1583px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coal chemistry">
+<defs><marker id="arcoke" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adcoke" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M108,72 C156,72 156,72 204,72" class="ln" marker-end="url(#arcoke)"/>
+<path d="M331,72 C395,72 395,72 459,72" class="ln" marker-end="url(#arcoke)"/>
+<path d="M331,72 C380,72 380,126 430,126" class="ln" marker-end="url(#arcoke)"/>
+<path d="M331,72 C379,72 379,180 427,180" class="ln" marker-end="url(#arcoke)"/>
+<path d="M331,72 C390,72 390,234 450,234" class="ln" marker-end="url(#arcoke)"/>
+<path d="M575,180 C627,180 627,201 680,201" class="ln" marker-end="url(#arcoke)"/>
+<path d="M813,201 C873,201 873,201 932,201" class="ln" marker-end="url(#arcoke)"/>
+<path d="M813,201 C868,201 868,255 922,255" class="ln" marker-end="url(#arcoke)"/>
+<path d="M575,180 C640,180 640,459 705,459" class="ln" marker-end="url(#arcoke)"/>
+<path d="M543,459 C624,459 624,459 705,459" class="ln" marker-end="url(#arcoke)"/>
+<path d="M789,459 C869,459 869,459 949,459" class="ln" marker-end="url(#arcoke)"/>
+<path d="M543,72 C613,72 613,345 683,345" class="ln" marker-end="url(#arcoke)"/>
+<path d="M545,359 C614,359 614,345 683,345" class="ln" marker-end="url(#arcoke)"/>
+<path d="M810,345 C874,345 874,345 939,345" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1054,345 C1112,345 1112,374 1170,374" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1074,399 C1122,399 1122,374 1170,374" class="ln" marker-end="url(#arcoke)"/>
+<path d="M545,359 C857,359 857,374 1170,374" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1322,374 C1378,374 1378,374 1434,374" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1054,345 C1119,345 1119,503 1185,503" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1060,513 C1123,513 1123,503 1185,503" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1306,503 C1362,503 1362,503 1418,503" class="ln" marker-end="url(#arcoke)"/>
+<path d="M543,72 C607,72 607,72 671,72" class="ln" marker-end="url(#arcoke)"/>
+<path d="M823,72 C882,72 882,72 942,72" class="ln" marker-end="url(#arcoke)"/>
+<rect x="24" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_coal.png" x="30" y="56" width="32" height="32" class="px"/>
+<text x="86" y="76" class="pt">Coal</text>
+<a href="coke_chamber.html"><image href="../img/mb_coke_chamber.png" x="235" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="267" y="118" class="nm">Coke Oven Battery</text></a><text x="267" y="133" class="ut">era 2</text>
+<rect x="459" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_railcraft_fuel_coke.png" x="465" y="56" width="32" height="32" class="px"/>
+<text x="521" y="76" class="pt">Coke</text>
+<rect x="430" y="106" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_cokegas.png" x="436" y="110" width="32" height="32" class="px"/>
+<text x="521" y="130" class="pt">Coke Oven Gas</text>
+<rect x="427" y="160" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_creosote.png" x="433" y="164" width="32" height="32" class="px"/>
+<text x="521" y="184" class="pt">Creosote (tar)</text>
+<rect x="450" y="214" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ammonia.png" x="456" y="218" width="32" height="32" class="px"/>
+<text x="521" y="238" class="pt">Ammonia</text>
+<a href="oil_column.html"><image href="../img/mb_oil_column.png" x="715" y="169" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="747" y="247" class="nm">Shukhov</text><text x="747" y="262" class="nm">Atmospheric Column</text></a><text x="747" y="277" class="nt">tar cuts</text><text x="747" y="292" class="ut">era 3 · steam 2000</text>
+<rect x="932" y="181" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_naphthalene.png" x="938" y="185" width="32" height="32" class="px"/>
+<text x="1016" y="205" class="pt">Naphthalene</text>
+<rect x="922" y="235" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_pitch.png" x="928" y="239" width="32" height="32" class="px"/>
+<text x="1016" y="259" class="pt">Coal Tar Pitch</text>
+<rect x="459" y="439" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_lye.png" x="465" y="443" width="32" height="32" class="px"/>
+<text x="521" y="463" class="pt">Lye</text>
+<a href="mixer.html"><image href="../img/mixer.png" x="715" y="427" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="747" y="505" class="nm">Mixer</text></a><text x="747" y="520" class="ut">era 2</text>
+<rect x="949" y="439" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_phenol.png" x="955" y="443" width="32" height="32" class="px"/>
+<text x="1016" y="463" class="pt">Phenol</text>
+<rect x="456" y="339" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="462" y="343" width="32" height="32" class="px"/>
+<text x="521" y="363" class="pt">Water</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="715" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="747" y="391" class="nm">Chemical Reactor</text></a><text x="747" y="406" class="ut">era 2 · steam 250</text>
+<rect x="939" y="325" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_syngas.png" x="945" y="329" width="32" height="32" class="px"/>
+<text x="1016" y="349" class="pt">Water gas</text>
+<rect x="919" y="379" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustiron.png" x="925" y="383" width="32" height="32" class="px"/>
+<text x="1016" y="403" class="pt">Iron — catalyst</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="1214" y="342" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1246" y="420" class="nm">High-Pressure Reactor</text></a><text x="1246" y="435" class="nt">water-gas shift</text><text x="1246" y="450" class="ut">era 4 · steam 250</text>
+<rect x="1434" y="354" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_hydrogen.png" x="1440" y="358" width="32" height="32" class="px"/>
+<text x="1508" y="378" class="pt">Hydrogen</text>
+<rect x="932" y="493" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustnickel.png" x="938" y="497" width="32" height="32" class="px"/>
+<text x="1016" y="517" class="pt">Nickel dust</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1214" y="471" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1246" y="549" class="nm">Chemical Reactor</text></a><text x="1246" y="564" class="nt">methanation</text><text x="1246" y="579" class="ut">era 2</text>
+<rect x="1418" y="483" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_naturalgas.png" x="1424" y="487" width="32" height="32" class="px"/>
+<text x="1508" y="507" class="pt">Petroleum Gas</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="715" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="747" y="118" class="nm">High-Pressure Reactor</text></a><text x="747" y="133" class="nt">producer gas</text><text x="747" y="148" class="ut">era 4 · steam 250</text>
+<rect x="942" y="52" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitrogen.png" x="948" y="56" width="32" height="32" class="px"/>
+<text x="1016" y="76" class="pt">Nitrogen</text>
+<text x="180" y="68" class="lb">×128</text>
+<text x="427" y="68" class="lb">×96</text>
+<text x="405" y="116" class="lb">12800 mB</text>
+<text x="403" y="164" class="lb">3200 mB</text>
+<text x="420" y="213" class="lb">640 mB</text>
+<text x="654" y="194" class="lb">4000 mB</text>
+<text x="902" y="197" class="lb">×8</text>
+<text x="895" y="245" class="lb">×8</text>
+<text x="640" y="315" class="lb">1000 mB</text>
+<text x="583" y="455" class="lb">500 mB</text>
+<text x="909" y="455" class="lb">500 mB</text>
+<text x="613" y="204" class="lb">×1</text>
+<text x="614" y="348" class="lb">250 mB</text>
+<text x="907" y="341" class="lb">32 mB</text>
+<text x="1112" y="355" class="lb">32 mB</text>
+<text x="1097" y="392" class="lb">×1</text>
+<text x="857" y="363" class="lb">250 mB</text>
+<text x="1406" y="370" class="lb">1000 mB</text>
+<text x="1119" y="420" class="lb">32 mB</text>
+<text x="1091" y="508" class="lb">×1</text>
+<text x="1390" y="499" class="lb">200 mB</text>
+<text x="639" y="68" class="lb">×1</text>
+<text x="912" y="68" class="lb">500 mB</text>
+</svg>
+<h2 id="petro">Petrochemistry</h2>
+<p>It starts on the <a href="oil.html">Oil</a> page: the Shukhov column gives gas, gasoline, kerosene, diesel and fuel oil. Here is what comes next: lubricant and bitumen, gasoline by cracking and hydrotreating, toluene for TNT, cumene phenol, hydrogen from gas and oil from coal by Bergius.</p>
+<svg class="flow" viewBox="0 0 2007 617" style="max-width:2007px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Petrochemistry">
+<defs><marker id="arpetro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adpetro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M148,169 C208,169 208,72 267,72" class="ln" marker-end="url(#arpetro)"/>
+<path d="M406,72 C457,72 457,72 509,72" class="ln" marker-end="url(#arpetro)"/>
+<path d="M406,72 C471,72 471,126 535,126" class="ln" marker-end="url(#arpetro)"/>
+<path d="M148,169 C204,169 204,201 261,201" class="ln" marker-end="url(#arpetro)"/>
+<path d="M413,201 C712,201 712,288 1011,288" class="ln" marker-end="url(#arpetro)"/>
+<path d="M413,201 C462,201 462,201 512,201" class="ln" marker-end="url(#arpetro)"/>
+<path d="M142,330 C207,330 207,330 273,330" class="ln" marker-end="url(#arpetro)"/>
+<path d="M136,384 C205,384 205,330 273,330" class="ln" marker-end="url(#arpetro)"/>
+<path d="M400,330 C706,330 706,288 1011,288" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1119,288 C1169,288 1169,270 1219,270" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1346,270 C1394,270 1394,270 1442,270" class="ln" marker-end="url(#arpetro)"/>
+<path d="M165,438 C213,438 213,459 261,459" class="ln" marker-end="url(#arpetro)"/>
+<path d="M158,492 C209,492 209,459 261,459" class="ln" marker-end="url(#arpetro)"/>
+<path d="M139,546 C200,546 200,459 261,459" class="ln" marker-end="url(#arpetro)"/>
+<path d="M413,459 C472,459 472,459 532,459" class="ln" marker-end="url(#arpetro)"/>
+<path d="M148,169 C454,169 454,234 760,234" class="ln" marker-end="url(#arpetro)"/>
+<path d="M640,459 C700,459 700,234 760,234" class="ln" marker-end="url(#arpetro)"/>
+<path d="M912,234 C961,234 961,288 1011,288" class="ln" marker-end="url(#arpetro)"/>
+<path d="M912,234 C965,234 965,234 1018,234" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1544,270 C1592,270 1592,220 1640,220" class="ln" marker-end="url(#arpetro)"/>
+<path d="M165,438 C902,438 902,220 1640,220" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1792,220 C1840,220 1840,220 1888,220" class="ln" marker-end="url(#arpetro)"/>
+<path d="M628,513 C694,513 694,487 760,487" class="ln" marker-end="url(#arpetro)"/>
+<path d="M640,459 C700,459 700,487 760,487" class="ln" marker-end="url(#arpetro)"/>
+<path d="M660,567 C710,567 710,487 760,487" class="ln" marker-end="url(#arpetro)"/>
+<path d="M912,487 C960,487 960,487 1008,487" class="ln" marker-end="url(#arpetro)"/>
+<rect x="40" y="149" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mazut.png" x="46" y="153" width="32" height="32" class="px"/>
+<text x="114" y="173" class="pt">Fuel oil</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="305" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="118" class="nm">Chemical Reactor</text></a><text x="337" y="133" class="nt">vacuum distillation</text><text x="337" y="148" class="ut">era 2 · steam 500</text>
+<rect x="509" y="52" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_lubricant.png" x="515" y="56" width="32" height="32" class="px"/>
+<text x="606" y="76" class="pt">Lubricating Oil</text>
+<rect x="535" y="106" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_bitumen.png" x="541" y="110" width="32" height="32" class="px"/>
+<text x="606" y="130" class="pt">Bitumen</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="305" y="169" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="247" class="nm">High-Pressure Reactor</text></a><text x="337" y="262" class="nt">cracking</text><text x="337" y="277" class="ut">era 4 · steam 250</text>
+<rect x="1011" y="268" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_fuel.png" x="1017" y="272" width="32" height="32" class="px"/>
+<text x="1085" y="292" class="pt">Gasoline</text>
+<rect x="512" y="181" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_petcoke.png" x="518" y="185" width="32" height="32" class="px"/>
+<text x="606" y="205" class="pt">Petroleum Coke</text>
+<rect x="47" y="310" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_diesel.png" x="53" y="314" width="32" height="32" class="px"/>
+<text x="114" y="334" class="pt">Diesel</text>
+<rect x="52" y="364" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_clay_ball.png" x="58" y="368" width="32" height="32" class="px"/>
+<text x="114" y="388" class="pt">Clay</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="305" y="298" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="376" class="nm">Chemical Reactor</text></a><text x="337" y="391" class="nt">Houdry</text><text x="337" y="406" class="ut">era 2 · steam 250</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1250" y="238" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1282" y="316" class="nm">Chemical Reactor</text></a><text x="1282" y="331" class="ut">era 2 · steam 250</text>
+<rect x="1442" y="250" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_toluene.png" x="1448" y="254" width="32" height="32" class="px"/>
+<text x="1513" y="274" class="pt">Toluene</text>
+<rect x="24" y="418" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_naturalgas.png" x="30" y="422" width="32" height="32" class="px"/>
+<text x="114" y="442" class="pt">Petroleum Gas</text>
+<rect x="30" y="472" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustnickel.png" x="36" y="476" width="32" height="32" class="px"/>
+<text x="114" y="496" class="pt">Nickel dust</text>
+<rect x="50" y="526" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="56" y="530" width="32" height="32" class="px"/>
+<text x="114" y="550" class="pt">Water</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="305" y="427" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="505" class="nm">High-Pressure Reactor</text></a><text x="337" y="520" class="nt">steam reforming</text><text x="337" y="535" class="ut">era 4 · steam 250</text>
+<rect x="532" y="439" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_hydrogen.png" x="538" y="443" width="32" height="32" class="px"/>
+<text x="606" y="463" class="pt">Hydrogen</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="804" y="202" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="836" y="280" class="nm">High-Pressure Reactor</text></a><text x="836" y="295" class="nt">hydrotreating</text><text x="836" y="310" class="ut">era 4 · steam 250</text>
+<rect x="1018" y="214" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsulfur.png" x="1024" y="218" width="32" height="32" class="px"/>
+<text x="1085" y="238" class="pt">Sulfur</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="1684" y="188" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1716" y="266" class="nm">High-Pressure Reactor</text></a><text x="1716" y="281" class="nt">cumene</text><text x="1716" y="296" class="ut">era 4 · steam 250</text>
+<rect x="1888" y="200" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_phenol.png" x="1894" y="204" width="32" height="32" class="px"/>
+<text x="1955" y="224" class="pt">Phenol</text>
+<rect x="544" y="493" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_coal.png" x="550" y="497" width="32" height="32" class="px"/>
+<text x="606" y="517" class="pt">Coal</text>
+<rect x="512" y="547" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_creosote.png" x="518" y="551" width="32" height="32" class="px"/>
+<text x="606" y="571" class="pt">Creosote (tar)</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="804" y="455" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="836" y="533" class="nm">High-Pressure Reactor</text></a><text x="836" y="548" class="nt">Bergius</text><text x="836" y="563" class="ut">era 4 · steam 500</text>
+<rect x="1008" y="467" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_oil.png" x="1014" y="471" width="32" height="32" class="px"/>
+<text x="1085" y="491" class="pt">Crude oil</text>
+<text x="237" y="78" class="lb">1000 mB</text>
+<text x="483" y="68" class="lb">300 mB</text>
+<text x="503" y="116" class="lb">×2</text>
+<text x="233" y="193" class="lb">1000 mB</text>
+<text x="712" y="240" class="lb">400 mB</text>
+<text x="487" y="197" class="lb">×1</text>
+<text x="174" y="326" class="lb">1000 mB</text>
+<text x="170" y="374" class="lb">×1</text>
+<text x="552" y="321" class="lb">700 mB</text>
+<text x="1194" y="267" class="lb">500 mB</text>
+<text x="1418" y="266" class="lb">250 mB</text>
+<text x="213" y="444" class="lb">500 mB</text>
+<text x="183" y="484" class="lb">×1</text>
+<text x="169" y="532" class="lb">500 mB</text>
+<text x="502" y="455" class="lb">1000 mB</text>
+<text x="454" y="197" class="lb">1000 mB</text>
+<text x="700" y="342" class="lb">500 mB</text>
+<text x="961" y="257" class="lb">600 mB</text>
+<text x="991" y="230" class="lb">×2</text>
+<text x="1567" y="260" class="lb">500 mB</text>
+<text x="902" y="325" class="lb">250 mB</text>
+<text x="1864" y="216" class="lb">250 mB</text>
+<text x="661" y="506" class="lb">×1</text>
+<text x="700" y="469" class="lb">1000 mB</text>
+<text x="685" y="554" class="lb">1000 mB</text>
+<text x="984" y="483" class="lb">100 mB</text>
+</svg>
+<h2 id="plastics">Plastics, varnish, rubber, building</h2>
+<p>Phenol with formalin is bakelite (circuit boards, casings, lining). Naphthalene with formalin and ethanol is alkyd varnish. The autoclave vulcanizes resin with sulfur (formalin speeds it up), treats ties with creosote or phenol and steams sand with lime into sand-lime brick and aerated concrete.</p>
+<svg class="flow" viewBox="0 0 730 1001" style="max-width:730px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plastics, varnish, rubber, building">
+<defs><marker id="arplastics" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adplastics" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M172,72 C247,72 247,72 322,72" class="ln" marker-end="url(#arplastics)"/>
+<path d="M179,186 C250,186 250,72 322,72" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,72 C510,72 510,72 571,72" class="ln" marker-end="url(#arplastics)"/>
+<path d="M189,240 C255,240 255,186 322,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M179,186 C250,186 250,186 322,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M176,294 C249,294 249,186 322,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,186 C502,186 502,186 555,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M182,364 C252,364 252,429 322,429" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,424 C247,424 247,429 322,429" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,429 C513,429 513,424 578,424" class="ln" marker-end="url(#arplastics)"/>
+<path d="M182,364 C252,364 252,300 322,300" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,424 C247,424 247,300 322,300" class="ln" marker-end="url(#arplastics)"/>
+<path d="M179,186 C250,186 250,300 322,300" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,300 C513,300 513,424 578,424" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,424 C247,424 247,543 322,543" class="ln" marker-end="url(#arplastics)"/>
+<path d="M179,543 C250,543 250,543 322,543" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,543 C513,543 513,424 578,424" class="ln" marker-end="url(#arplastics)"/>
+<path d="M186,672 C254,672 254,672 322,672" class="ln" marker-end="url(#arplastics)"/>
+<path d="M226,726 C274,726 274,672 322,672" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,672 C516,672 516,672 583,672" class="ln" marker-end="url(#arplastics)"/>
+<path d="M167,843 C244,843 244,786 322,786" class="ln" marker-end="url(#arplastics)"/>
+<path d="M182,897 C252,897 252,786 322,786" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,786 C498,786 498,786 548,786" class="ln" marker-end="url(#arplastics)"/>
+<path d="M167,843 C244,843 244,900 322,900" class="ln" marker-end="url(#arplastics)"/>
+<path d="M182,897 C252,897 252,900 322,900" class="ln" marker-end="url(#arplastics)"/>
+<path d="M179,951 C250,951 250,900 322,900" class="ln" marker-end="url(#arplastics)"/>
+<path d="M449,900 C497,900 497,900 545,900" class="ln" marker-end="url(#arplastics)"/>
+<rect x="77" y="52" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_phenol.png" x="83" y="56" width="32" height="32" class="px"/>
+<text x="145" y="76" class="pt">Phenol</text>
+<rect x="71" y="166" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_formaldehyde.png" x="77" y="170" width="32" height="32" class="px"/>
+<text x="145" y="190" class="pt">Formalin</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="353" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="118" class="nm">Chemical Reactor</text></a><text x="385" y="133" class="ut">era 2 · steam 250</text>
+<rect x="571" y="52" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_bakelite.png" x="577" y="56" width="32" height="32" class="px"/>
+<text x="645" y="76" class="pt">Bakelite</text>
+<rect x="61" y="220" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_naphthalene.png" x="67" y="224" width="32" height="32" class="px"/>
+<text x="145" y="244" class="pt">Naphthalene</text>
+<rect x="74" y="274" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_bioethanol.png" x="80" y="278" width="32" height="32" class="px"/>
+<text x="145" y="298" class="pt">Ethanol</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="353" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="232" class="nm">Chemical Reactor</text></a><text x="385" y="247" class="ut">era 2 · steam 250</text>
+<rect x="555" y="166" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_alkyd.png" x="561" y="170" width="32" height="32" class="px"/>
+<text x="645" y="190" class="pt">Alkyd Varnish</text>
+<rect x="67" y="344" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2_itemharz.png" x="73" y="348" width="32" height="32" class="px"/>
+<text x="145" y="368" class="pt">IC2 resin</text>
+<rect x="77" y="404" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsulfur.png" x="83" y="408" width="32" height="32" class="px"/>
+<text x="145" y="428" class="pt">Sulfur</text>
+<a href="autoclave.html"><image href="../img/mb_autoclave.png" x="353" y="397" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="475" class="nm">Steam Autoclave</text></a><text x="385" y="490" class="ut">era 2 · steam 250</text>
+<rect x="578" y="404" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2_itemrubber.png" x="584" y="408" width="32" height="32" class="px"/>
+<text x="645" y="428" class="pt">Rubber</text>
+<a href="autoclave.html"><image href="../img/mb_autoclave.png" x="353" y="268" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="346" class="nm">Steam Autoclave</text></a><text x="385" y="361" class="nt">accelerator</text><text x="385" y="376" class="ut">era 2 · steam 250</text>
+<rect x="71" y="523" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_seedoil.png" x="77" y="527" width="32" height="32" class="px"/>
+<text x="145" y="547" class="pt">Seed oil</text>
+<a href="autoclave.html"><image href="../img/mb_autoclave.png" x="353" y="511" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="589" class="nm">Steam Autoclave</text></a><text x="385" y="604" class="nt">factice</text><text x="385" y="619" class="ut">era 2 · steam 100</text>
+<rect x="64" y="652" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_slabwood.png" x="70" y="656" width="32" height="32" class="px"/>
+<text x="145" y="676" class="pt">Wood slabs</text>
+<rect x="24" y="706" width="202" height="40" rx="3" class="pill"/>
+<image href="../img/ci_creosote.png" x="30" y="710" width="32" height="32" class="px"/>
+<image href="../img/ci_phenol.png" x="64" y="710" width="32" height="32" class="px"/>
+<text x="162" y="730" class="pt">Creosote / phenol</text>
+<a href="autoclave.html"><image href="../img/mb_autoclave.png" x="353" y="640" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="718" class="nm">Steam Autoclave</text></a><text x="385" y="733" class="ut">era 2 · steam 250</text>
+<rect x="583" y="652" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_railcraft_part_tie.png" x="589" y="656" width="32" height="32" class="px"/>
+<text x="645" y="676" class="pt">Ties</text>
+<rect x="83" y="823" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_sand.png" x="89" y="827" width="32" height="32" class="px"/>
+<text x="145" y="847" class="pt">Sand</text>
+<rect x="67" y="877" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_quicklime.png" x="73" y="881" width="32" height="32" class="px"/>
+<text x="145" y="901" class="pt">Quicklime</text>
+<a href="autoclave.html"><image href="../img/mb_autoclave.png" x="353" y="754" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="832" class="nm">Steam Autoclave</text></a><text x="385" y="847" class="ut">era 2 · steam 250</text>
+<rect x="548" y="766" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_silicate_brick.png" x="554" y="770" width="32" height="32" class="px"/>
+<text x="645" y="790" class="pt">Sand-Lime Brick</text>
+<rect x="71" y="931" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_ingotaluminum.png" x="77" y="935" width="32" height="32" class="px"/>
+<text x="145" y="955" class="pt">Aluminum</text>
+<a href="autoclave.html"><image href="../img/mb_autoclave.png" x="353" y="868" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="385" y="946" class="nm">Steam Autoclave</text></a><text x="385" y="961" class="ut">era 2 · steam 250</text>
+<rect x="545" y="880" width="161" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_gas_silicate.png" x="551" y="884" width="32" height="32" class="px"/>
+<text x="645" y="904" class="pt">Aerated Concrete</text>
+<text x="209" y="68" class="lb">250 mB</text>
+<text x="250" y="125" class="lb">250 mB</text>
+<text x="541" y="68" class="lb">×2</text>
+<text x="221" y="230" class="lb">×1</text>
+<text x="250" y="182" class="lb">250 mB</text>
+<text x="212" y="278" class="lb">250 mB</text>
+<text x="528" y="182" class="lb">500 mB</text>
+<text x="252" y="392" class="lb">×2</text>
+<text x="247" y="422" class="lb">×1</text>
+<text x="480" y="424" class="lb">×4</text>
+<text x="252" y="328" class="lb">×2</text>
+<text x="247" y="358" class="lb">×1</text>
+<text x="250" y="239" class="lb">25 mB</text>
+<text x="480" y="308" class="lb">×5</text>
+<text x="247" y="479" class="lb">×1</text>
+<text x="214" y="539" class="lb">500 mB</text>
+<text x="480" y="526" class="lb">×1</text>
+<text x="219" y="668" class="lb">×3</text>
+<text x="249" y="716" class="lb">250 mB / 100 mB</text>
+<text x="550" y="668" class="lb">×2</text>
+<text x="244" y="810" class="lb">×8</text>
+<text x="252" y="837" class="lb">×1</text>
+<text x="523" y="782" class="lb">×8</text>
+<text x="244" y="867" class="lb">×8</text>
+<text x="252" y="894" class="lb">×2</text>
+<text x="214" y="941" class="lb">×1</text>
+<text x="521" y="896" class="lb">×24</text>
+</svg>
+<h2 id="explosives">Explosives</h2>
+<p>Black powder is era 1, at the workbench: saltpeter, sulfur and charcoal dust (charcoal with a hammer). The rest is the chemical reactor: nitrocellulose, smokeless powder (some acetone comes back), TNT from toluene or phenol, RDX. Mercury from cinnabar goes into mercury fulminate for primers.</p>
+<svg class="flow" viewBox="0 0 1273 734" style="max-width:1273px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Explosives">
+<defs><marker id="arexplosives" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adexplosives" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M202,60 C285,60 285,60 368,60" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M518,60 C567,60 567,60 617,60" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M745,540 C810,540 810,534 876,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M735,594 C805,594 805,534 876,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M758,60 C817,60 817,534 876,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M967,534 C1032,534 1032,534 1097,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M245,150 C314,150 314,150 382,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M272,204 C327,204 327,150 382,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M192,258 C287,258 287,150 382,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M503,150 C558,150 558,150 614,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M762,150 C810,150 810,432 858,432" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M739,432 C798,432 798,432 858,432" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M985,432 C1034,432 1034,432 1084,432" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M985,432 C1045,728 688,728 688,452" class="ln d" marker-end="url(#adexplosives)"/>
+<path d="M192,312 C286,312 286,312 379,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M245,366 C312,366 312,312 379,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M209,420 C294,420 294,312 379,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M506,312 C576,312 576,312 646,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M228,474 C304,474 304,474 379,474" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M202,528 C290,528 290,474 379,474" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M212,582 C295,582 295,474 379,474" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M506,474 C576,474 576,486 646,486" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M202,636 C298,636 298,588 395,588" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M491,588 C564,588 564,648 637,648" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M739,648 C806,648 806,606 873,606" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M212,582 C542,582 542,606 873,606" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M969,606 C1025,606 1025,606 1081,606" class="ln" marker-end="url(#arexplosives)"/>
+<rect x="94" y="40" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_coal_1.png" x="100" y="44" width="32" height="32" class="px"/>
+<text x="168" y="64" class="pt">Charcoal</text>
+<rect x="373" y="40" width="140" height="40" rx="4" class="hs"/><text x="443" y="65" class="ht">workbench + hammer</text>
+<rect x="617" y="40" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_railcraft_dust_3.png" x="623" y="44" width="32" height="32" class="px"/>
+<text x="708" y="64" class="pt">Charcoal dust</text>
+<rect x="630" y="520" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsaltpeter.png" x="636" y="524" width="32" height="32" class="px"/>
+<text x="708" y="544" class="pt">Saltpeter</text>
+<rect x="640" y="574" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsulfur.png" x="646" y="578" width="32" height="32" class="px"/>
+<text x="708" y="598" class="pt">Sulfur</text>
+<rect x="881" y="514" width="81" height="40" rx="4" class="hs"/><text x="921" y="539" class="ht">workbench</text>
+<rect x="1097" y="514" width="135" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_gunpowder.png" x="1103" y="518" width="32" height="32" class="px"/>
+<text x="1185" y="538" class="pt">Black powder</text>
+<rect x="50" y="130" width="195" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_cropcotton.png" x="56" y="134" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_sawdust.png" x="90" y="134" width="32" height="32" class="px"/>
+<text x="185" y="154" class="pt">Cotton / sawdust</text>
+<rect x="24" y="184" width="248" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mixedacid.png" x="30" y="188" width="32" height="32" class="px"/>
+<image href="../img/ci_nitricacid.png" x="64" y="188" width="32" height="32" class="px"/>
+<text x="185" y="208" class="pt">Mixed acid / nitric acid</text>
+<rect x="103" y="238" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="109" y="242" width="32" height="32" class="px"/>
+<text x="168" y="262" class="pt">Water</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="411" y="118" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="443" y="196" class="nm">Chemical Reactor</text></a><text x="443" y="211" class="ut">era 2</text>
+<rect x="614" y="130" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_nitrocellulose.png" x="620" y="134" width="32" height="32" class="px"/>
+<text x="708" y="154" class="pt">Nitrocellulose</text>
+<rect x="637" y="412" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_acetone.png" x="643" y="416" width="32" height="32" class="px"/>
+<text x="708" y="436" class="pt">Acetone</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="889" y="400" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="478" class="nm">Chemical Reactor</text></a><text x="921" y="493" class="ut">era 2 · steam 100</text>
+<rect x="1084" y="412" width="161" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_powder_smokeless.png" x="1090" y="416" width="32" height="32" class="px"/>
+<text x="1185" y="436" class="pt">Smokeless Powder</text>
+<rect x="103" y="292" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_paper.png" x="109" y="296" width="32" height="32" class="px"/>
+<text x="168" y="316" class="pt">Paper</text>
+<rect x="50" y="346" width="195" height="40" rx="3" class="pill"/>
+<image href="../img/ci_toluene.png" x="56" y="350" width="32" height="32" class="px"/>
+<image href="../img/ci_phenol.png" x="90" y="350" width="32" height="32" class="px"/>
+<text x="185" y="370" class="pt">Toluene / phenol</text>
+<rect x="87" y="400" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mixedacid.png" x="93" y="404" width="32" height="32" class="px"/>
+<text x="168" y="424" class="pt">Mixed Acid</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="411" y="280" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="443" y="358" class="nm">Chemical Reactor</text></a><text x="443" y="373" class="ut">era 2 · steam 250</text>
+<rect x="646" y="292" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_tnt.png" x="652" y="296" width="32" height="32" class="px"/>
+<text x="708" y="316" class="pt">TNT</text>
+<rect x="67" y="454" width="161" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_ammonium_nitrate.png" x="73" y="458" width="32" height="32" class="px"/>
+<text x="168" y="478" class="pt">Ammonium Nitrate</text>
+<rect x="94" y="508" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_formaldehyde.png" x="100" y="512" width="32" height="32" class="px"/>
+<text x="168" y="532" class="pt">Formalin</text>
+<rect x="84" y="562" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitricacid.png" x="90" y="566" width="32" height="32" class="px"/>
+<text x="168" y="586" class="pt">Nitric Acid</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="411" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="443" y="520" class="nm">Chemical Reactor</text></a><text x="443" y="535" class="ut">era 2 · steam 250</text>
+<rect x="646" y="466" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_hexogen.png" x="652" y="470" width="32" height="32" class="px"/>
+<text x="708" y="490" class="pt">RDX</text>
+<rect x="94" y="616" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_cinnabar.png" x="100" y="620" width="32" height="32" class="px"/>
+<text x="168" y="640" class="pt">Cinnabar</text>
+<a href="retort.html"><image href="../img/retort.png" x="411" y="556" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="443" y="634" class="nm">Brick Retort</text></a><text x="443" y="649" class="ut">era 1</text>
+<rect x="637" y="628" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mercury.png" x="643" y="632" width="32" height="32" class="px"/>
+<text x="708" y="652" class="pt">Mercury</text>
+<a href="retort.html"><image href="../img/retort.png" x="889" y="574" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="652" class="nm">Brick Retort</text></a><text x="921" y="667" class="ut">era 1</text>
+<rect x="1081" y="586" width="168" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_mercury_fulminate.png" x="1087" y="590" width="32" height="32" class="px"/>
+<text x="1185" y="610" class="pt">Mercury Fulminate</text>
+<text x="592" y="56" class="lb">×1</text>
+<text x="777" y="535" class="lb">×2</text>
+<text x="770" y="583" class="lb">×1</text>
+<text x="787" y="105" class="lb">×1</text>
+<text x="1065" y="530" class="lb">×1</text>
+<text x="279" y="146" class="lb">×3</text>
+<text x="299" y="194" class="lb">500 mB</text>
+<text x="239" y="242" class="lb">1000 mB</text>
+<text x="586" y="146" class="lb">×6 / ×2</text>
+<text x="785" y="175" class="lb">×4</text>
+<text x="768" y="428" class="lb">250 mB</text>
+<text x="1059" y="428" class="lb">×5</text>
+<text x="724" y="580" class="lb">150 mB</text>
+<text x="238" y="308" class="lb">×2</text>
+<text x="278" y="356" class="lb">250 mB</text>
+<text x="251" y="404" class="lb">1000 mB</text>
+<text x="611" y="308" class="lb">×4 / ×3</text>
+<text x="265" y="470" class="lb">×2</text>
+<text x="246" y="518" class="lb">250 mB</text>
+<text x="295" y="524" class="lb">500 mB</text>
+<text x="611" y="480" class="lb">×2</text>
+<text x="347" y="588" class="lb">×1</text>
+<text x="600" y="637" class="lb">125 mB</text>
+<text x="772" y="639" class="lb">250 mB</text>
+<text x="542" y="590" class="lb">500 mB</text>
+<text x="1053" y="602" class="lb">×16</text>
+</svg>
+<h2 id="metals">Metals: flotation, leaching, refining</h2>
+<p>Chemistry raises metal yield. Flotation with turpentine cleans crushed ore and adds a dust per 9 pieces. Acid dissolves it into dust ×5 instead of ×4: copper in sulfuric, silver in nitric, gold with mercury or, best of all, aqua regia. Copper sulfate helps mercury with silver and floats nickel. Copper vitriol refines copper in the electrolysis cell; anode slime with aqua regia gives platinum.</p>
+<svg class="flow" viewBox="0 0 1464 758" style="max-width:1464px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Metals: flotation, leaching, refining">
+<defs><marker id="armetals" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="admetals" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M283,88 C364,88 364,88 445,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M246,339 C345,339 345,88 445,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M229,142 C337,142 337,88 445,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M566,88 C615,88 615,88 665,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M313,231 C377,231 377,231 442,231" class="ln" marker-end="url(#armetals)"/>
+<path d="M346,285 C394,285 394,231 442,231" class="ln" marker-end="url(#armetals)"/>
+<path d="M569,231 C622,231 622,231 675,231" class="ln" marker-end="url(#armetals)"/>
+<path d="M265,393 C355,393 355,345 445,345" class="ln" marker-end="url(#armetals)"/>
+<path d="M236,447 C340,447 340,345 445,345" class="ln" marker-end="url(#armetals)"/>
+<path d="M566,345 C650,345 650,345 735,345" class="ln" marker-end="url(#armetals)"/>
+<path d="M880,531 C954,531 954,531 1029,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M236,447 C632,447 632,531 1029,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M883,474 C956,474 956,531 1029,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M1150,531 C1218,531 1218,531 1285,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M880,402 C948,402 948,402 1017,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M883,474 C950,474 950,402 1017,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M246,339 C631,339 631,402 1017,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M1163,402 C1211,402 1211,402 1259,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M249,501 C345,501 345,474 442,474" class="ln" marker-end="url(#armetals)"/>
+<path d="M255,555 C348,555 348,474 442,474" class="ln" marker-end="url(#armetals)"/>
+<path d="M569,474 C635,474 635,474 702,474" class="ln" marker-end="url(#armetals)"/>
+<path d="M883,474 C956,474 956,660 1029,660" class="ln" marker-end="url(#armetals)"/>
+<path d="M840,660 C935,660 935,660 1029,660" class="ln" marker-end="url(#armetals)"/>
+<path d="M1150,660 C1213,660 1213,660 1275,660" class="ln" marker-end="url(#armetals)"/>
+<path d="M249,609 C345,609 345,588 442,588" class="ln" marker-end="url(#armetals)"/>
+<path d="M246,663 C344,663 344,588 442,588" class="ln" marker-end="url(#armetals)"/>
+<path d="M569,588 C645,588 645,588 722,588" class="ln" marker-end="url(#armetals)"/>
+<rect x="87" y="68" width="196" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushediron.png" x="93" y="72" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedcopper.png" x="127" y="72" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedtin.png" x="161" y="72" width="32" height="32" class="px"/>
+<text x="239" y="92" class="pt">Crushed ore</text>
+<rect x="124" y="319" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_turpentine.png" x="130" y="323" width="32" height="32" class="px"/>
+<text x="205" y="343" class="pt">Turpentine</text>
+<rect x="140" y="122" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="146" y="126" width="32" height="32" class="px"/>
+<text x="205" y="146" class="pt">Water</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="473" y="56" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="505" y="134" class="nm">Chemical Reactor</text></a><text x="505" y="149" class="nt">flotation</text><text x="505" y="164" class="ut">era 2</text>
+<rect x="665" y="68" width="256" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushedpurifiediron.png" x="671" y="72" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedpurifiedcopper.png" x="705" y="72" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedpurifiedtin.png" x="739" y="72" width="32" height="32" class="px"/>
+<text x="847" y="92" class="pt">Purified crushed ore</text>
+<rect x="57" y="211" width="256" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushedcopper.png" x="63" y="215" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedsilver.png" x="97" y="215" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedgold.png" x="131" y="215" width="32" height="32" class="px"/>
+<text x="239" y="235" class="pt">Crushed Cu / Ag / Au</text>
+<rect x="24" y="265" width="322" height="40" rx="3" class="pill"/>
+<image href="../img/ci_sulfuricacid.png" x="30" y="269" width="32" height="32" class="px"/>
+<image href="../img/ci_nitricacid.png" x="64" y="269" width="32" height="32" class="px"/>
+<image href="../img/ci_aquaregia.png" x="98" y="269" width="32" height="32" class="px"/>
+<text x="239" y="289" class="pt">Sulfuric / nitric / aqua regia</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="473" y="199" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="505" y="277" class="nm">Chemical Reactor</text></a><text x="505" y="292" class="ut">era 2 · steam 250</text>
+<rect x="675" y="211" width="236" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustcopper.png" x="681" y="215" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_dustsilver.png" x="715" y="215" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_dustgold.png" x="749" y="215" width="32" height="32" class="px"/>
+<text x="847" y="235" class="pt">Cu / Ag / Au dust</text>
+<rect x="104" y="373" width="161" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushedgold.png" x="110" y="377" width="32" height="32" class="px"/>
+<text x="205" y="397" class="pt">Crushed gold ore</text>
+<rect x="134" y="427" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_mercury.png" x="140" y="431" width="32" height="32" class="px"/>
+<text x="205" y="451" class="pt">Mercury</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="473" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="505" y="391" class="nm">Chemical Reactor</text></a><text x="505" y="406" class="nt">amalgam</text><text x="505" y="421" class="ut">era 2</text>
+<rect x="735" y="325" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustgold.png" x="741" y="329" width="32" height="32" class="px"/>
+<text x="813" y="349" class="pt">Gold dust</text>
+<rect x="706" y="511" width="174" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushedsilver.png" x="712" y="515" width="32" height="32" class="px"/>
+<text x="813" y="535" class="pt">Crushed silver ore</text>
+<rect x="702" y="454" width="181" height="40" rx="3" class="pill"/>
+<image href="../img/ci_coppersulfate.png" x="708" y="458" width="32" height="32" class="px"/>
+<text x="813" y="478" class="pt">Copper sulfate sol.</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1058" y="499" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1090" y="577" class="nm">Chemical Reactor</text></a><text x="1090" y="592" class="nt">patio process</text><text x="1090" y="607" class="ut">era 2</text>
+<rect x="1285" y="511" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustsilver.png" x="1291" y="515" width="32" height="32" class="px"/>
+<text x="1369" y="535" class="pt">Silver dust</text>
+<rect x="706" y="382" width="174" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushednickel.png" x="712" y="386" width="32" height="32" class="px"/>
+<text x="813" y="406" class="pt">Crushed nickel ore</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1058" y="370" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1090" y="448" class="nm">Chemical Reactor</text></a><text x="1090" y="463" class="nt">flotation on vitriol</text><text x="1090" y="478" class="ut">era 2</text>
+<rect x="1259" y="382" width="181" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crushedpurifiednickel.png" x="1265" y="386" width="32" height="32" class="px"/>
+<text x="1369" y="406" class="pt">Purified nickel ore</text>
+<rect x="121" y="481" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_dustcopper.png" x="127" y="485" width="32" height="32" class="px"/>
+<text x="205" y="505" class="pt">Copper dust</text>
+<rect x="114" y="535" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_sulfuricacid.png" x="120" y="539" width="32" height="32" class="px"/>
+<text x="205" y="559" class="pt">Sulfuric Acid</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="473" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="505" y="520" class="nm">Chemical Reactor</text></a><text x="505" y="535" class="ut">era 2 · steam 100</text>
+<rect x="745" y="640" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_string.png" x="751" y="644" width="32" height="32" class="px"/>
+<text x="813" y="664" class="pt">String</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="1058" y="628" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1090" y="706" class="nm">Chemical Reactor</text></a><text x="1090" y="721" class="ut">era 2</text>
+<rect x="1275" y="640" width="148" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_copper_vitriol.png" x="1281" y="644" width="32" height="32" class="px"/>
+<text x="1369" y="664" class="pt">Copper Vitriol</text>
+<rect x="121" y="589" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_anode_slime.png" x="127" y="593" width="32" height="32" class="px"/>
+<text x="205" y="613" class="pt">Anode Slime</text>
+<rect x="124" y="643" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_aquaregia.png" x="130" y="647" width="32" height="32" class="px"/>
+<text x="205" y="667" class="pt">Aqua Regia</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="473" y="556" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="505" y="634" class="nm">Chemical Reactor</text></a><text x="505" y="649" class="ut">era 2 · steam 100</text>
+<rect x="722" y="568" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_dust_platinum.png" x="728" y="572" width="32" height="32" class="px"/>
+<text x="813" y="592" class="pt">Platinum Dust</text>
+<text x="323" y="84" class="lb">×9</text>
+<text x="345" y="209" class="lb">100 mB</text>
+<text x="282" y="132" class="lb">1000 mB</text>
+<text x="640" y="84" class="lb">×9</text>
+<text x="344" y="227" class="lb">×4 / ×3</text>
+<text x="369" y="275" class="lb">1000 mB / 750 mB</text>
+<text x="648" y="227" class="lb">×5 / ×4</text>
+<text x="310" y="384" class="lb">×4</text>
+<text x="340" y="392" class="lb">50 mB</text>
+<text x="693" y="341" class="lb">×5</text>
+<text x="917" y="527" class="lb">×3</text>
+<text x="632" y="485" class="lb">50 mB</text>
+<text x="956" y="498" class="lb">250 mB</text>
+<text x="1252" y="527" class="lb">×4</text>
+<text x="913" y="398" class="lb">×9</text>
+<text x="950" y="434" class="lb">250 mB</text>
+<text x="631" y="366" class="lb">100 mB</text>
+<text x="1235" y="398" class="lb">×9</text>
+<text x="296" y="494" class="lb">×1</text>
+<text x="301" y="542" class="lb">500 mB</text>
+<text x="669" y="470" class="lb">500 mB</text>
+<text x="956" y="563" class="lb">1000 mB</text>
+<text x="887" y="656" class="lb">×1</text>
+<text x="1244" y="656" class="lb">×4</text>
+<text x="296" y="602" class="lb">×2</text>
+<text x="294" y="651" class="lb">500 mB</text>
+<text x="684" y="584" class="lb">×1</text>
+</svg>
+<h2 id="alu_u">Alumina and uranium</h2>
+<p>Bauxite or clay in sulfuric acid gives aluminum sulfate, ammonia precipitates alumina, the cell with a coke anode makes aluminum. Uranium ore is leached in sulfuric acid too, ammonia precipitates yellowcake, hydrogen reduces it to dioxide — fuel. Spent fuel rods dissolve in nitric acid: plutonium apart, uranium from the solution back into use.</p>
+<svg class="flow" viewBox="0 0 1755 557" style="max-width:1755px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alumina and uranium">
+<defs><marker id="aralu_u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adalu_u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M226,72 C291,72 291,72 355,72" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M206,129 C280,129 280,72 355,72" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M482,72 C536,72 536,72 591,72" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M785,72 C833,72 833,222 881,222" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M739,408 C810,408 810,222 881,222" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1008,222 C1062,222 1062,222 1117,222" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1219,222 C1279,222 1279,345 1340,345" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1210,390 C1275,390 1275,345 1340,345" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1467,345 C1533,345 1533,345 1599,345" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M216,186 C286,186 286,186 355,186" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M206,129 C280,129 280,186 355,186" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M482,186 C540,186 540,186 597,186" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M778,186 C829,186 829,336 881,336" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M739,408 C810,408 810,336 881,336" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1008,336 C1057,336 1057,336 1107,336" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1229,336 C1278,336 1278,459 1328,459" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1222,504 C1275,504 1275,459 1328,459" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1480,459 C1528,459 1528,459 1576,459" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M247,300 C295,300 295,300 343,300" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M199,354 C271,354 271,300 343,300" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M495,300 C546,300 546,300 597,300" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M495,300 C562,300 562,354 630,354" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M778,300 C829,300 829,450 881,450" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M739,408 C810,408 810,450 881,450" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1008,450 C1056,450 1056,450 1104,450" class="ln" marker-end="url(#aralu_u)"/>
+<rect x="44" y="52" width="182" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_orebauxite.png" x="50" y="56" width="32" height="32" class="px"/>
+<image href="../img/ci_minecraft_clay_ball.png" x="84" y="56" width="32" height="32" class="px"/>
+<text x="172" y="76" class="pt">Bauxite / clay</text>
+<rect x="65" y="109" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_sulfuricacid.png" x="71" y="113" width="32" height="32" class="px"/>
+<text x="155" y="133" class="pt">Sulfuric Acid</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="387" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="419" y="118" class="nm">Chemical Reactor</text></a><text x="419" y="133" class="ut">era 2 · steam 250</text>
+<rect x="591" y="52" width="194" height="40" rx="3" class="pill"/>
+<image href="../img/ci_aluminumsulfate.png" x="597" y="56" width="32" height="32" class="px"/>
+<text x="708" y="76" class="pt">Aluminum sulfate sol.</text>
+<rect x="637" y="388" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ammonia.png" x="643" y="392" width="32" height="32" class="px"/>
+<text x="708" y="412" class="pt">Ammonia</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="912" y="190" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="944" y="268" class="nm">Chemical Reactor</text></a><text x="944" y="283" class="ut">era 2 · steam 100</text>
+<rect x="1117" y="202" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_alumina.png" x="1123" y="206" width="32" height="32" class="px"/>
+<text x="1188" y="226" class="pt">Alumina</text>
+<rect x="1126" y="370" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_railcraft_fuel_coke.png" x="1132" y="374" width="32" height="32" class="px"/>
+<text x="1188" y="394" class="pt">Coke</text>
+<a href="aluminum_cell.html"><image href="../img/aluminum_cell.png" x="1372" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1404" y="391" class="nm">Electrolytic Cell</text></a><text x="1404" y="406" class="ut">era 3</text>
+<rect x="1599" y="325" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_ingotaluminum.png" x="1605" y="329" width="32" height="32" class="px"/>
+<text x="1673" y="349" class="pt">Aluminum</text>
+<rect x="54" y="166" width="162" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_crusheduranium.png" x="60" y="170" width="32" height="32" class="px"/>
+<image href="../img/ci_ore_crushedpurifieduranium.png" x="94" y="170" width="32" height="32" class="px"/>
+<text x="172" y="190" class="pt">Uranium ore</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="387" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="419" y="232" class="nm">Chemical Reactor</text></a><text x="419" y="247" class="ut">era 2 · steam 250</text>
+<rect x="597" y="166" width="181" height="40" rx="3" class="pill"/>
+<image href="../img/ci_uranylsulfate.png" x="603" y="170" width="32" height="32" class="px"/>
+<text x="708" y="190" class="pt">Uranyl sulfate sol.</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="912" y="304" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="944" y="382" class="nm">Chemical Reactor</text></a><text x="944" y="397" class="ut">era 2 · steam 100</text>
+<rect x="1107" y="316" width="122" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_yellowcake.png" x="1113" y="320" width="32" height="32" class="px"/>
+<text x="1188" y="340" class="pt">Yellowcake</text>
+<rect x="1114" y="484" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_hydrogen.png" x="1120" y="488" width="32" height="32" class="px"/>
+<text x="1188" y="508" class="pt">Hydrogen</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="1372" y="427" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1404" y="505" class="nm">High-Pressure Reactor</text></a><text x="1404" y="520" class="ut">era 4 · steam 250</text>
+<rect x="1576" y="439" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_zavod_uranium_dioxide.png" x="1582" y="443" width="32" height="32" class="px"/>
+<text x="1673" y="463" class="pt">Uranium dioxide</text>
+<rect x="24" y="280" width="223" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2_reactoruraniumsimpledepleted.png" x="30" y="284" width="32" height="32" class="px"/>
+<image href="../img/ci_ic2_reactoruraniumdualdepleted.png" x="64" y="284" width="32" height="32" class="px"/>
+<image href="../img/ci_ic2_reactoruraniumquaddepleted.png" x="98" y="284" width="32" height="32" class="px"/>
+<text x="189" y="304" class="pt">Spent fuel rods</text>
+<rect x="71" y="334" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitricacid.png" x="77" y="338" width="32" height="32" class="px"/>
+<text x="155" y="358" class="pt">Nitric Acid</text>
+<a href="hp_reactor.html"><image href="../img/mb_hp_reactor.png" x="387" y="268" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="419" y="346" class="nm">High-Pressure Reactor</text></a><text x="419" y="361" class="ut">era 4 · steam 250</text>
+<rect x="597" y="280" width="181" height="40" rx="3" class="pill"/>
+<image href="../img/ci_uranylnitrate.png" x="603" y="284" width="32" height="32" class="px"/>
+<text x="708" y="304" class="pt">Uranyl nitrate sol.</text>
+<rect x="630" y="334" width="115" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2_itemplutoniumsmall.png" x="636" y="338" width="32" height="32" class="px"/>
+<text x="708" y="358" class="pt">Plutonium</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="912" y="418" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="944" y="496" class="nm">Chemical Reactor</text></a><text x="944" y="511" class="ut">era 2 · steam 100</text>
+<rect x="1104" y="430" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2_itemuran238.png" x="1110" y="434" width="32" height="32" class="px"/>
+<text x="1188" y="454" class="pt">Uranium-238</text>
+<text x="258" y="68" class="lb">×1 / ×8</text>
+<text x="280" y="96" class="lb">1000 mB</text>
+<text x="564" y="68" class="lb">1000 mB / 500 mB</text>
+<text x="808" y="83" class="lb">1000 mB</text>
+<text x="810" y="311" class="lb">250 mB</text>
+<text x="1089" y="218" class="lb">×2</text>
+<text x="1249" y="230" class="lb">×2</text>
+<text x="1242" y="381" class="lb">×1</text>
+<text x="1566" y="341" class="lb">×1</text>
+<text x="250" y="182" class="lb">×1</text>
+<text x="280" y="153" class="lb">500 mB</text>
+<text x="568" y="182" class="lb">1000 mB</text>
+<text x="803" y="197" class="lb">1000 mB</text>
+<text x="810" y="368" class="lb">250 mB</text>
+<text x="1082" y="332" class="lb">×2</text>
+<text x="1253" y="344" class="lb">×1</text>
+<text x="1248" y="495" class="lb">500 mB</text>
+<text x="1552" y="455" class="lb">×1</text>
+<text x="270" y="296" class="lb">×1</text>
+<text x="235" y="344" class="lb">1000 mB / 2000 mB / 4000 mB</text>
+<text x="572" y="296" class="lb">1000 mB / 2000 mB / 4000 mB</text>
+<text x="596" y="344" class="lb">×2 / ×4 / ×8</text>
+<text x="803" y="311" class="lb">1000 mB</text>
+<text x="810" y="425" class="lb">250 mB</text>
+<text x="1080" y="446" class="lb">×5</text>
+</svg>
+<h2 id="ferment">Fermentation, alcohol, gases</h2>
+<p>Mash ferments in a closed barrel for a day — no machine, no power; the evaporator distills the wash into ethanol, the rest is stillage. Ethanol or methanol with distilled water is IC2 coolant. Sawdust and biomass give a little biogas. The Linde plant splits air into nitrogen and liquid oxygen for the rocket and the converter.</p>
+<svg class="flow" viewBox="0 0 1279 497" style="max-width:1279px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fermentation, alcohol, gases">
+<defs><marker id="arferment" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adferment" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M306,84 C370,84 370,84 434,84" class="ln" marker-end="url(#arferment)"/>
+<path d="M209,138 C321,138 321,84 434,84" class="ln" marker-end="url(#arferment)"/>
+<path d="M565,84 C643,84 643,84 721,84" class="ln" marker-end="url(#arferment)"/>
+<path d="M805,84 C867,84 867,72 930,72" class="ln" marker-end="url(#arferment)"/>
+<path d="M1057,72 C1105,72 1105,72 1153,72" class="ln" marker-end="url(#arferment)"/>
+<path d="M242,285 C350,285 350,285 457,285" class="ln" marker-end="url(#arferment)"/>
+<path d="M269,339 C363,339 363,285 457,285" class="ln" marker-end="url(#arferment)"/>
+<path d="M541,285 C620,285 620,285 699,285" class="ln" marker-end="url(#arferment)"/>
+<path d="M266,399 C334,399 334,399 402,399" class="ln" marker-end="url(#arferment)"/>
+<path d="M597,399 C656,399 656,399 716,399" class="ln" marker-end="url(#arferment)"/>
+<path d="M209,138 C324,138 324,156 439,156" class="ln" marker-end="url(#arferment)"/>
+<path d="M560,156 C634,156 634,156 709,156" class="ln" marker-end="url(#arferment)"/>
+<path d="M560,156 C626,156 626,210 693,210" class="ln" marker-end="url(#arferment)"/>
+<rect x="24" y="64" width="282" height="40" rx="3" class="pill"/>
+<image href="../img/ci_minecraft_sugar.png" x="30" y="68" width="32" height="32" class="px"/>
+<image href="../img/ci_minecraft_wheat.png" x="64" y="68" width="32" height="32" class="px"/>
+<image href="../img/ci_minecraft_potato.png" x="98" y="68" width="32" height="32" class="px"/>
+<text x="219" y="88" class="pt">Sugar / grain / potatoes</text>
+<rect x="120" y="118" width="89" height="40" rx="3" class="pill"/>
+<image href="../img/ci_water.png" x="126" y="122" width="32" height="32" class="px"/>
+<text x="185" y="142" class="pt">Water</text>
+<rect x="439" y="64" width="121" height="40" rx="4" class="hs"/><text x="499" y="89" class="ht">barrel, one day</text>
+<rect x="721" y="64" width="84" height="40" rx="3" class="pill"/>
+<image href="../img/ci_brew.png" x="727" y="68" width="32" height="32" class="px"/>
+<text x="783" y="88" class="pt">Wash</text>
+<a href="evaporator.html"><image href="../img/mb_evaporator.png" x="961" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="993" y="118" class="nm">Evaporator</text></a><text x="993" y="133" class="ut">era 2 · steam 250</text>
+<rect x="1153" y="52" width="102" height="40" rx="3" class="pill"/>
+<image href="../img/ci_bioethanol.png" x="1159" y="56" width="32" height="32" class="px"/>
+<text x="1224" y="76" class="pt">Ethanol</text>
+<rect x="87" y="265" width="155" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2distilledwater.png" x="93" y="269" width="32" height="32" class="px"/>
+<text x="185" y="289" class="pt">Distilled water</text>
+<rect x="61" y="319" width="208" height="40" rx="3" class="pill"/>
+<image href="../img/ci_bioethanol.png" x="67" y="323" width="32" height="32" class="px"/>
+<image href="../img/ci_methanol.png" x="101" y="323" width="32" height="32" class="px"/>
+<text x="202" y="343" class="pt">Ethanol / methanol</text>
+<a href="mixer.html"><image href="../img/mixer.png" x="467" y="253" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="499" y="331" class="nm">Mixer</text></a><text x="499" y="346" class="ut">era 2</text>
+<rect x="699" y="265" width="128" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2coolant.png" x="705" y="269" width="32" height="32" class="px"/>
+<text x="783" y="289" class="pt">IC2 coolant</text>
+<rect x="64" y="379" width="202" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ore_sawdust.png" x="70" y="383" width="32" height="32" class="px"/>
+<image href="../img/ci_biomass.png" x="104" y="383" width="32" height="32" class="px"/>
+<text x="202" y="403" class="pt">Sawdust / biomass</text>
+<a href="chem_reactor.html"><image href="../img/mb_chem_reactor.png" x="467" y="367" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="499" y="445" class="nm">Chemical Reactor</text></a><text x="499" y="460" class="ut">era 2 · steam 50 · water 250</text>
+<rect x="716" y="379" width="95" height="40" rx="3" class="pill"/>
+<image href="../img/ci_ic2biogas.png" x="722" y="383" width="32" height="32" class="px"/>
+<text x="783" y="403" class="pt">Biogas</text>
+<a href="air_separator.html"><image href="../img/mb_air_separator.png" x="467" y="124" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="499" y="202" class="nm">Linde Air</text><text x="499" y="217" class="nm">Separation Plant</text></a><text x="499" y="232" class="ut">era 4</text>
+<rect x="709" y="136" width="108" height="40" rx="3" class="pill"/>
+<image href="../img/ci_nitrogen.png" x="715" y="140" width="32" height="32" class="px"/>
+<text x="783" y="160" class="pt">Nitrogen</text>
+<rect x="693" y="190" width="141" height="40" rx="3" class="pill"/>
+<image href="../img/ci_liquidoxygen.png" x="699" y="194" width="32" height="32" class="px"/>
+<text x="783" y="214" class="pt">Liquid oxygen</text>
+<text x="682" y="80" class="lb">125 / 80 mB</text>
+<text x="899" y="69" class="lb">1000 mB</text>
+<text x="1129" y="68" class="lb">150 mB</text>
+<text x="295" y="281" class="lb">1000 mB</text>
+<text x="315" y="329" class="lb">250 mB</text>
+<text x="660" y="281" class="lb">1000 mB</text>
+<text x="368" y="395" class="lb">×1 / 1000 mB</text>
+<text x="686" y="395" class="lb">10 mB / 50 mB</text>
+<text x="382" y="150" class="lb">500 mB</text>
+<text x="672" y="152" class="lb">3000 mB</text>
+<text x="660" y="200" class="lb">1000 mB</text>
+</svg><p class="dim"><i>Icons of other mods' items and fluids are the mods' original textures: <a href="https://www.curseforge.com/minecraft/mc-mods/industrial-craft" rel="nofollow">IndustrialCraft 2</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/railcraft" rel="nofollow">Railcraft</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/forestry" rel="nofollow">Forestry</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/buildcraft" rel="nofollow">BuildCraft</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft" rel="nofollow">Pam&#x27;s HarvestCraft</a>, <a href="https://www.minecraft.net/" rel="nofollow">Minecraft</a>.</i></p></main><footer>Generated by tools/guide.py from the mod sources. Recipes are in NEI.</footer></body></html>

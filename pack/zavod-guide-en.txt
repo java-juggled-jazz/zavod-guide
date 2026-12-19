@@ -1,0 +1,248 @@
+ZAVOD ENGINEER'S HANDBOOK
+
+Machine readings (state, batch, fire, shaft, tanks) - hover the machine with Waila.
+What each machine does and needs - below, by era. In game: the Engineer's Handbook (book + paper).
+
+==============================================================================
+ERA 1 - farm (before ~1850)
+==============================================================================
+
+Ash Pit
+-------
+Rubble-stone pit: burns for ash, no heat taken. 4 straw, 8 leaves, 4 saplings, 2 biochaff, 2 logs or 8 sawdust -> 1 wood ash in 10 s (logs - a potash works: forests were burnt for ash). No fuel, drive or water. Ash goes to the saltpeter bed, leach vat, mixer (lye).
+
+Brick Retort
+------------
+Fired: saltpeter + 500 mB sulfuric → 350 mB nitric; salt + 500 mB sulfuric → 500 mB hydrochloric; calcium acetate + 500 mB sulfuric → 500 mB acetic acid; cinnabar (drops from redstone ore), no acid → 125 mB mercury; 250 mB mercury + 500 mB nitric (empty input slot, mercury first) → 16 mercury fulminate for primers. Ash pit: wood gives ash, coal gives coal ash; full pit - the fire goes out.
+
+Crucible Furnace
+----------------
+Charge into the load, fuel into the firebox. Any fire: 3 copper + 1 tin -> 4 bronze, 8 tin + 1 copper -> 9 babbitt. On COKE: 2 nickel + 1 copper -> 3 monel, 2 iron + 1 nickel -> 3 invar (ingots or dust), 4 steel + 1 monel -> 4 alloy steel, 2 sand + coke -> silicon, 4 iron + silicon -> 4 electrical steel, optical glass (flint + lead dust, sand + potash), insulator (clay + calcined flint), 2 slag -> 2 slag wool. Ash pit: charcoal gives ash, coal and coke give coal ash; full pit stops the fire.
+
+Leach Vat
+---------
+8 wood ash + 1000 mB water -> 1000 mB lye per minute. Boil the lye in a salt pan (fire or steam) or an evaporator -> 2 potash. No fire or steam. The mixer leaches faster and better: 1 ash + 150 mB water -> 150 mB lye in 5 s.
+
+Salt Pan
+--------
+Water by the sea or seawater from pipes anywhere + fire or 250 mB steam -> salt. Lye from the leach vat -> 2 potash (anywhere). Ash pit below.
+
+Saltpeter Bed
+-------------
+Nitre bed: 4 organics (compost, mulch, rotten flesh, straw from the stamp mill; grain itself is not accepted) + 1 wood ash (or 1 potash per 4 batches) + 1000 mB water -> 1 saltpeter per day. No fire, steam or acids. Build them in rows.
+
+Wooden Barrel
+-------------
+Barrel: break it - the liquid stays inside, place it - full again. Buckets, pipes, cells.
+
+==============================================================================
+ERA 2 - steam and mechanics (~1850-1880)
+==============================================================================
+
+Artesian Well
+-------------
+Water far from rivers and the sea. Drilling: 20 m per well casing, drive - shaft (3 hp) or steam. Aquifer: swamp, jungle - 20-40 m, plains - 120, desert - 180. Then the pump: shaft 2 hp or steam; up to 18 mB/t in a wet biome, 2 in a desert. A steel pipe on top is required - it is the wellhead, water leaves through it too. Casing in the slot - drills below the aquifer roof (up to 80 m), +25% per 20 m. Pushes water into adjacent boilers and tanks.
+
+Bessemer Converter
+------------------
+64 iron + 8 coke -> 56 steel + 8 slag per blow. 3x3x5 pear vessel: this block is the front middle of the base (tap hole), 3x3 base, 31 shell blocks above (half blocks settle by themselves). Input - from the top into the mouth, output - in front of the face. Blast - 2 blowers at the middles of the base sides, or liquid oxygen piped there (twice as fast).
+
+Blowing Engine
+--------------
+At the middle of a converter base side: air blast (two per converter for full speed). With no neighbour - fills empty IC2 cells with compressed air into its own output: take them with Shift + empty hand or a hopper below.
+
+Cartridge Press
+---------------
+Right-click with a die to change caliber. Drive unit on top: steam pipe or a belt from a pulley into it. No steam or shaft - by lever: sneak + empty hand pulls the lever (twice slower) and takes cartridges.
+
+Chemical Reactor
+----------------
+Two fluids + steam: toluene+mixed acid+2 paper → 4 TNT; ammonia+nitric → ammonium nitrate; hydrogen+nitrogen (+iron dust) → ammonia; coke+water → syngas; syngas+water (+iron dust) → hydrogen, CO₂ vented; coal+water → syngas + sulfur; coke → nitrogen (producer gas); creosote/fuel → toluene; sawdust + water → wood gas; electrolyzed water cell → hydrogen; sulfuric+copper dust → copper sulfate; 4 conifer logs → rosin + turpentine; pyroligneous + wood ash or chalk → methanol + calcium acetate; 2 calcium acetate → acetone + chalk; methanol+water → formaldehyde; creosote+lye → phenol; phenol+formaldehyde → 2 bakelite; phenol+mixed acid+2 paper → 3 TNT (picric acid); formaldehyde+nitric+2 ammonium nitrate → 2 RDX; formaldehyde+ethanol+naphthalene → 500 alkyd varnish; syngas (+nickel dust) → petroleum gas; flotation: 9 crushed ore + 1000 water + 100 turpentine → 9 purified + 1 dust + 9 stone dust; acids: 4 crushed → 5 dust (copper — sulfuric, silver — nitric); gold: 4 crushed + 50 mercury → 5, or 3 + 750 aqua regia → 4; silver: 3 crushed + 50 mercury + 250 copper sulfate → 4; nickel: 9 crushed + 250 copper sulfate + 100 turpentine → 9 purified + 1 dust. Controller of a lying 2x2x3 vessel: place it facing you - it is the bottom-left block of the end; 11 more chemical reactor shells go 1 right, 1 up and 3 deep. Without the vessel it stands; the vessel runs up to 4 recipes at once (steam and output x4). Pipes and hoppers attach to the ends (front or back, any of the 8 blocks), through the end face only; sides and roof are blind. The vessel pushes products itself into a chest, hopper or machine right against an end (a hopper whose spout points into the vessel is skipped - that is input).
+
+Coal Bunker
+-----------
+Coal bunker (1024): coal, charcoal, coke, peat. Feeds the firebox below it; nothing below - the firebox in front of its face (Railcraft boiler: place it beside, facing the firebox). A bunker over a bunker pours down. Shift + empty hand - take a stack.
+
+Coke Oven Battery
+-----------------
+Coke oven battery 4x3x2: this block is the bottom-left of the front + 23 shells (firebrick); without the battery it stands. 4 chambers, a charge is 128 coal, 16 game-hour cycle; per chamber 96 coke, coke gas, creosote and ammonia water. Coal is feed only, it does not go to the firebox. Kindling (planks, sticks, charcoal) is needed only to start, then the battery heats itself with its own gas; keep the kindling ash pit empty. Pipes and hoppers go to the front and back, by tier from the bottom. Front (coke side): top - coal in, middle - ammonia water, bottom - coke out. Back (pusher side): top - gas out, middle - creosote, bottom - kindling in, ash out. Gas over the tank is flared. Shift + empty hand - take the coke, or if none - the coal and kindling.
+
+Disassembly Table
+-----------------
+Throw an item on the table and right-click: takes one apart, sneak + right-click with an empty hand - the whole stack. Each part has a 50% chance to come out whole, a broken one gives half of its metal in nuggets. Worn items give less, blueprints and enchantments are lost. Left-click - take the item back. Takes machines, weapons, tools, armor and uniforms; not raw materials, food or items with something inside.
+
+Discharge Hatch
+---------------
+Right next to an excavator. Unloads through its face into a chest or a cart. Sneak+empty hand - mode.
+
+Evaporator
+----------
+1000 mB of solution takes 250 mB of steam, up to 8 loads in 10 s. Seawater → salt, lye → 2 potash, fresh water → distilled water, wash → 150 mB of alcohol and stillage. Vessel 2x2x3: the controller facing you is the bottom-left block, plus 11 shells to the right, back and up. Leave room below. Steam goes into the inlet at the bottom left of any wall, the solution goes in from the top. Below, alcohol leaves at the front right and condensate at the back left; condensate may be left uncollected. Solids: a hopper under the bottom, or Shift + empty hand.
+
+Gas Furnace
+-----------
+A plain furnace fired by gas: smelts and bakes everything a vanilla furnace does, no coal by hand. Gas by pipe: coke, wood, petroleum gas, biogas; heat per item is the same as coal in a furnace (100 mB of coke gas, 200 of wood gas, 46 of petroleum gas, 13 of biogas). Controller of a lying 2x2x3 vessel: place it facing you - it is the bottom-left block of the end; 11 more gas furnace shells go 1 right, 1 up and 3 deep. Without the vessel it stands; assembled, it smelts up to 4 items per 10 s. Pipes and hoppers attach to the ends (front or back, any of the 8 blocks), through the end face only; sides and roof are blind. The vessel pushes products itself into a chest, hopper or machine right against an end (a hopper whose spout points into the vessel is skipped - that is input).
+
+High-Pressure Steam Engine
+--------------------------
+Steam -> shaft power, five times the small engine. Idles on 10 % steam, a redstone signal stops it. Shaft goes into the ends (left and right of the face). Shafts run straight, turn with a gearbox, machines are driven by a belt from a pulley.
+
+Lead Chamber
+------------
+Sulfur or pyrite + 500 mB steam → 400 mB sulfuric acid, up to 2 batches in 10 s. Saltpeter is the catalyst, 1 per 8 batches. Assembly: this block is the furnace, door facing you. Above it and behind it, in a row, go 2 lead sections. A bronze pipe under the far section is the drain, a bronze pipe on top of it is the exhaust. Steam goes into the inlet on the end above the door. Sulfur and saltpeter go into the furnace.
+
+Lined Barrel
+------------
+Barrel: break it - the liquid stays inside, place it - full again. Buckets, pipes, cells.
+
+Mine Cage Winch
+---------------
+The cage carries people along a shaft. The winch stands over the shaft facing the landings and runs on a belt from a pulley. A 1x1 shaft right below it - a cage for one; a cage sheave right beside it - a 2x2 shaft going back from the face and a cage for four, twice the power. A stop is a landing block in the floor next to the shaft, on the winch face side. Right click a landing or give it redstone - call, right click the cage - get in, W/S - up/down to the next landing (hold to pass it), Shift at a landing - get out. A gate on the landing opens by itself when the cage is there. Without a turning shaft the cage will not go up and creeps down on the brake.
+
+Mixer
+-----
+Lead-lined vat with a stirrer: mixes two liquids, no heat or pressure. Nitric + sulfuric = mixed acid, nitric + hydrochloric = aqua regia, distilled water + methanol/bioethanol = coolant, water + CF powder (in the slot) = construction foam for the sprayer, water + wood ash (in the slot) = lye (150 mB per ash in 5 s). Small shaft (1 hp) or by hand: sneak + empty hand, twice slower.
+
+Oil Well
+--------
+Derrick above the wellhead, 4+ blocks in a column. Drilling: 20 m per well casing + 250 mB water, drive - shaft (6 hp) or steam. Reservoir at 150-1500 m: oil, water (dry hole) or no trap. Then it gushes by itself; when it stops - pump jack (shaft 4 hp or steam). Gas goes to a tank, full - flared.
+
+Sawmill
+-------
+Driven by a belt from a pulley. Takes logs from the chest above, puts planks and sawdust into the chest below. Log -> 5 planks, sawdust per 2 logs.
+
+Shaft-Driven Pump
+-----------------
+Place right above water, driven by a belt from a pulley. Feeds adjacent boilers, tanks and pipes. By the sea Sneak + empty hand - fresh/seawater.
+
+Silo Outlet
+-----------
+Silo: the outlet sits in a ring of 8 walls, 3x3 layers of walls above it, the hatch in the centre of the top layer. One bulk material (ore, crushed ore, coal, coke, sand, gravel, clay, grain, seeds), load into the hatch, unload with a hopper/pipe under the outlet, comparator. 2304 per layer; height: brick 4 layers, steel 8, concrete 12.
+
+Skip Loading Bin (retired)
+--------------------------
+Retired together with the skip (a mine cage took its place). Gives back what is inside: by hand, hopper, pipe. Break it.
+
+Slaughter Machine
+-----------------
+A knife on a crank driven by a shaft (2 hp): kills an adult farm animal in the stall right in front of its face, a stroke every 5 s. Leaves babies, tamed and name-tagged animals alone. Picks up meat, leather and bones and hands them to a chest behind or below. Fence the stall: one block, entered from the fattening pen.
+
+Stamp Mill
+----------
+Batch of up to 8: copper, tin, iron, lead, silver, gold, nickel ore -> crushed ore (1:1.5), crushed ore -> dust (1:1), other ore -> dust (1:1.5), cobble -> gravel, gravel -> sand + stone dust + flint, redstone ore -> + cinnabar (1 per 4), ear -> 2 flour + straw (corn -> 2 cornmeal + straw; quern and mortar give 1 flour, no straw). Needs a Drive Unit on top; the belt from a pulley goes into it.
+
+Steam Autoclave
+---------------
+Under steam pressure: 2 latex + sulfur → 4 rubber (with 25 mB formaldehyde in the tank - 5, twice as fast); 500 mB seed oil + sulfur → 1 rubber (factice); 3 wooden slabs + 250 mB creosote (or 100 mB phenol) → 2 ties; 3 string → 4 sterile bandages. Controller of a lying 2x2x3 vessel: place it facing you - it is the bottom-left block of the end; 11 more autoclave shells go 1 right, 1 up and 3 deep. Without the vessel it stands; the vessel runs up to 4 recipes at once (steam and output x4). Pipes and hoppers attach to the ends (front or back, any of the 8 blocks), through the end face only; sides and roof are blind. The vessel pushes products itself into a chest, hopper or machine right against an end (a hopper whose spout points into the vessel is skipped - that is input).
+
+Steam Engine
+------------
+Steam -> shaft power. Without load it idles and keeps the shaft turning on 10 % steam; a redstone signal stops it. Shaft goes into the ends (left and right of the face). Shafts run straight, turn with a gearbox, machines are driven by a belt from a pulley.
+
+Steam Excavator
+---------------
+Digs a 5x5 square behind itself (opposite its face), layer by layer, to the bottom, past a 1-block berm - the machine stays on solid ground. Boom sections on top widen it: up to 4, 13x13, x1.5 power each. Heavy drive: a pulley or a shaft end right against it, the belt goes onto that pulley. Sneak+empty hand - dig/backfill. Hatches go right next to it. Redstone - pause.
+
+Steam Hammer
+------------
+Ingot + 100 mB steam -> plate. 9 plates + 400 mB steam -> dense plate (pack forging: copper, tin, bronze, gold, iron, steel, lead). Needs a Drive Unit on top: a steam pipe or a belt from a pulley goes into it (with the belt - no steam).
+
+Steam Reaper
+------------
+A cutter bar driven by a shaft (4 hp): reaps the ripe crops on farmland in the 9x9 square in front of its face, a plant every 0.5 s, and resows at once with a seed from the harvest (Pam's crops without seeds are resown for free). Wheat, carrots, potatoes, all of Pam's; IC2 crop sticks at optimal size, the stick and the genes stay; pumpkins and melons are left alone. The harvest goes to the chest behind or below, ears to the stamp mill.
+
+Steel Barrel
+------------
+Barrel: break it - the liquid stays inside, place it - full again. Buckets, pipes, cells.
+
+Tree Feller
+-----------
+A pendulum saw on a shaft (4 hp): fells trees in the 5x5 square in front of its face, top down, a log every 2 s. Needs an axe in the slot (1 durability per log). Takes anything that drops as a log: vanilla, 2x2 dark oak, Forestry trees. Leaves are left alone. Saplings dropped in the zone are picked up into the sapling slot and planted on the stumps of felled trees (the first planting is by hand); extra ones go to the output, for the ash pit; Shift + empty hand also takes the sapling stock. Fells the butt log up to 2 blocks below the machine. Logs go to the chest behind or below.
+
+Wire Drawing Mill
+-----------------
+Ingot -> bare wire (up to 4 ingots at once): copper 3, tin 3, gold 4, iron 4; with turpentine in the tank (10 mB per ingot) - 1 more. Driven by a belt from a pulley, into any side but the face.
+
+Wood Distillation Retort
+------------------------
+Vertical retort: a 2x2 column 4 high (this block is the firebox, bottom-left of the face, + 15 shells); without the column it stands. 4 charges of 64, 5-minute cycle. Logs -> 64 charcoal + 2560 mB wood gas + 1280 mB creosote + 6400 mB pyroligneous acid; saplings -> 16 charcoal, gas and acid; sawdust -> 16 charcoal dust (for gunpowder); IC2 bio chaff -> 8 charcoal and gas. Kinds never mix. Pipes and hoppers go to the front or back of the column, by tier from the bottom: 1 (firebox) - kindling in, charcoal, dust and ash out; 2 - creosote; 3 - pyroligneous acid; 4 (top) - gas out and feed in (loading hatch). Kindling (not feed) only dries the first charge, then it runs on its own gas; keeps 1000 mB of gas for itself. No ash - it stays in the charcoal.
+
+==============================================================================
+ERA 3 - electricity (~1880-1910)
+==============================================================================
+
+Contact Apparatus
+-----------------
+Sulfur + 500 mB water + 100 mB steam → 500 mB sulfuric acid in 5 s. Column 2x2x3: controller + 11 enamelled shells, up to 4 batches at once; stands without the column. Platinum nugget catalyst, 1 per 64 batches.
+
+Design Bureau
+-------------
+Blueprints by your own engineers: prototype samples (destroyed in testing) + 8 paper + ink (ink sac / black dye), one to three days. Late blueprints need a base - the previous blueprint, not consumed. Recipes in NEI. Shift + empty hand: take the blueprint, or if none and idle, get back everything loaded.
+
+Diesel Controller (Radiator)
+----------------------------
+Controller of a 3x3 multiblock in crankcase: face outward (radiator), along the axis behind it - cylinders (1-6, 25 hp each), the head (shaft or EU generator). Behind the face layer, in the crankcase: a fuel inlet (diesel fuel; mazut - slow-running, 60% power) and exactly one exhaust. No water or gas needed. Click - status.
+
+Drive Coupling
+--------------
+The belt from a pulley goes into it, it feeds the machine right next to it: between the belt and an IC2 lathe, a Railcraft rolling machine or a Forestry machine (carpenter, squeezer, still, fermenter...; right next to it, not into BC pipes). Right-click with an IC2 electric motor to fit it: the coupling becomes a motor, takes EU from a cable, turns the shaft itself and feeds a machine right next to it without a shaft. LV - 50 hp, MV - 200, 1 hp = 0.625 EU/t, idling - 10 %. Sneak + empty hand - take the motor out; without a motor - disengage.
+
+Electric Crucible Furnace
+-------------------------
+Same alloys as the crucible furnace, but on current: no fuel, no ash. Coke is only a charge for silicon (2 sand + 1 coke). Up to 16 portions at once, 400 EU per item. The grid sets the speed: LV is slow, MV four times faster, HV twice as fast again. The furnace is 2x2x2: controller with the shutter facing you is the bottom-left block, plus 7 shells; a furnace transformer two blocks high stands against its side and takes the cable. Pipes and hoppers go to the front and the back.
+
+Electrolytic Cell
+-----------------
+Current up to 512 EU/t (HV). Aluminum (Hall-Heroult): 2 alumina + 1 coke (anode, burns) -> ingot, 50,000 EU. Refining: 8 copper dust + copper vitriol or 8 nickel dust + sulfur -> 8 ingots, 8,000 EU, anode slime (copper 40 %, nickel 60 % of a batch). Alumina: bauxite or clay + sulfuric acid -> aluminum sulfate (chem reactor) + ammonia -> alumina.
+
+Fractionating Column Section
+----------------------------
+Trays with a side draw, a block of the 2x2 tower. In the still layer - oil and steam in, fuel oil out; above, a pipe on a section takes the cut of its layer: top to bottom gas, gasoline, kerosene, diesel.
+
+Frasch Well
+-----------
+Place above a native sulfur deposit or a salt dome, with a Sulfur Cooler on top: solid sulfur leaves it into a chest or pipe right next to it. Steam goes into the nozzle to the right of the face. Sulfur: finds blocks below (3x3) down to bedrock, then the dome cap - 1000 mB steam -> 4 sulfur per 10 s. Dome salt: 1000 mB water -> 1000 mB brine per 5 s, no steam. No digging.
+
+Heavy Excavator
+---------------
+9x9 square behind itself (opposite its face), past a berm, twice as fast. Boom sections on top: up to 3, 21x21, x1.5 power each. Heavy drive: a pulley or a shaft end right against it, the belt goes onto that pulley. Sneak+empty hand - dig/backfill. Hatches go right next to it. Redstone - pause.
+
+Shukhov Atmospheric Column
+--------------------------
+Steam-heated 2x2 tower: this machine is a corner of the still (the column extends right and back from its face), 3 sections next to it make the still layer; 4 layers of 2x2 sections on top. Batch 4000 mB oil + 2000 mB steam -> gas 120, gasoline 800, kerosene 480, diesel 1000, fuel oil 1600. Oil and steam into the still (machine or its sections), fuel oil from the still, cuts from the sections of their layer. Creosote (tar) instead of oil: toluene 400, phenol 1000, creosote 1800 from the layers, 8 naphthalene and 8 pitch from the machine (hopper).
+
+Steam Turbine Hub
+-----------------
+Controller of a 3x3 multiblock: face outward, stages along the axis behind it (1-6), then the head (shaft or LV..EV EU generator), casing all around. Behind the face layer, in the casing: at least one steam inlet hatch and exactly one exhaust hatch (open, or a condenser with cooling water - more power). Steam only under load, ~30 s to spin up. The head joins a shaft along its axis.
+
+Steam Turbine Reduction Gear
+----------------------------
+Place against a formed Railcraft steam turbine. Takes shaft power straight into BuildCraft kinesis pipes (wooden) and adjacent RF machines: 800 RF/t per turbine. Steam is used only under load.
+
+==============================================================================
+ERA 4 - oil and electricity at scale (~1910-1945)
+==============================================================================
+
+Gas Turbine Hub
+---------------
+Controller of a 3x3 multiblock in heat-resistant casing: face outward, along the axis behind it - compressor stages (1-3), a combustion chamber, turbine stages (no more than compressor stages), the head (shaft or EU generator). Behind the face layer, in the casing: a fuel inlet (gases, biogas, kerosene) and exactly one open exhaust. No water needed, starts in 5 s, but the compressor eats over half and burns fuel at idle. The intake is open, like a jet engine: the 3x3 layer in front of the face must be air or fence (fences, iron bars), else it won't run. While running it sucks in for 4 blocks, harder with speed: a living thing at the face dies, the compressor and stages are wrecked, dropped items are gone. A fence right at the face is a guard grille.
+
+High-Pressure Reactor
+---------------------
+Everything the steam reactor does, three times faster. Plus ammonia + water (+platinum) → nitric acid (Ostwald); coal + hydrogen + creosote → oil (Bergius); toluene + natural gas → phenol (cumene process). Controller of a lying 2x2x3 vessel: place it facing you - it is the bottom-left block of the end; 11 more HP reactor shells go 1 right, 1 up and 3 deep. Without the vessel it stands; the vessel runs up to 4 recipes at once (steam and output x4). Pipes and hoppers attach to the ends (front or back, any of the 8 blocks), through the end face only; sides and roof are blind. The vessel pushes products itself into a chest, hopper or machine right against an end (a hopper whose spout points into the vessel is skipped - that is input).
+
+Linde Air Separation Plant
+--------------------------
+Liquefies air and splits it into liquid oxygen and nitrogen. Build: 2x2x4 column - this block is the bottom left of the face, the rest is jacket; 1x2x2 heat exchanger boxes on both sides of the column at blocks 2-3 of its height. Under the boxes - blowers on a shaft (up to 4): each blows into the box above it. Batch x4: 40 blowing cycles + 2000 water -> 12000 nitrogen + 4000 liquid oxygen. Pipes to the column: bottom - oxygen and water, top - nitrogen.
+
+==============================================================================
+ERA 5 - atom and space
+==============================================================================
+
+Calutron
+--------
+Electromagnetic isotope separation: natural uranium dioxide -> small U-235 + 3 U-238 (tails). Racetrack: a 5x3 ring, 2 high, around the console, magnets and chambers alternating (corners are magnets), 7 tanks per batch. Field - cable to any magnet, 768 EU/t always while the ring is assembled (redstone - off). Beam - cable to the console, 50 000 EU per dioxide, up to 3584 EU/t. Idle without the ring or the field.
+
+Reactor Steam Generator
+-----------------------
+IC2 fluid reactor hot coolant + water -> Railcraft steam + cooled coolant back to the reactor. Steam goes up, coolant goes down.

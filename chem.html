@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Химия — Zavod</title><link rel="stylesheet" href="style.css?v=e3fba9a2"></head><body><header><h1><a href="index.html" style="color:inherit;text-decoration:none">Zavod</a></h1><span class="sub">справочник инженера</span><nav class="top"><a href="index.html">Главная</a><a href="machines.html">Машины</a><a href="changes.html">Что изменено</a><a href="recipes.html">Рецепты</a><a href="ores.html">Руды</a><a href="oil.html">Нефть</a><a href="chem.html" class="on">Химия</a><a href="mods.html">Моды</a><a href="planner.html">Конструктор</a><a href="pack/play.html">Скачать</a></nav><a class="lang" href="en/chem.html">English</a></header><main><p class="lead">Что из чего получается и где — по процессам, от золы и селитры до урана. Числа — из рецептов в коде мода.</p>
+<p class="dim">Плашка — продукт, картинка — машина (клик — её страница), пунктирная рамка — верстак, печь или бочка. Число у стрелки — сколько на партию, «/» — по вариантам плашки. Под машиной — эпоха, пар и вода на партию. Синий пунктир — возврат в цикл. Пар, воду и топку не рисуем — это общие трубы завода.</p>
+<ul class="toc"><li><a href="#alkali">Щёлочи, соль, известь</a></li><li><a href="#sulfur">Сера и серная кислота</a></li><li><a href="#nitrogen">Азот: селитра, азотная, аммиак</a></li><li><a href="#wood">Лесохимия</a></li><li><a href="#coke">Коксохимия</a></li><li><a href="#petro">Нефтехимия</a></li><li><a href="#plastics">Пластмассы, лаки, резина, стройка</a></li><li><a href="#explosives">Взрывчатка</a></li><li><a href="#metals">Металлы: флотация, растворение, аффинаж</a></li><li><a href="#alu_u">Глинозём и уран</a></li><li><a href="#ferment">Брожение, спирт, газы</a></li></ul>
+<h2 id="alkali">Щёлочи, соль, известь</h2>
+<p>Самое начало: зола, щёлок, поташ, соль, известь — всё на огне и без кислот. Золы с топок мало: зольная яма жжёт солому, листву и саженцы ради золы. Поташ идёт в селитряницу и оптическое стекло, соль — в реторту, известь — в жижку, автоклав и бетон.</p>
+<svg class="flow" viewBox="0 0 1791 564" style="max-width:1791px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Щёлочи, соль, известь">
+<defs><marker id="aralkali" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adalkali" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M372,72 C430,72 430,72 489,72" class="ln" marker-end="url(#aralkali)"/>
+<path d="M579,72 C638,72 638,72 697,72" class="ln" marker-end="url(#aralkali)"/>
+<path d="M781,72 C839,72 839,253 898,253" class="ln" marker-end="url(#aralkali)"/>
+<path d="M781,376 C839,376 839,253 898,253" class="ln" marker-end="url(#aralkali)"/>
+<path d="M988,253 C1067,253 1067,310 1145,310" class="ln" marker-end="url(#aralkali)"/>
+<path d="M781,72 C841,72 841,367 901,367" class="ln" marker-end="url(#aralkali)"/>
+<path d="M781,376 C841,376 841,367 901,367" class="ln" marker-end="url(#aralkali)"/>
+<path d="M985,367 C1065,367 1065,310 1145,310" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1234,310 C1313,310 1313,292 1391,292" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1475,292 C1555,292 1555,349 1635,349" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1234,310 C1302,310 1302,406 1370,406" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1497,406 C1566,406 1566,349 1635,349" class="ln" marker-end="url(#aralkali)"/>
+<path d="M265,250 C366,250 366,186 468,186" class="ln" marker-end="url(#aralkali)"/>
+<path d="M601,186 C649,186 649,250 697,250" class="ln" marker-end="url(#aralkali)"/>
+<path d="M265,250 C368,250 368,315 471,315" class="ln" marker-end="url(#aralkali)"/>
+<path d="M598,315 C647,315 647,250 697,250" class="ln" marker-end="url(#aralkali)"/>
+<path d="M255,417 C362,417 362,417 469,417" class="ln" marker-end="url(#aralkali)"/>
+<path d="M600,417 C648,417 648,430 697,430" class="ln" marker-end="url(#aralkali)"/>
+<path d="M781,430 C829,430 829,469 877,469" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1010,469 C1058,469 1058,469 1106,469" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1274,469 C1332,469 1332,508 1391,508" class="ln" marker-end="url(#aralkali)"/>
+<path d="M781,376 C1086,376 1086,508 1391,508" class="ln" marker-end="url(#aralkali)"/>
+<path d="M1475,508 C1534,508 1534,508 1593,508" class="ln" marker-end="url(#aralkali)"/>
+<rect x="24" y="52" width="348" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_straw.png" x="30" y="56" width="32" height="32" class="px"/>
+<image href="img/ci_ore_treeleaves.png" x="64" y="56" width="32" height="32" class="px"/>
+<image href="img/ci_ore_treesapling.png" x="98" y="56" width="32" height="32" class="px"/>
+<text x="252" y="76" class="pt">Солома / листва / саженцы / мякина</text>
+<a href="ash_pit.html"><image href="img/ash_pit.png" x="502" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="534" y="118" class="nm">Зольная яма</text></a><text x="534" y="133" class="ut">эпоха 1</text>
+<rect x="697" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_ash.png" x="703" y="56" width="32" height="32" class="px"/>
+<text x="759" y="76" class="pt">Зола</text>
+<rect x="697" y="356" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="703" y="360" width="32" height="32" class="px"/>
+<text x="759" y="380" class="pt">Вода</text>
+<a href="leach_vat.html"><image href="img/leach_vat.png" x="911" y="221" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="943" y="299" class="nm">Зольный чан</text></a><text x="943" y="314" class="ut">эпоха 1</text>
+<rect x="1145" y="290" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_lye.png" x="1151" y="294" width="32" height="32" class="px"/>
+<text x="1210" y="314" class="pt">Щёлок</text>
+<a href="mixer.html"><image href="img/mixer.png" x="911" y="335" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="943" y="413" class="nm">Смеситель</text></a><text x="943" y="428" class="ut">эпоха 2</text>
+<a href="salt_pan.html"><image href="img/salt_pan.png" x="1401" y="260" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1433" y="338" class="nm">Солеварня</text></a><text x="1433" y="353" class="ut">эпоха 1</text>
+<rect x="1635" y="329" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_potash.png" x="1641" y="333" width="32" height="32" class="px"/>
+<text x="1700" y="353" class="pt">Поташ</text>
+<a href="evaporator.html"><image href="img/mb_evaporator.png" x="1401" y="374" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1433" y="452" class="nm">Выпарной аппарат</text></a><text x="1433" y="467" class="ut">эпоха 2 · пар 250</text>
+<rect x="130" y="230" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_saltwater.png" x="136" y="234" width="32" height="32" class="px"/>
+<text x="218" y="254" class="pt">Морская вода</text>
+<a href="salt_pan.html"><image href="img/salt_pan.png" x="502" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="534" y="232" class="nm">Солеварня</text></a><text x="534" y="247" class="nt">или пресная у моря</text><text x="534" y="262" class="ut">эпоха 1 · пар 250</text>
+<rect x="697" y="230" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_salt.png" x="703" y="234" width="32" height="32" class="px"/>
+<text x="759" y="254" class="pt">Соль</text>
+<a href="evaporator.html"><image href="img/mb_evaporator.png" x="502" y="283" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="534" y="361" class="nm">Выпарной аппарат</text></a><text x="534" y="376" class="ut">эпоха 2 · пар 250</text>
+<rect x="140" y="397" width="115" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_limestone.png" x="146" y="401" width="32" height="32" class="px"/>
+<text x="218" y="421" class="pt">Известняк</text>
+<rect x="474" y="397" width="121" height="40" rx="4" class="hs"/><text x="534" y="422" class="ht">верстак + молот</text>
+<rect x="697" y="410" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_chalk.png" x="703" y="414" width="32" height="32" class="px"/>
+<text x="759" y="434" class="pt">Мел</text>
+<rect x="882" y="449" width="123" height="40" rx="4" class="hs"/><text x="943" y="474" class="ht">печь</text><text x="943" y="503" class="nt">или известняк → ×2</text>
+<rect x="1106" y="449" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_quicklime.png" x="1112" y="453" width="32" height="32" class="px"/>
+<text x="1210" y="473" class="pt">Негашёная известь</text>
+<rect x="1396" y="488" width="74" height="40" rx="4" class="hs"/><text x="1433" y="513" class="ht">бочка</text>
+<rect x="1593" y="488" width="174" height="40" rx="3" class="pill"/>
+<image href="img/ci_limemilk.png" x="1599" y="492" width="32" height="32" class="px"/>
+<text x="1700" y="512" class="pt">Известковое молоко</text>
+<text x="460" y="68" class="lb">×4 / ×8 / ×2</text>
+<text x="667" y="68" class="lb">×1</text>
+<text x="839" y="158" class="lb">×8</text>
+<text x="839" y="311" class="lb">1000 mB</text>
+<text x="1027" y="255" class="lb">1000 mB</text>
+<text x="841" y="215" class="lb">×1</text>
+<text x="841" y="368" class="lb">150 mB</text>
+<text x="1025" y="357" class="lb">150 mB</text>
+<text x="1352" y="290" class="lb">1000 mB</text>
+<text x="1515" y="294" class="lb">×2</text>
+<text x="1336" y="392" class="lb">1000 mB</text>
+<text x="1531" y="396" class="lb">×2</text>
+<text x="417" y="188" class="lb">1000 mB</text>
+<text x="624" y="188" class="lb">×1</text>
+<text x="420" y="304" class="lb">1000 mB</text>
+<text x="622" y="304" class="lb">×1</text>
+<text x="672" y="425" class="lb">×2</text>
+<text x="853" y="461" class="lb">×1</text>
+<text x="1082" y="465" class="lb">×1</text>
+<text x="1563" y="504" class="lb">250 mB</text>
+</svg>
+<h2 id="sulfur">Сера и серная кислота</h2>
+<p>Серная — узел всей химии: без неё нет ни одной кислоты реторты, купороса, удобрения, глинозёма и урана. Сера — руда, скважина Фраша (см. «Нефть») и побочка: газификация угля и гидроочистка мазута. Свинцовая камера ест селитру как катализатор, контактный аппарат — воду и платину, зато вчетверо быстрее.</p>
+<svg class="flow" viewBox="0 0 1715 380" style="max-width:1715px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Сера и серная кислота">
+<defs><marker id="arsulfur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adsulfur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M119,72 C170,72 170,72 222,72" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M117,126 C169,126 169,72 222,72" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M355,72 C419,72 419,72 484,72" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M355,72 C409,72 409,136 463,136" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M119,201 C172,201 172,201 225,201" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M126,255 C175,255 175,201 225,201" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M352,201 C426,201 426,244 500,244" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M352,201 C407,201 407,136 463,136" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M632,136 C688,136 688,282 744,282" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M599,298 C671,298 671,282 744,282" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M871,282 C940,282 940,225 1010,225" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M632,136 C686,136 686,168 741,168" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M645,190 C693,190 693,168 741,168" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M117,126 C429,126 429,168 741,168" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M874,168 C942,168 942,225 1010,225" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M1198,279 C1246,279 1246,234 1294,234" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M1158,225 C1226,225 1226,234 1294,234" class="ln" marker-end="url(#arsulfur)"/>
+<path d="M1427,234 C1475,234 1475,234 1523,234" class="ln" marker-end="url(#arsulfur)"/>
+<rect x="30" y="52" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_coal.png" x="36" y="56" width="32" height="32" class="px"/>
+<text x="95" y="76" class="pt">Уголь</text>
+<rect x="33" y="106" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="39" y="110" width="32" height="32" class="px"/>
+<text x="95" y="130" class="pt">Вода</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="256" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="288" y="118" class="nm">Химический реактор</text></a><text x="288" y="133" class="nt">газификация угля</text><text x="288" y="148" class="ut">эпоха 2 · пар 500</text>
+<rect x="484" y="52" width="128" height="40" rx="3" class="pill"/>
+<image href="img/ci_syngas.png" x="490" y="56" width="32" height="32" class="px"/>
+<text x="568" y="76" class="pt">Водяной газ</text>
+<rect x="463" y="116" width="169" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsulfur.png" x="469" y="120" width="32" height="32" class="px"/>
+<image href="img/ci_ore_orepyrite.png" x="503" y="120" width="32" height="32" class="px"/>
+<text x="585" y="140" class="pt">Сера / пирит</text>
+<rect x="30" y="181" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_mazut.png" x="36" y="185" width="32" height="32" class="px"/>
+<text x="95" y="205" class="pt">Мазут</text>
+<rect x="24" y="235" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_hydrogen.png" x="30" y="239" width="32" height="32" class="px"/>
+<text x="95" y="259" class="pt">Водород</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="256" y="169" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="288" y="247" class="nm">Реактор высокого</text><text x="288" y="262" class="nm">давления</text></a><text x="288" y="277" class="nt">гидроочистка</text><text x="288" y="292" class="ut">эпоха 4 · пар 250</text>
+<rect x="500" y="224" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_fuel.png" x="506" y="228" width="32" height="32" class="px"/>
+<text x="568" y="248" class="pt">Бензин</text>
+<rect x="497" y="278" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsaltpeter.png" x="503" y="282" width="32" height="32" class="px"/>
+<text x="568" y="302" class="pt">Селитра</text>
+<a href="lead_chamber.html"><image href="img/mb_lead_chamber.png" x="775" y="250" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="807" y="328" class="nm">Свинцовая камера</text></a><text x="807" y="343" class="ut">эпоха 2 · пар 500</text>
+<rect x="1010" y="205" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_sulfuricacid.png" x="1016" y="209" width="32" height="32" class="px"/>
+<text x="1104" y="229" class="pt">Серная кислота</text>
+<rect x="451" y="170" width="194" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_nuggetplatinum.png" x="457" y="174" width="32" height="32" class="px"/>
+<text x="568" y="194" class="pt">Платина — катализатор</text>
+<a href="contact_apparatus.html"><image href="img/mb_contact_apparatus.png" x="775" y="136" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="807" y="214" class="nm">Контактный аппарат</text></a><text x="807" y="229" class="ut">эпоха 3 · пар 100</text>
+<rect x="970" y="259" width="228" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_phosphor.png" x="976" y="263" width="32" height="32" class="px"/>
+<image href="img/ci_ore_dyewhite.png" x="1010" y="263" width="32" height="32" class="px"/>
+<text x="1121" y="283" class="pt">Фосфор / костная мука</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1328" y="202" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1360" y="280" class="nm">Химический реактор</text></a><text x="1360" y="295" class="ut">эпоха 2</text>
+<rect x="1523" y="214" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_fertilizercompound.png" x="1529" y="218" width="32" height="32" class="px"/>
+<text x="1627" y="238" class="pt">Сложное удобрение</text>
+<text x="144" y="68" class="lb">×4</text>
+<text x="169" y="95" class="lb">1000 mB</text>
+<text x="452" y="68" class="lb">96 mB</text>
+<text x="409" y="100" class="lb">×1</text>
+<text x="145" y="197" class="lb">1000 mB</text>
+<text x="150" y="245" class="lb">500 mB</text>
+<text x="463" y="235" class="lb">600 mB</text>
+<text x="407" y="164" class="lb">×2</text>
+<text x="688" y="205" class="lb">×1</text>
+<text x="634" y="292" class="lb">×1</text>
+<text x="905" y="272" class="lb">400 mB</text>
+<text x="686" y="148" class="lb">×1</text>
+<text x="668" y="184" class="lb">×1</text>
+<text x="429" y="143" class="lb">500 mB</text>
+<text x="907" y="170" class="lb">500 mB</text>
+<text x="1221" y="270" class="lb">×2 / ×4</text>
+<text x="1191" y="222" class="lb">500 mB</text>
+<text x="1499" y="230" class="lb">×4</text>
+</svg>
+<h2 id="nitrogen">Азот: селитра, азотная, аммиак</h2>
+<p>Ранний азот — только селитряница: органика с золой гниёт сутки. Азотная — из селитры и серной в реторте; часть азотной можно вернуть в селитру через золу. Аммиак сначала — побочка коксования, в эпоху 4 — Габер, и из аммиака Оствальд даёт азотную без селитры.</p>
+<svg class="flow" viewBox="0 0 1730 675" style="max-width:1730px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Азот: селитра, азотная, аммиак">
+<defs><marker id="arnitrogen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adnitrogen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M220,88 C278,88 278,88 337,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M206,142 C272,142 272,88 337,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M164,250 C250,250 250,88 337,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M427,88 C509,88 509,88 591,88" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M693,88 C764,88 764,137 835,137" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M196,196 C515,196 515,137 835,137" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M962,137 C1010,137 1010,225 1058,225" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1177,433 C1243,433 1243,433 1309,433" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1213,225 C1261,225 1261,433 1309,433" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1442,433 C1502,669 642,669 642,108" class="ln d" marker-end="url(#adnitrogen)"/>
+<path d="M164,304 C241,304 241,231 319,231" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M196,196 C257,196 257,231 319,231" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M446,231 C505,231 505,231 564,231" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M166,358 C241,358 241,345 316,345" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M449,345 C521,345 521,409 594,409" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M173,474 C246,474 246,474 319,474" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M164,528 C241,528 241,474 319,474" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M216,582 C267,582 267,474 319,474" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M446,474 C520,474 520,409 594,409" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M689,409 C762,409 762,314 835,314" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M739,314 C787,314 787,314 835,314" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M164,250 C499,250 499,314 835,314" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M962,314 C1010,314 1010,225 1058,225" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1213,225 C1273,225 1273,205 1333,205" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M196,196 C764,196 764,205 1333,205" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1417,205 C1481,205 1481,205 1544,205" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1213,225 C1273,225 1273,319 1333,319" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M719,231 C1026,231 1026,319 1333,319" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1417,319 C1484,319 1484,319 1551,319" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M689,409 C999,409 999,547 1309,547" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1213,225 C1261,225 1261,547 1309,547" class="ln" marker-end="url(#arnitrogen)"/>
+<path d="M1442,547 C1490,547 1490,547 1538,547" class="ln" marker-end="url(#arnitrogen)"/>
+<rect x="24" y="68" width="196" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_fertilizerbio.png" x="30" y="72" width="32" height="32" class="px"/>
+<image href="img/ci_forestry_mulch.png" x="64" y="72" width="32" height="32" class="px"/>
+<image href="img/ci_minecraft_rotten_flesh.png" x="98" y="72" width="32" height="32" class="px"/>
+<text x="176" y="92" class="pt">Органика ×4</text>
+<rect x="37" y="122" width="169" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_ash.png" x="43" y="126" width="32" height="32" class="px"/>
+<image href="img/ci_zavod_potash.png" x="77" y="126" width="32" height="32" class="px"/>
+<text x="159" y="146" class="pt">Зола / поташ</text>
+<rect x="80" y="230" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="86" y="234" width="32" height="32" class="px"/>
+<text x="142" y="254" class="pt">Вода</text>
+<a href="saltpeter_bed.html"><image href="img/saltpeter_bed.png" x="350" y="56" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="382" y="134" class="nm">Селитряница</text></a><text x="382" y="149" class="nt">сутки</text><text x="382" y="164" class="ut">эпоха 1</text>
+<rect x="591" y="68" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsaltpeter.png" x="597" y="72" width="32" height="32" class="px"/>
+<text x="662" y="92" class="pt">Селитра</text>
+<rect x="48" y="176" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_sulfuricacid.png" x="54" y="180" width="32" height="32" class="px"/>
+<text x="142" y="200" class="pt">Серная кислота</text>
+<a href="retort.html"><image href="img/retort.png" x="866" y="105" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="898" y="183" class="nm">Кирпичная реторта</text></a><text x="898" y="198" class="ut">эпоха 1</text>
+<rect x="1058" y="205" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitricacid.png" x="1064" y="209" width="32" height="32" class="px"/>
+<text x="1155" y="229" class="pt">Азотная кислота</text>
+<rect x="1093" y="413" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_ash.png" x="1099" y="417" width="32" height="32" class="px"/>
+<text x="1155" y="437" class="pt">Зола</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1343" y="401" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1375" y="479" class="nm">Химический реактор</text></a><text x="1375" y="494" class="ut">эпоха 2 · пар 100</text>
+<rect x="80" y="284" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_salt.png" x="86" y="288" width="32" height="32" class="px"/>
+<text x="142" y="308" class="pt">Соль</text>
+<a href="retort.html"><image href="img/retort.png" x="350" y="199" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="382" y="277" class="nm">Кирпичная реторта</text></a><text x="382" y="292" class="ut">эпоха 1</text>
+<rect x="564" y="211" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_hydrochloricacid.png" x="570" y="215" width="32" height="32" class="px"/>
+<text x="662" y="235" class="pt">Соляная кислота</text>
+<rect x="77" y="338" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_coal.png" x="83" y="342" width="32" height="32" class="px"/>
+<text x="142" y="362" class="pt">Уголь</text>
+<a href="coke_chamber.html"><image href="img/mb_coke_chamber.png" x="350" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="382" y="391" class="nm">Коксовая батарея</text></a><text x="382" y="406" class="nt">побочка коксования</text><text x="382" y="421" class="ut">эпоха 2</text>
+<rect x="594" y="389" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ammonia.png" x="600" y="393" width="32" height="32" class="px"/>
+<text x="662" y="413" class="pt">Аммиак</text>
+<rect x="71" y="454" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_hydrogen.png" x="77" y="458" width="32" height="32" class="px"/>
+<text x="142" y="478" class="pt">Водород</text>
+<rect x="80" y="508" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitrogen.png" x="86" y="512" width="32" height="32" class="px"/>
+<text x="142" y="532" class="pt">Азот</text>
+<rect x="28" y="562" width="188" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustiron.png" x="34" y="566" width="32" height="32" class="px"/>
+<text x="142" y="586" class="pt">Железо — катализатор</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="350" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="382" y="520" class="nm">Реактор высокого</text><text x="382" y="535" class="nm">давления</text></a><text x="382" y="550" class="nt">Габер</text><text x="382" y="565" class="ut">эпоха 4 · пар 500</text>
+<rect x="545" y="294" width="194" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_nuggetplatinum.png" x="551" y="298" width="32" height="32" class="px"/>
+<text x="662" y="318" class="pt">Платина — катализатор</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="866" y="282" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="898" y="360" class="nm">Реактор высокого</text><text x="898" y="375" class="nm">давления</text></a><text x="898" y="390" class="nt">Оствальд</text><text x="898" y="405" class="ut">эпоха 4 · пар 250</text>
+<a href="mixer.html"><image href="img/mixer.png" x="1343" y="173" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1375" y="251" class="nm">Смеситель</text></a><text x="1375" y="266" class="ut">эпоха 2</text>
+<rect x="1544" y="185" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_mixedacid.png" x="1550" y="189" width="32" height="32" class="px"/>
+<text x="1642" y="209" class="pt">Нитрующая смесь</text>
+<a href="mixer.html"><image href="img/mixer.png" x="1343" y="287" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1375" y="365" class="nm">Смеситель</text></a><text x="1375" y="380" class="ut">эпоха 2</text>
+<rect x="1551" y="299" width="141" height="40" rx="3" class="pill"/>
+<image href="img/ci_aquaregia.png" x="1557" y="303" width="32" height="32" class="px"/>
+<text x="1642" y="323" class="pt">Царская водка</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1343" y="515" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1375" y="593" class="nm">Химический реактор</text></a><text x="1375" y="608" class="ut">эпоха 2 · пар 100</text>
+<rect x="1538" y="527" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_ammonium_nitrate.png" x="1544" y="531" width="32" height="32" class="px"/>
+<text x="1642" y="551" class="pt">Аммиачная селитра</text>
+<text x="249" y="84" class="lb">×4</text>
+<text x="238" y="132" class="lb">×1</text>
+<text x="250" y="165" class="lb">1000 mB</text>
+<text x="468" y="84" class="lb">×1</text>
+<text x="728" y="89" class="lb">×1</text>
+<text x="515" y="162" class="lb">500 mB</text>
+<text x="985" y="142" class="lb">350 mB</text>
+<text x="1210" y="429" class="lb">×1</text>
+<text x="1261" y="325" class="lb">750 mB</text>
+<text x="1381" y="540" class="lb">×1</text>
+<text x="202" y="292" class="lb">×1</text>
+<text x="257" y="209" class="lb">500 mB</text>
+<text x="535" y="227" class="lb">500 mB</text>
+<text x="278" y="342" class="lb">×128</text>
+<text x="485" y="347" class="lb">640 mB</text>
+<text x="209" y="470" class="lb">1500 mB</text>
+<text x="202" y="518" class="lb">500 mB</text>
+<text x="241" y="566" class="lb">×1</text>
+<text x="482" y="463" class="lb">1000 mB</text>
+<text x="762" y="357" class="lb">1000 mB</text>
+<text x="762" y="310" class="lb">×1</text>
+<text x="499" y="278" class="lb">250 mB</text>
+<text x="985" y="300" class="lb">500 mB</text>
+<text x="1273" y="211" class="lb">500 mB</text>
+<text x="764" y="197" class="lb">500 mB</text>
+<text x="1513" y="201" class="lb">1000 mB</text>
+<text x="1273" y="268" class="lb">250 mB</text>
+<text x="871" y="236" class="lb">750 mB</text>
+<text x="1518" y="315" class="lb">1000 mB</text>
+<text x="999" y="474" class="lb">500 mB</text>
+<text x="1261" y="382" class="lb">500 mB</text>
+<text x="1514" y="543" class="lb">×2</text>
+</svg>
+<h2 id="wood">Лесохимия</h2>
+<p>Пиролизная печь гонит брёвна на древесный уголь, газ, креозот и жижку — числа ниже на одно бревно. Из жижки выходят метанол и ацетат кальция, из ацетата — ацетон (мел возвращается в цикл) или уксусная. Метанол — в формалин. Хвоя даёт скипидар и канифоль.</p>
+<svg class="flow" viewBox="0 0 1762 689" style="max-width:1762px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Лесохимия">
+<defs><marker id="arwood" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adwood" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M145,72 C211,72 211,72 277,72" class="ln" marker-end="url(#arwood)"/>
+<path d="M392,72 C476,72 476,72 560,72" class="ln" marker-end="url(#arwood)"/>
+<path d="M392,72 C479,72 479,126 567,126" class="ln" marker-end="url(#arwood)"/>
+<path d="M392,72 C476,72 476,180 560,180" class="ln" marker-end="url(#arwood)"/>
+<path d="M392,72 C463,72 463,234 534,234" class="ln" marker-end="url(#arwood)"/>
+<path d="M779,396 C827,396 827,297 875,297" class="ln" marker-end="url(#arwood)"/>
+<path d="M741,234 C808,234 808,297 875,297" class="ln" marker-end="url(#arwood)"/>
+<path d="M1008,297 C1067,297 1067,297 1127,297" class="ln" marker-end="url(#arwood)"/>
+<path d="M1008,297 C1056,297 1056,351 1104,351" class="ln" marker-end="url(#arwood)"/>
+<path d="M1252,351 C1300,351 1300,333 1348,333" class="ln" marker-end="url(#arwood)"/>
+<path d="M1481,333 C1545,333 1545,333 1610,333" class="ln" marker-end="url(#arwood)"/>
+<path d="M1481,333 C1541,683 638,683 638,416" class="ln d" marker-end="url(#adwood)"/>
+<path d="M1252,351 C1301,351 1301,447 1351,447" class="ln" marker-end="url(#arwood)"/>
+<path d="M1252,465 C1301,465 1301,447 1351,447" class="ln" marker-end="url(#arwood)"/>
+<path d="M1478,447 C1527,447 1527,447 1577,447" class="ln" marker-end="url(#arwood)"/>
+<path d="M1229,297 C1288,297 1288,561 1348,561" class="ln" marker-end="url(#arwood)"/>
+<path d="M1220,579 C1284,579 1284,561 1348,561" class="ln" marker-end="url(#arwood)"/>
+<path d="M1481,561 C1542,561 1542,561 1603,561" class="ln" marker-end="url(#arwood)"/>
+<path d="M172,186 C220,186 220,186 268,186" class="ln" marker-end="url(#arwood)"/>
+<path d="M401,186 C492,186 492,288 584,288" class="ln" marker-end="url(#arwood)"/>
+<path d="M401,186 C492,186 492,342 584,342" class="ln" marker-end="url(#arwood)"/>
+<path d="M692,288 C783,288 783,411 875,411" class="ln" marker-end="url(#arwood)"/>
+<path d="M715,450 C795,450 795,411 875,411" class="ln" marker-end="url(#arwood)"/>
+<path d="M1008,411 C1067,411 1067,411 1127,411" class="ln" marker-end="url(#arwood)"/>
+<path d="M692,342 C783,342 783,525 875,525" class="ln" marker-end="url(#arwood)"/>
+<path d="M729,525 C802,525 802,525 875,525" class="ln" marker-end="url(#arwood)"/>
+<path d="M1008,525 C1064,525 1064,525 1120,525" class="ln" marker-end="url(#arwood)"/>
+<rect x="50" y="52" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_logwood.png" x="56" y="56" width="32" height="32" class="px"/>
+<text x="118" y="76" class="pt">Брёвна</text>
+<a href="pyrolysis_oven.html"><image href="img/mb_pyrolysis_oven.png" x="302" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="334" y="118" class="nm">Пиролизная печь</text></a><text x="334" y="133" class="ut">эпоха 2</text>
+<rect x="560" y="52" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_coal_1.png" x="566" y="56" width="32" height="32" class="px"/>
+<text x="658" y="76" class="pt">Древесный уголь</text>
+<rect x="567" y="106" width="141" height="40" rx="3" class="pill"/>
+<image href="img/ci_woodgas.png" x="573" y="110" width="32" height="32" class="px"/>
+<text x="658" y="130" class="pt">Древесный газ</text>
+<rect x="560" y="160" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_creosote.png" x="566" y="164" width="32" height="32" class="px"/>
+<text x="658" y="184" class="pt">Креозот (смола)</text>
+<rect x="534" y="214" width="207" height="40" rx="3" class="pill"/>
+<image href="img/ci_pyroligneous.png" x="540" y="218" width="32" height="32" class="px"/>
+<text x="658" y="238" class="pt">Жижка (древесный уксус)</text>
+<rect x="497" y="376" width="282" height="40" rx="3" class="pill"/>
+<image href="img/ci_forestry_ash.png" x="503" y="380" width="32" height="32" class="px"/>
+<image href="img/ci_zavod_chalk.png" x="537" y="380" width="32" height="32" class="px"/>
+<image href="img/ci_limemilk.png" x="571" y="380" width="32" height="32" class="px"/>
+<text x="692" y="400" class="pt">Зола / мел / изв. молоко</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="909" y="265" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="941" y="343" class="nm">Химический реактор</text></a><text x="941" y="358" class="ut">эпоха 2 · пар 250</text>
+<rect x="1127" y="277" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_methanol.png" x="1133" y="281" width="32" height="32" class="px"/>
+<text x="1198" y="301" class="pt">Метанол</text>
+<rect x="1104" y="331" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_calcium_acetate.png" x="1110" y="335" width="32" height="32" class="px"/>
+<text x="1198" y="355" class="pt">Ацетат кальция</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1382" y="301" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1414" y="379" class="nm">Химический реактор</text></a><text x="1414" y="394" class="ut">эпоха 2 · пар 250</text>
+<rect x="1610" y="313" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_acetone.png" x="1616" y="317" width="32" height="32" class="px"/>
+<text x="1677" y="337" class="pt">Ацетон</text>
+<rect x="1104" y="445" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_sulfuricacid.png" x="1110" y="449" width="32" height="32" class="px"/>
+<text x="1198" y="469" class="pt">Серная кислота</text>
+<a href="retort.html"><image href="img/retort.png" x="1382" y="415" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1414" y="493" class="nm">Кирпичная реторта</text></a><text x="1414" y="508" class="ut">эпоха 1</text>
+<rect x="1577" y="427" width="161" height="40" rx="3" class="pill"/>
+<image href="img/ci_aceticacid.png" x="1583" y="431" width="32" height="32" class="px"/>
+<text x="1677" y="451" class="pt">Уксусная кислота</text>
+<rect x="1136" y="559" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="1142" y="563" width="32" height="32" class="px"/>
+<text x="1198" y="583" class="pt">Вода</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1382" y="529" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1414" y="607" class="nm">Химический реактор</text></a><text x="1414" y="622" class="ut">эпоха 2 · пар 100</text>
+<rect x="1603" y="541" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_formaldehyde.png" x="1609" y="545" width="32" height="32" class="px"/>
+<text x="1677" y="565" class="pt">Формалин</text>
+<rect x="24" y="166" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_logconifer.png" x="30" y="170" width="32" height="32" class="px"/>
+<text x="118" y="190" class="pt">Хвойные брёвна</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="302" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="334" y="232" class="nm">Химический реактор</text></a><text x="334" y="247" class="ut">эпоха 2 · пар 250</text>
+<rect x="584" y="268" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_turpentine.png" x="590" y="272" width="32" height="32" class="px"/>
+<text x="658" y="292" class="pt">Скипидар</text>
+<rect x="584" y="322" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_rosin.png" x="590" y="326" width="32" height="32" class="px"/>
+<text x="658" y="346" class="pt">Канифоль</text>
+<rect x="560" y="430" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitricacid.png" x="566" y="434" width="32" height="32" class="px"/>
+<text x="658" y="454" class="pt">Азотная кислота</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="909" y="379" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="941" y="457" class="nm">Химический реактор</text></a><text x="941" y="472" class="ut">эпоха 2 · пар 250</text>
+<rect x="1127" y="391" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_camphor.png" x="1133" y="395" width="32" height="32" class="px"/>
+<text x="1198" y="415" class="pt">Камфора</text>
+<rect x="547" y="505" width="182" height="40" rx="3" class="pill"/>
+<image href="img/ci_fuel.png" x="553" y="509" width="32" height="32" class="px"/>
+<image href="img/ci_bioethanol.png" x="587" y="509" width="32" height="32" class="px"/>
+<text x="675" y="529" class="pt">Бензин / спирт</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="909" y="493" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="941" y="571" class="nm">Химический реактор</text></a><text x="941" y="586" class="ut">эпоха 2</text>
+<rect x="1120" y="505" width="115" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2_itemharz.png" x="1126" y="509" width="32" height="32" class="px"/>
+<text x="1198" y="529" class="pt">Смола IC2</text>
+<text x="244" y="68" class="lb">×1</text>
+<text x="518" y="68" class="lb">×1</text>
+<text x="523" y="116" class="lb">40 mB</text>
+<text x="518" y="164" class="lb">20 mB</text>
+<text x="499" y="213" class="lb">100 mB</text>
+<text x="802" y="381" class="lb">×1 / 250 mB</text>
+<text x="774" y="236" class="lb">1000 mB</text>
+<text x="1097" y="293" class="lb">100 mB</text>
+<text x="1080" y="341" class="lb">×1</text>
+<text x="1324" y="330" class="lb">×2</text>
+<text x="1578" y="329" class="lb">250 mB</text>
+<text x="731" y="539" class="lb">×1</text>
+<text x="1301" y="395" class="lb">×1</text>
+<text x="1276" y="459" class="lb">500 mB</text>
+<text x="1552" y="443" class="lb">500 mB</text>
+<text x="1258" y="320" class="lb">500 mB</text>
+<text x="1251" y="573" class="lb">500 mB</text>
+<text x="1573" y="557" class="lb">1000 mB</text>
+<text x="244" y="182" class="lb">×4</text>
+<text x="538" y="273" class="lb">100 mB</text>
+<text x="538" y="321" class="lb">×1</text>
+<text x="737" y="296" class="lb">500 mB</text>
+<text x="755" y="441" class="lb">100 mB</text>
+<text x="1097" y="407" class="lb">×2</text>
+<text x="737" y="357" class="lb">×1</text>
+<text x="765" y="521" class="lb">500 mB / 1000 mB</text>
+<text x="1092" y="521" class="lb">×4 / ×3</text>
+</svg>
+<h2 id="coke">Коксохимия</h2>
+<p>Коксовая батарея даёт всё сразу: кокс, коксовый газ, смолу и аммиак. Смолу колонна Шухова гонит на нафталин и пек, а со щёлоком она даёт фенол. Из кокса — водяной газ, из него в реакторе ВД — водород; кокс с паром — генераторный азот для Габера.</p>
+<svg class="flow" viewBox="0 0 1578 634" style="max-width:1578px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Коксохимия">
+<defs><marker id="arcoke" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adcoke" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M113,72 C161,72 161,72 209,72" class="ln" marker-end="url(#arcoke)"/>
+<path d="M330,72 C395,72 395,72 461,72" class="ln" marker-end="url(#arcoke)"/>
+<path d="M330,72 C383,72 383,126 436,126" class="ln" marker-end="url(#arcoke)"/>
+<path d="M330,72 C378,72 378,180 426,180" class="ln" marker-end="url(#arcoke)"/>
+<path d="M330,72 C393,72 393,234 456,234" class="ln" marker-end="url(#arcoke)"/>
+<path d="M581,180 C629,180 629,216 677,216" class="ln" marker-end="url(#arcoke)"/>
+<path d="M810,216 C878,216 878,216 946,216" class="ln" marker-end="url(#arcoke)"/>
+<path d="M810,216 C859,216 859,270 909,270" class="ln" marker-end="url(#arcoke)"/>
+<path d="M581,180 C641,180 641,474 701,474" class="ln" marker-end="url(#arcoke)"/>
+<path d="M548,474 C624,474 624,474 701,474" class="ln" marker-end="url(#arcoke)"/>
+<path d="M785,474 C870,474 870,474 955,474" class="ln" marker-end="url(#arcoke)"/>
+<path d="M545,72 C611,72 611,360 677,360" class="ln" marker-end="url(#arcoke)"/>
+<path d="M545,368 C611,368 611,360 677,360" class="ln" marker-end="url(#arcoke)"/>
+<path d="M810,360 C873,360 873,360 936,360" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1064,360 C1128,360 1128,377 1193,377" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1094,414 C1143,414 1143,377 1193,377" class="ln" marker-end="url(#arcoke)"/>
+<path d="M545,368 C869,368 869,377 1193,377" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1320,377 C1377,377 1377,377 1435,377" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1064,360 C1127,360 1127,521 1190,521" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1074,528 C1132,528 1132,521 1190,521" class="ln" marker-end="url(#arcoke)"/>
+<path d="M1323,521 C1371,521 1371,521 1419,521" class="ln" marker-end="url(#arcoke)"/>
+<path d="M545,72 C612,72 612,72 680,72" class="ln" marker-end="url(#arcoke)"/>
+<path d="M807,72 C882,72 882,72 958,72" class="ln" marker-end="url(#arcoke)"/>
+<rect x="24" y="52" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_coal.png" x="30" y="56" width="32" height="32" class="px"/>
+<text x="88" y="76" class="pt">Уголь</text>
+<a href="coke_chamber.html"><image href="img/mb_coke_chamber.png" x="237" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="269" y="118" class="nm">Коксовая батарея</text></a><text x="269" y="133" class="ut">эпоха 2</text>
+<rect x="461" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_railcraft_fuel_coke.png" x="467" y="56" width="32" height="32" class="px"/>
+<text x="523" y="76" class="pt">Кокс</text>
+<rect x="436" y="106" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_cokegas.png" x="442" y="110" width="32" height="32" class="px"/>
+<text x="523" y="130" class="pt">Коксовый газ</text>
+<rect x="426" y="160" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_creosote.png" x="432" y="164" width="32" height="32" class="px"/>
+<text x="523" y="184" class="pt">Креозот (смола)</text>
+<rect x="456" y="214" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ammonia.png" x="462" y="218" width="32" height="32" class="px"/>
+<text x="523" y="238" class="pt">Аммиак</text>
+<a href="oil_column.html"><image href="img/mb_oil_column.png" x="711" y="184" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="743" y="262" class="nm">Атмосферная</text><text x="743" y="277" class="nm">колонна Шухова</text></a><text x="743" y="292" class="nt">смола на фракции</text><text x="743" y="307" class="ut">эпоха 3 · пар 2000</text>
+<rect x="946" y="196" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_naphthalene.png" x="952" y="200" width="32" height="32" class="px"/>
+<text x="1020" y="220" class="pt">Нафталин</text>
+<rect x="909" y="250" width="181" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_pitch.png" x="915" y="254" width="32" height="32" class="px"/>
+<text x="1020" y="274" class="pt">Каменноугольный пек</text>
+<rect x="459" y="454" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_lye.png" x="465" y="458" width="32" height="32" class="px"/>
+<text x="523" y="478" class="pt">Щёлок</text>
+<a href="mixer.html"><image href="img/mixer.png" x="711" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="743" y="520" class="nm">Смеситель</text></a><text x="743" y="535" class="ut">эпоха 2</text>
+<rect x="955" y="454" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_phenol.png" x="961" y="458" width="32" height="32" class="px"/>
+<text x="1020" y="478" class="pt">Фенол</text>
+<rect x="461" y="348" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="467" y="352" width="32" height="32" class="px"/>
+<text x="523" y="372" class="pt">Вода</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="711" y="328" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="743" y="406" class="nm">Химический реактор</text></a><text x="743" y="421" class="ut">эпоха 2 · пар 250</text>
+<rect x="936" y="340" width="128" height="40" rx="3" class="pill"/>
+<image href="img/ci_syngas.png" x="942" y="344" width="32" height="32" class="px"/>
+<text x="1020" y="364" class="pt">Водяной газ</text>
+<rect x="906" y="394" width="188" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustiron.png" x="912" y="398" width="32" height="32" class="px"/>
+<text x="1020" y="418" class="pt">Железо — катализатор</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="1224" y="345" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1256" y="423" class="nm">Реактор высокого</text><text x="1256" y="438" class="nm">давления</text></a><text x="1256" y="453" class="nt">конверсия</text><text x="1256" y="468" class="ut">эпоха 4 · пар 250</text>
+<rect x="1435" y="357" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_hydrogen.png" x="1441" y="361" width="32" height="32" class="px"/>
+<text x="1506" y="381" class="pt">Водород</text>
+<rect x="926" y="508" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustnickel.png" x="932" y="512" width="32" height="32" class="px"/>
+<text x="1020" y="532" class="pt">Никелевая пыль</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1224" y="489" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1256" y="567" class="nm">Химический реактор</text></a><text x="1256" y="582" class="nt">метанирование</text><text x="1256" y="597" class="ut">эпоха 2</text>
+<rect x="1419" y="501" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_naturalgas.png" x="1425" y="505" width="32" height="32" class="px"/>
+<text x="1506" y="525" class="pt">Нефтяной газ</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="711" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="743" y="118" class="nm">Реактор высокого</text><text x="743" y="133" class="nm">давления</text></a><text x="743" y="148" class="nt">генераторный газ</text><text x="743" y="163" class="ut">эпоха 4 · пар 250</text>
+<rect x="958" y="52" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitrogen.png" x="964" y="56" width="32" height="32" class="px"/>
+<text x="1020" y="76" class="pt">Азот</text>
+<text x="185" y="68" class="lb">×128</text>
+<text x="428" y="68" class="lb">×96</text>
+<text x="409" y="116" class="lb">12800 mB</text>
+<text x="402" y="164" class="lb">3200 mB</text>
+<text x="424" y="213" class="lb">640 mB</text>
+<text x="653" y="208" class="lb">4000 mB</text>
+<text x="912" y="212" class="lb">×8</text>
+<text x="884" y="260" class="lb">×8</text>
+<text x="641" y="323" class="lb">1000 mB</text>
+<text x="586" y="470" class="lb">500 mB</text>
+<text x="913" y="470" class="lb">500 mB</text>
+<text x="611" y="212" class="lb">×1</text>
+<text x="611" y="360" class="lb">250 mB</text>
+<text x="904" y="356" class="lb">32 mB</text>
+<text x="1128" y="364" class="lb">32 mB</text>
+<text x="1118" y="406" class="lb">×1</text>
+<text x="869" y="368" class="lb">250 mB</text>
+<text x="1406" y="373" class="lb">1000 mB</text>
+<text x="1127" y="436" class="lb">32 mB</text>
+<text x="1102" y="523" class="lb">×1</text>
+<text x="1395" y="517" class="lb">200 mB</text>
+<text x="646" y="68" class="lb">×1</text>
+<text x="920" y="68" class="lb">500 mB</text>
+</svg>
+<h2 id="petro">Нефтехимия</h2>
+<p>Начало — на странице <a href="oil.html">«Нефть»</a>: колонна Шухова даёт газ, бензин, керосин, солярку и мазут. Здесь — что из них делают дальше: смазку и битум, бензин крекингом и гидроочисткой, толуол для тротила, фенол кумольным способом, водород из газа и нефть из угля по Бергиусу.</p>
+<svg class="flow" viewBox="0 0 1924 632" style="max-width:1924px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Нефтехимия">
+<defs><marker id="arpetro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adpetro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M142,169 C205,169 205,72 268,72" class="ln" marker-end="url(#arpetro)"/>
+<path d="M407,72 C455,72 455,72 503,72" class="ln" marker-end="url(#arpetro)"/>
+<path d="M407,72 C471,72 471,126 536,126" class="ln" marker-end="url(#arpetro)"/>
+<path d="M142,169 C208,169 208,201 274,201" class="ln" marker-end="url(#arpetro)"/>
+<path d="M401,201 C689,201 689,288 977,288" class="ln" marker-end="url(#arpetro)"/>
+<path d="M401,201 C455,201 455,201 510,201" class="ln" marker-end="url(#arpetro)"/>
+<path d="M149,397 C210,397 210,345 271,345" class="ln" marker-end="url(#arpetro)"/>
+<path d="M142,451 C206,451 206,345 271,345" class="ln" marker-end="url(#arpetro)"/>
+<path d="M404,345 C690,345 690,288 977,288" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1072,288 C1120,288 1120,270 1168,270" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1301,270 C1349,270 1349,270 1397,270" class="ln" marker-end="url(#arpetro)"/>
+<path d="M165,343 C219,343 219,474 274,474" class="ln" marker-end="url(#arpetro)"/>
+<path d="M172,505 C223,505 223,474 274,474" class="ln" marker-end="url(#arpetro)"/>
+<path d="M140,559 C207,559 207,474 274,474" class="ln" marker-end="url(#arpetro)"/>
+<path d="M401,474 C465,474 465,474 529,474" class="ln" marker-end="url(#arpetro)"/>
+<path d="M142,169 C448,169 448,234 754,234" class="ln" marker-end="url(#arpetro)"/>
+<path d="M631,474 C692,474 692,234 754,234" class="ln" marker-end="url(#arpetro)"/>
+<path d="M881,234 C929,234 929,288 977,288" class="ln" marker-end="url(#arpetro)"/>
+<path d="M881,234 C931,234 931,234 982,234" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1492,270 C1540,270 1540,213 1588,213" class="ln" marker-end="url(#arpetro)"/>
+<path d="M165,343 C876,343 876,213 1588,213" class="ln" marker-end="url(#arpetro)"/>
+<path d="M1715,213 C1763,213 1763,213 1811,213" class="ln" marker-end="url(#arpetro)"/>
+<path d="M625,528 C689,528 689,495 754,495" class="ln" marker-end="url(#arpetro)"/>
+<path d="M631,474 C692,474 692,495 754,495" class="ln" marker-end="url(#arpetro)"/>
+<path d="M658,582 C706,582 706,495 754,495" class="ln" marker-end="url(#arpetro)"/>
+<path d="M881,495 C930,495 930,495 980,495" class="ln" marker-end="url(#arpetro)"/>
+<rect x="53" y="149" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_mazut.png" x="59" y="153" width="32" height="32" class="px"/>
+<text x="118" y="173" class="pt">Мазут</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="305" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="118" class="nm">Химический реактор</text></a><text x="337" y="133" class="nt">вакуумная перегонка</text><text x="337" y="148" class="ut">эпоха 2 · пар 500</text>
+<rect x="503" y="52" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_lubricant.png" x="509" y="56" width="32" height="32" class="px"/>
+<text x="600" y="76" class="pt">Смазочное масло</text>
+<rect x="536" y="106" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_bitumen.png" x="542" y="110" width="32" height="32" class="px"/>
+<text x="600" y="130" class="pt">Битум</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="305" y="169" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="247" class="nm">Реактор высокого</text><text x="337" y="262" class="nm">давления</text></a><text x="337" y="277" class="nt">крекинг</text><text x="337" y="292" class="ut">эпоха 4 · пар 250</text>
+<rect x="977" y="268" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_fuel.png" x="983" y="272" width="32" height="32" class="px"/>
+<text x="1044" y="292" class="pt">Бензин</text>
+<rect x="510" y="181" width="141" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_petcoke.png" x="516" y="185" width="32" height="32" class="px"/>
+<text x="600" y="205" class="pt">Нефтяной кокс</text>
+<rect x="47" y="377" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_diesel.png" x="53" y="381" width="32" height="32" class="px"/>
+<text x="118" y="401" class="pt">Солярка</text>
+<rect x="53" y="431" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_clay_ball.png" x="59" y="435" width="32" height="32" class="px"/>
+<text x="118" y="455" class="pt">Глина</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="305" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="391" class="nm">Химический реактор</text></a><text x="337" y="406" class="nt">Гудри</text><text x="337" y="421" class="ut">эпоха 2 · пар 250</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1202" y="238" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1234" y="316" class="nm">Химический реактор</text></a><text x="1234" y="331" class="ut">эпоха 2 · пар 250</text>
+<rect x="1397" y="250" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_toluene.png" x="1403" y="254" width="32" height="32" class="px"/>
+<text x="1464" y="274" class="pt">Толуол</text>
+<rect x="30" y="323" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_naturalgas.png" x="36" y="327" width="32" height="32" class="px"/>
+<text x="118" y="347" class="pt">Нефтяной газ</text>
+<rect x="24" y="485" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustnickel.png" x="30" y="489" width="32" height="32" class="px"/>
+<text x="118" y="509" class="pt">Никелевая пыль</text>
+<rect x="56" y="539" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="62" y="543" width="32" height="32" class="px"/>
+<text x="118" y="563" class="pt">Вода</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="305" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="337" y="520" class="nm">Реактор высокого</text><text x="337" y="535" class="nm">давления</text></a><text x="337" y="550" class="nt">паровой риформинг</text><text x="337" y="565" class="ut">эпоха 4 · пар 250</text>
+<rect x="529" y="454" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_hydrogen.png" x="535" y="458" width="32" height="32" class="px"/>
+<text x="600" y="478" class="pt">Водород</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="785" y="202" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="817" y="280" class="nm">Реактор высокого</text><text x="817" y="295" class="nm">давления</text></a><text x="817" y="310" class="nt">гидроочистка</text><text x="817" y="325" class="ut">эпоха 4 · пар 250</text>
+<rect x="982" y="214" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsulfur.png" x="988" y="218" width="32" height="32" class="px"/>
+<text x="1044" y="238" class="pt">Сера</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="1619" y="181" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1651" y="259" class="nm">Реактор высокого</text><text x="1651" y="274" class="nm">давления</text></a><text x="1651" y="289" class="nt">кумол</text><text x="1651" y="304" class="ut">эпоха 4 · пар 250</text>
+<rect x="1811" y="193" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_phenol.png" x="1817" y="197" width="32" height="32" class="px"/>
+<text x="1875" y="217" class="pt">Фенол</text>
+<rect x="536" y="508" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_coal.png" x="542" y="512" width="32" height="32" class="px"/>
+<text x="600" y="532" class="pt">Уголь</text>
+<rect x="503" y="562" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_creosote.png" x="509" y="566" width="32" height="32" class="px"/>
+<text x="600" y="586" class="pt">Креозот (смола)</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="785" y="463" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="817" y="541" class="nm">Реактор высокого</text><text x="817" y="556" class="nm">давления</text></a><text x="817" y="571" class="nt">Бергиус</text><text x="817" y="586" class="ut">эпоха 4 · пар 500</text>
+<rect x="980" y="475" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_oil.png" x="986" y="479" width="32" height="32" class="px"/>
+<text x="1044" y="499" class="pt">Нефть</text>
+<text x="236" y="78" class="lb">1000 mB</text>
+<text x="479" y="68" class="lb">300 mB</text>
+<text x="504" y="116" class="lb">×2</text>
+<text x="241" y="193" class="lb">1000 mB</text>
+<text x="689" y="240" class="lb">400 mB</text>
+<text x="482" y="197" class="lb">×1</text>
+<text x="179" y="388" class="lb">1000 mB</text>
+<text x="174" y="436" class="lb">×1</text>
+<text x="546" y="335" class="lb">700 mB</text>
+<text x="1144" y="267" class="lb">500 mB</text>
+<text x="1373" y="266" class="lb">250 mB</text>
+<text x="219" y="404" class="lb">500 mB</text>
+<text x="197" y="498" class="lb">×1</text>
+<text x="173" y="546" class="lb">500 mB</text>
+<text x="497" y="470" class="lb">1000 mB</text>
+<text x="448" y="197" class="lb">1000 mB</text>
+<text x="692" y="350" class="lb">500 mB</text>
+<text x="929" y="257" class="lb">600 mB</text>
+<text x="957" y="230" class="lb">×2</text>
+<text x="1515" y="260" class="lb">500 mB</text>
+<text x="876" y="274" class="lb">250 mB</text>
+<text x="1787" y="209" class="lb">250 mB</text>
+<text x="656" y="520" class="lb">×1</text>
+<text x="692" y="480" class="lb">1000 mB</text>
+<text x="681" y="568" class="lb">1000 mB</text>
+<text x="955" y="491" class="lb">100 mB</text>
+</svg>
+<h2 id="plastics">Пластмассы, лаки, резина, стройка</h2>
+<p>Фенол с формалином — бакелит (платы, корпуса, футеровка). Нафталин с формалином и спиртом — алкидный лак. Автоклав вулканизирует смолу серой (формалин ускоряет), пропитывает шпалы креозотом или фенолом и запаривает песок с известью в силикатный кирпич и газосиликат.</p>
+<svg class="flow" viewBox="0 0 730 1001" style="max-width:730px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пластмассы, лаки, резина, стройка">
+<defs><marker id="arplastics" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adplastics" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M163,72 C236,72 236,72 309,72" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,186 C240,186 240,72 309,72" class="ln" marker-end="url(#arplastics)"/>
+<path d="M442,72 C506,72 506,72 571,72" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,240 C240,240 240,186 309,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,186 C240,186 240,186 309,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M163,294 C236,294 236,186 309,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M442,186 C498,186 498,186 554,186" class="ln" marker-end="url(#arplastics)"/>
+<path d="M176,364 C244,364 244,429 312,429" class="ln" marker-end="url(#arplastics)"/>
+<path d="M160,424 C236,424 236,429 312,429" class="ln" marker-end="url(#arplastics)"/>
+<path d="M439,429 C506,429 506,424 574,424" class="ln" marker-end="url(#arplastics)"/>
+<path d="M176,364 C244,364 244,300 312,300" class="ln" marker-end="url(#arplastics)"/>
+<path d="M160,424 C236,424 236,300 312,300" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,186 C242,186 242,300 312,300" class="ln" marker-end="url(#arplastics)"/>
+<path d="M439,300 C506,300 506,424 574,424" class="ln" marker-end="url(#arplastics)"/>
+<path d="M160,424 C236,424 236,543 312,543" class="ln" marker-end="url(#arplastics)"/>
+<path d="M205,543 C258,543 258,543 312,543" class="ln" marker-end="url(#arplastics)"/>
+<path d="M439,543 C506,543 506,424 574,424" class="ln" marker-end="url(#arplastics)"/>
+<path d="M196,672 C254,672 254,672 312,672" class="ln" marker-end="url(#arplastics)"/>
+<path d="M213,726 C262,726 262,672 312,672" class="ln" marker-end="url(#arplastics)"/>
+<path d="M439,672 C508,672 508,672 577,672" class="ln" marker-end="url(#arplastics)"/>
+<path d="M163,843 C237,843 237,786 312,786" class="ln" marker-end="url(#arplastics)"/>
+<path d="M202,897 C257,897 257,786 312,786" class="ln" marker-end="url(#arplastics)"/>
+<path d="M439,786 C488,786 488,786 538,786" class="ln" marker-end="url(#arplastics)"/>
+<path d="M163,843 C237,843 237,900 312,900" class="ln" marker-end="url(#arplastics)"/>
+<path d="M202,897 C257,897 257,900 312,900" class="ln" marker-end="url(#arplastics)"/>
+<path d="M172,951 C242,951 242,900 312,900" class="ln" marker-end="url(#arplastics)"/>
+<path d="M439,900 C498,900 498,900 558,900" class="ln" marker-end="url(#arplastics)"/>
+<rect x="74" y="52" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_phenol.png" x="80" y="56" width="32" height="32" class="px"/>
+<text x="138" y="76" class="pt">Фенол</text>
+<rect x="64" y="166" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_formaldehyde.png" x="70" y="170" width="32" height="32" class="px"/>
+<text x="138" y="190" class="pt">Формалин</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="343" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="118" class="nm">Химический реактор</text></a><text x="375" y="133" class="ut">эпоха 2 · пар 250</text>
+<rect x="571" y="52" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_bakelite.png" x="577" y="56" width="32" height="32" class="px"/>
+<text x="642" y="76" class="pt">Бакелит</text>
+<rect x="64" y="220" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_naphthalene.png" x="70" y="224" width="32" height="32" class="px"/>
+<text x="138" y="244" class="pt">Нафталин</text>
+<rect x="74" y="274" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_bioethanol.png" x="80" y="278" width="32" height="32" class="px"/>
+<text x="138" y="298" class="pt">Спирт</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="343" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="232" class="nm">Химический реактор</text></a><text x="375" y="247" class="ut">эпоха 2 · пар 250</text>
+<rect x="554" y="166" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_alkyd.png" x="560" y="170" width="32" height="32" class="px"/>
+<text x="642" y="190" class="pt">Алкидный лак</text>
+<rect x="61" y="344" width="115" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2_itemharz.png" x="67" y="348" width="32" height="32" class="px"/>
+<text x="138" y="368" class="pt">Смола IC2</text>
+<rect x="76" y="404" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsulfur.png" x="82" y="408" width="32" height="32" class="px"/>
+<text x="138" y="428" class="pt">Сера</text>
+<a href="autoclave.html"><image href="img/mb_autoclave.png" x="343" y="397" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="475" class="nm">Паровой автоклав</text></a><text x="375" y="490" class="ut">эпоха 2 · пар 250</text>
+<rect x="574" y="404" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2_itemrubber.png" x="580" y="408" width="32" height="32" class="px"/>
+<text x="642" y="428" class="pt">Резина</text>
+<a href="autoclave.html"><image href="img/mb_autoclave.png" x="343" y="268" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="346" class="nm">Паровой автоклав</text></a><text x="375" y="361" class="nt">ускоритель</text><text x="375" y="376" class="ut">эпоха 2 · пар 250</text>
+<rect x="31" y="523" width="174" height="40" rx="3" class="pill"/>
+<image href="img/ci_seedoil.png" x="37" y="527" width="32" height="32" class="px"/>
+<text x="138" y="547" class="pt">Растительное масло</text>
+<a href="autoclave.html"><image href="img/mb_autoclave.png" x="343" y="511" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="589" class="nm">Паровой автоклав</text></a><text x="375" y="604" class="nt">фактис</text><text x="375" y="619" class="ut">эпоха 2 · пар 100</text>
+<rect x="41" y="652" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_slabwood.png" x="47" y="656" width="32" height="32" class="px"/>
+<text x="138" y="676" class="pt">Доски-полублоки</text>
+<rect x="24" y="706" width="189" height="40" rx="3" class="pill"/>
+<image href="img/ci_creosote.png" x="30" y="710" width="32" height="32" class="px"/>
+<image href="img/ci_phenol.png" x="64" y="710" width="32" height="32" class="px"/>
+<text x="155" y="730" class="pt">Креозот / фенол</text>
+<a href="autoclave.html"><image href="img/mb_autoclave.png" x="343" y="640" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="718" class="nm">Паровой автоклав</text></a><text x="375" y="733" class="ut">эпоха 2 · пар 250</text>
+<rect x="577" y="652" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_railcraft_part_tie.png" x="583" y="656" width="32" height="32" class="px"/>
+<text x="642" y="676" class="pt">Шпалы</text>
+<rect x="74" y="823" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_sand.png" x="80" y="827" width="32" height="32" class="px"/>
+<text x="138" y="847" class="pt">Песок</text>
+<rect x="34" y="877" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_quicklime.png" x="40" y="881" width="32" height="32" class="px"/>
+<text x="138" y="901" class="pt">Негашёная известь</text>
+<a href="autoclave.html"><image href="img/mb_autoclave.png" x="343" y="754" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="832" class="nm">Паровой автоклав</text></a><text x="375" y="847" class="ut">эпоха 2 · пар 250</text>
+<rect x="538" y="766" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_silicate_brick.png" x="544" y="770" width="32" height="32" class="px"/>
+<text x="642" y="790" class="pt">Силикатный кирпич</text>
+<rect x="64" y="931" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_ingotaluminum.png" x="70" y="935" width="32" height="32" class="px"/>
+<text x="138" y="955" class="pt">Алюминий</text>
+<a href="autoclave.html"><image href="img/mb_autoclave.png" x="343" y="868" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="375" y="946" class="nm">Паровой автоклав</text></a><text x="375" y="961" class="ut">эпоха 2 · пар 250</text>
+<rect x="558" y="880" width="128" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_gas_silicate.png" x="564" y="884" width="32" height="32" class="px"/>
+<text x="642" y="904" class="pt">Газосиликат</text>
+<text x="199" y="68" class="lb">250 mB</text>
+<text x="240" y="125" class="lb">250 mB</text>
+<text x="539" y="68" class="lb">×2</text>
+<text x="206" y="230" class="lb">×1</text>
+<text x="240" y="182" class="lb">250 mB</text>
+<text x="199" y="278" class="lb">250 mB</text>
+<text x="526" y="182" class="lb">500 mB</text>
+<text x="244" y="392" class="lb">×2</text>
+<text x="236" y="422" class="lb">×1</text>
+<text x="472" y="424" class="lb">×4</text>
+<text x="244" y="328" class="lb">×2</text>
+<text x="236" y="358" class="lb">×1</text>
+<text x="242" y="239" class="lb">25 mB</text>
+<text x="472" y="308" class="lb">×5</text>
+<text x="236" y="479" class="lb">×1</text>
+<text x="231" y="539" class="lb">500 mB</text>
+<text x="472" y="526" class="lb">×1</text>
+<text x="224" y="668" class="lb">×3</text>
+<text x="237" y="716" class="lb">250 mB / 100 mB</text>
+<text x="543" y="668" class="lb">×2</text>
+<text x="237" y="810" class="lb">×8</text>
+<text x="257" y="837" class="lb">×1</text>
+<text x="513" y="782" class="lb">×8</text>
+<text x="237" y="867" class="lb">×8</text>
+<text x="257" y="894" class="lb">×2</text>
+<text x="207" y="941" class="lb">×1</text>
+<text x="528" y="896" class="lb">×24</text>
+</svg>
+<h2 id="explosives">Взрывчатка</h2>
+<p>Чёрный порох — эпоха 1, верстак: селитра, сера и пыль древесного угля (уголь молотом). Дальше всё в химреакторе: нитроцеллюлоза, бездымный порох (ацетон частично возвращается), тротил на толуоле или феноле, гексоген. Ртуть из киновари — в гремучую ртуть для капсюлей.</p>
+<svg class="flow" viewBox="0 0 1263 734" style="max-width:1263px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Взрывчатка">
+<defs><marker id="arexplosives" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adexplosives" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M229,60 C302,60 302,60 376,60" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M507,60 C555,60 555,60 604,60" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M732,540 C806,540 806,534 879,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M723,594 C801,594 801,534 879,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M759,60 C819,60 819,534 879,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M963,534 C1028,534 1028,534 1094,534" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M246,150 C310,150 310,150 375,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M279,204 C327,204 327,150 375,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M193,258 C284,258 284,150 375,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M508,150 C557,150 557,150 607,150" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M755,150 C805,150 805,432 855,432" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M729,432 C792,432 792,432 855,432" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M988,432 C1036,432 1036,432 1084,432" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M988,432 C1048,728 681,728 681,452" class="ln d" marker-end="url(#adexplosives)"/>
+<path d="M199,312 C287,312 287,312 375,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M242,366 C308,366 308,312 375,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M229,420 C302,420 302,312 375,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M508,312 C571,312 571,312 634,312" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M235,474 C305,474 305,474 375,474" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M205,528 C290,528 290,474 375,474" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M229,582 C302,582 302,474 375,474" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M508,474 C567,474 567,486 627,486" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M205,636 C291,636 291,588 378,588" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M505,588 C571,588 571,648 637,648" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M726,648 C792,648 792,606 858,606" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M229,582 C543,582 543,606 858,606" class="ln" marker-end="url(#arexplosives)"/>
+<path d="M985,606 C1036,606 1036,606 1087,606" class="ln" marker-end="url(#arexplosives)"/>
+<rect x="74" y="40" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_coal_1.png" x="80" y="44" width="32" height="32" class="px"/>
+<text x="171" y="64" class="pt">Древесный уголь</text>
+<rect x="381" y="40" width="121" height="40" rx="4" class="hs"/><text x="441" y="65" class="ht">верстак + молот</text>
+<rect x="604" y="40" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_railcraft_dust_3.png" x="610" y="44" width="32" height="32" class="px"/>
+<text x="701" y="64" class="pt">Пыль древ. угля</text>
+<rect x="630" y="520" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsaltpeter.png" x="636" y="524" width="32" height="32" class="px"/>
+<text x="701" y="544" class="pt">Селитра</text>
+<rect x="639" y="574" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsulfur.png" x="645" y="578" width="32" height="32" class="px"/>
+<text x="701" y="598" class="pt">Сера</text>
+<rect x="884" y="514" width="74" height="40" rx="4" class="hs"/><text x="921" y="539" class="ht">верстак</text>
+<rect x="1094" y="514" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_gunpowder.png" x="1100" y="518" width="32" height="32" class="px"/>
+<text x="1181" y="538" class="pt">Чёрный порох</text>
+<rect x="57" y="130" width="189" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_cropcotton.png" x="63" y="134" width="32" height="32" class="px"/>
+<image href="img/ci_ore_sawdust.png" x="97" y="134" width="32" height="32" class="px"/>
+<text x="188" y="154" class="pt">Хлопок / опилки</text>
+<rect x="24" y="184" width="255" height="40" rx="3" class="pill"/>
+<image href="img/ci_mixedacid.png" x="30" y="188" width="32" height="32" class="px"/>
+<image href="img/ci_nitricacid.png" x="64" y="188" width="32" height="32" class="px"/>
+<text x="188" y="208" class="pt">Нитрующая смесь / азотная</text>
+<rect x="109" y="238" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="115" y="242" width="32" height="32" class="px"/>
+<text x="171" y="262" class="pt">Вода</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="409" y="118" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="441" y="196" class="nm">Химический реактор</text></a><text x="441" y="211" class="ut">эпоха 2</text>
+<rect x="607" y="130" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_nitrocellulose.png" x="613" y="134" width="32" height="32" class="px"/>
+<text x="701" y="154" class="pt">Нитроцеллюлоза</text>
+<rect x="634" y="412" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_acetone.png" x="640" y="416" width="32" height="32" class="px"/>
+<text x="701" y="436" class="pt">Ацетон</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="889" y="400" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="478" class="nm">Химический реактор</text></a><text x="921" y="493" class="ut">эпоха 2 · пар 100</text>
+<rect x="1084" y="412" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_powder_smokeless.png" x="1090" y="416" width="32" height="32" class="px"/>
+<text x="1181" y="436" class="pt">Бездымный порох</text>
+<rect x="104" y="292" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_paper.png" x="110" y="296" width="32" height="32" class="px"/>
+<text x="171" y="316" class="pt">Бумага</text>
+<rect x="60" y="346" width="182" height="40" rx="3" class="pill"/>
+<image href="img/ci_toluene.png" x="66" y="350" width="32" height="32" class="px"/>
+<image href="img/ci_phenol.png" x="100" y="350" width="32" height="32" class="px"/>
+<text x="188" y="370" class="pt">Толуол / фенол</text>
+<rect x="74" y="400" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_mixedacid.png" x="80" y="404" width="32" height="32" class="px"/>
+<text x="171" y="424" class="pt">Нитрующая смесь</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="409" y="280" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="441" y="358" class="nm">Химический реактор</text></a><text x="441" y="373" class="ut">эпоха 2 · пар 250</text>
+<rect x="634" y="292" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_tnt.png" x="640" y="296" width="32" height="32" class="px"/>
+<text x="701" y="316" class="pt">Тротил</text>
+<rect x="67" y="454" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_ammonium_nitrate.png" x="73" y="458" width="32" height="32" class="px"/>
+<text x="171" y="478" class="pt">Аммиачная селитра</text>
+<rect x="97" y="508" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_formaldehyde.png" x="103" y="512" width="32" height="32" class="px"/>
+<text x="171" y="532" class="pt">Формалин</text>
+<rect x="74" y="562" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitricacid.png" x="80" y="566" width="32" height="32" class="px"/>
+<text x="171" y="586" class="pt">Азотная кислота</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="409" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="441" y="520" class="nm">Химический реактор</text></a><text x="441" y="535" class="ut">эпоха 2 · пар 250</text>
+<rect x="627" y="466" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_hexogen.png" x="633" y="470" width="32" height="32" class="px"/>
+<text x="701" y="490" class="pt">Гексоген</text>
+<rect x="97" y="616" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_cinnabar.png" x="103" y="620" width="32" height="32" class="px"/>
+<text x="171" y="640" class="pt">Киноварь</text>
+<a href="retort.html"><image href="img/retort.png" x="409" y="556" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="441" y="634" class="nm">Кирпичная реторта</text></a><text x="441" y="649" class="ut">эпоха 1</text>
+<rect x="637" y="628" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_mercury.png" x="643" y="632" width="32" height="32" class="px"/>
+<text x="701" y="652" class="pt">Ртуть</text>
+<a href="retort.html"><image href="img/retort.png" x="889" y="574" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="652" class="nm">Кирпичная реторта</text></a><text x="921" y="667" class="ut">эпоха 1</text>
+<rect x="1087" y="586" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_mercury_fulminate.png" x="1093" y="590" width="32" height="32" class="px"/>
+<text x="1181" y="610" class="pt">Гремучая ртуть</text>
+<text x="579" y="56" class="lb">×1</text>
+<text x="768" y="535" class="lb">×2</text>
+<text x="762" y="583" class="lb">×1</text>
+<text x="788" y="105" class="lb">×1</text>
+<text x="1061" y="530" class="lb">×1</text>
+<text x="277" y="146" class="lb">×3</text>
+<text x="302" y="194" class="lb">500 mB</text>
+<text x="238" y="242" class="lb">1000 mB</text>
+<text x="582" y="146" class="lb">×6 / ×2</text>
+<text x="780" y="175" class="lb">×4</text>
+<text x="760" y="428" class="lb">250 mB</text>
+<text x="1060" y="428" class="lb">×5</text>
+<text x="719" y="580" class="lb">150 mB</text>
+<text x="242" y="308" class="lb">×2</text>
+<text x="275" y="356" class="lb">250 mB</text>
+<text x="265" y="404" class="lb">1000 mB</text>
+<text x="602" y="308" class="lb">×4 / ×3</text>
+<text x="270" y="470" class="lb">×2</text>
+<text x="247" y="518" class="lb">250 mB</text>
+<text x="302" y="524" class="lb">500 mB</text>
+<text x="597" y="480" class="lb">×2</text>
+<text x="335" y="588" class="lb">×1</text>
+<text x="604" y="637" class="lb">125 mB</text>
+<text x="758" y="639" class="lb">250 mB</text>
+<text x="543" y="590" class="lb">500 mB</text>
+<text x="1062" y="602" class="lb">×16</text>
+</svg>
+<h2 id="metals">Металлы: флотация, растворение, аффинаж</h2>
+<p>Химия поднимает выход металла. Флотация скипидаром чистит дроблёнку и даёт лишнюю пыль с 9 штук. Кислота растворяет её в пыль ×5 вместо ×4: медь в серной, серебро в азотной, золото — ртутью или, лучше всего, царской водкой. Медный купорос тянет серебро вместе с ртутью и поднимает никель при флотации. Медный купорос рафинирует медь в электролизной ванне; анодный шлам с царской водкой даёт платину.</p>
+<svg class="flow" viewBox="0 0 1456 758" style="max-width:1456px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Металлы: флотация, растворение, аффинаж">
+<defs><marker id="armetals" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="admetals" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M296,88 C375,88 375,88 455,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M245,339 C350,339 350,88 455,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M233,142 C344,142 344,88 455,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M588,88 C636,88 636,88 684,88" class="ln" marker-end="url(#armetals)"/>
+<path d="M326,231 C390,231 390,231 455,231" class="ln" marker-end="url(#armetals)"/>
+<path d="M359,285 C407,285 407,231 455,231" class="ln" marker-end="url(#armetals)"/>
+<path d="M588,231 C639,231 639,231 690,231" class="ln" marker-end="url(#armetals)"/>
+<path d="M275,393 C365,393 365,345 455,345" class="ln" marker-end="url(#armetals)"/>
+<path d="M236,447 C345,447 345,345 455,345" class="ln" marker-end="url(#armetals)"/>
+<path d="M588,345 C664,345 664,345 741,345" class="ln" marker-end="url(#armetals)"/>
+<path d="M902,531 C969,531 969,531 1035,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M236,447 C635,447 635,531 1035,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M902,474 C969,474 969,531 1035,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M1168,531 C1221,531 1221,531 1274,531" class="ln" marker-end="url(#armetals)"/>
+<path d="M889,402 C959,402 959,402 1029,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M902,474 C965,474 965,402 1029,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M245,339 C637,339 637,402 1029,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M1175,402 C1223,402 1223,402 1271,402" class="ln" marker-end="url(#armetals)"/>
+<path d="M255,501 C355,501 355,474 455,474" class="ln" marker-end="url(#armetals)"/>
+<path d="M265,555 C360,555 360,474 455,474" class="ln" marker-end="url(#armetals)"/>
+<path d="M588,474 C651,474 651,474 714,474" class="ln" marker-end="url(#armetals)"/>
+<path d="M902,474 C969,474 969,660 1035,660" class="ln" marker-end="url(#armetals)"/>
+<path d="M850,660 C943,660 943,660 1035,660" class="ln" marker-end="url(#armetals)"/>
+<path d="M1168,660 C1223,660 1223,660 1277,660" class="ln" marker-end="url(#armetals)"/>
+<path d="M259,609 C357,609 357,588 455,588" class="ln" marker-end="url(#armetals)"/>
+<path d="M262,663 C358,663 358,588 455,588" class="ln" marker-end="url(#armetals)"/>
+<path d="M588,588 C659,588 659,588 731,588" class="ln" marker-end="url(#armetals)"/>
+<rect x="87" y="68" width="209" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushediron.png" x="93" y="72" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedcopper.png" x="127" y="72" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedtin.png" x="161" y="72" width="32" height="32" class="px"/>
+<text x="245" y="92" class="pt">Дроблёнка руд</text>
+<rect x="137" y="319" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_turpentine.png" x="143" y="323" width="32" height="32" class="px"/>
+<text x="211" y="343" class="pt">Скипидар</text>
+<rect x="149" y="122" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="155" y="126" width="32" height="32" class="px"/>
+<text x="211" y="146" class="pt">Вода</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="489" y="56" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="521" y="134" class="nm">Химический реактор</text></a><text x="521" y="149" class="nt">флотация</text><text x="521" y="164" class="ut">эпоха 2</text>
+<rect x="684" y="68" width="249" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushedpurifiediron.png" x="690" y="72" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedpurifiedcopper.png" x="724" y="72" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedpurifiedtin.png" x="758" y="72" width="32" height="32" class="px"/>
+<text x="862" y="92" class="pt">Очищенная дроблёнка</text>
+<rect x="57" y="211" width="269" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushedcopper.png" x="63" y="215" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedsilver.png" x="97" y="215" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedgold.png" x="131" y="215" width="32" height="32" class="px"/>
+<text x="245" y="235" class="pt">Дроблёнка Cu / Ag / Au</text>
+<rect x="24" y="265" width="335" height="40" rx="3" class="pill"/>
+<image href="img/ci_sulfuricacid.png" x="30" y="269" width="32" height="32" class="px"/>
+<image href="img/ci_nitricacid.png" x="64" y="269" width="32" height="32" class="px"/>
+<image href="img/ci_aquaregia.png" x="98" y="269" width="32" height="32" class="px"/>
+<text x="245" y="289" class="pt">Серная / азотная / царская водка</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="489" y="199" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="521" y="277" class="nm">Химический реактор</text></a><text x="521" y="292" class="ut">эпоха 2 · пар 250</text>
+<rect x="690" y="211" width="236" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustcopper.png" x="696" y="215" width="32" height="32" class="px"/>
+<image href="img/ci_ore_dustsilver.png" x="730" y="215" width="32" height="32" class="px"/>
+<image href="img/ci_ore_dustgold.png" x="764" y="215" width="32" height="32" class="px"/>
+<text x="862" y="235" class="pt">Пыль Cu / Ag / Au</text>
+<rect x="107" y="373" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushedgold.png" x="113" y="377" width="32" height="32" class="px"/>
+<text x="211" y="397" class="pt">Золотая дроблёнка</text>
+<rect x="147" y="427" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_mercury.png" x="153" y="431" width="32" height="32" class="px"/>
+<text x="211" y="451" class="pt">Ртуть</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="489" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="521" y="391" class="nm">Химический реактор</text></a><text x="521" y="406" class="nt">амальгама</text><text x="521" y="421" class="ut">эпоха 2</text>
+<rect x="741" y="325" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustgold.png" x="747" y="329" width="32" height="32" class="px"/>
+<text x="828" y="349" class="pt">Золотая пыль</text>
+<rect x="714" y="511" width="188" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushedsilver.png" x="720" y="515" width="32" height="32" class="px"/>
+<text x="828" y="535" class="pt">Серебряная дроблёнка</text>
+<rect x="714" y="454" width="188" height="40" rx="3" class="pill"/>
+<image href="img/ci_coppersulfate.png" x="720" y="458" width="32" height="32" class="px"/>
+<text x="828" y="478" class="pt">Р-р медного купороса</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1070" y="499" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1102" y="577" class="nm">Химический реактор</text></a><text x="1102" y="592" class="nt">патио-процесс</text><text x="1102" y="607" class="ut">эпоха 2</text>
+<rect x="1274" y="511" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustsilver.png" x="1280" y="515" width="32" height="32" class="px"/>
+<text x="1371" y="535" class="pt">Серебряная пыль</text>
+<rect x="728" y="382" width="161" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushednickel.png" x="734" y="386" width="32" height="32" class="px"/>
+<text x="828" y="406" class="pt">Дроблёный никель</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1070" y="370" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1102" y="448" class="nm">Химический реактор</text></a><text x="1102" y="463" class="nt">флотация на купоросе</text><text x="1102" y="478" class="ut">эпоха 2</text>
+<rect x="1271" y="382" width="161" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crushedpurifiednickel.png" x="1277" y="386" width="32" height="32" class="px"/>
+<text x="1371" y="406" class="pt">Очищенный никель</text>
+<rect x="127" y="481" width="128" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_dustcopper.png" x="133" y="485" width="32" height="32" class="px"/>
+<text x="211" y="505" class="pt">Медная пыль</text>
+<rect x="117" y="535" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_sulfuricacid.png" x="123" y="539" width="32" height="32" class="px"/>
+<text x="211" y="559" class="pt">Серная кислота</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="489" y="442" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="521" y="520" class="nm">Химический реактор</text></a><text x="521" y="535" class="ut">эпоха 2 · пар 100</text>
+<rect x="766" y="640" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_string.png" x="772" y="644" width="32" height="32" class="px"/>
+<text x="828" y="664" class="pt">Нить</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="1070" y="628" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1102" y="706" class="nm">Химический реактор</text></a><text x="1102" y="721" class="ut">эпоха 2</text>
+<rect x="1277" y="640" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_copper_vitriol.png" x="1283" y="644" width="32" height="32" class="px"/>
+<text x="1371" y="664" class="pt">Медный купорос</text>
+<rect x="124" y="589" width="135" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_anode_slime.png" x="130" y="593" width="32" height="32" class="px"/>
+<text x="211" y="613" class="pt">Анодный шлам</text>
+<rect x="121" y="643" width="141" height="40" rx="3" class="pill"/>
+<image href="img/ci_aquaregia.png" x="127" y="647" width="32" height="32" class="px"/>
+<text x="211" y="667" class="pt">Царская водка</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="489" y="556" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="521" y="634" class="nm">Химический реактор</text></a><text x="521" y="649" class="ut">эпоха 2 · пар 100</text>
+<rect x="731" y="568" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_dust_platinum.png" x="737" y="572" width="32" height="32" class="px"/>
+<text x="828" y="592" class="pt">Платиновая пыль</text>
+<text x="335" y="84" class="lb">×9</text>
+<text x="350" y="209" class="lb">100 mB</text>
+<text x="288" y="132" class="lb">1000 mB</text>
+<text x="660" y="84" class="lb">×9</text>
+<text x="357" y="227" class="lb">×4 / ×3</text>
+<text x="382" y="275" class="lb">1000 mB / 750 mB</text>
+<text x="665" y="227" class="lb">×5 / ×4</text>
+<text x="320" y="384" class="lb">×4</text>
+<text x="345" y="392" class="lb">50 mB</text>
+<text x="703" y="341" class="lb">×5</text>
+<text x="935" y="527" class="lb">×3</text>
+<text x="635" y="485" class="lb">50 mB</text>
+<text x="969" y="498" class="lb">250 mB</text>
+<text x="1247" y="527" class="lb">×4</text>
+<text x="923" y="398" class="lb">×9</text>
+<text x="965" y="434" class="lb">250 mB</text>
+<text x="637" y="366" class="lb">100 mB</text>
+<text x="1247" y="398" class="lb">×9</text>
+<text x="304" y="494" class="lb">×1</text>
+<text x="312" y="542" class="lb">500 mB</text>
+<text x="683" y="470" class="lb">500 mB</text>
+<text x="969" y="563" class="lb">1000 mB</text>
+<text x="896" y="656" class="lb">×1</text>
+<text x="1250" y="656" class="lb">×4</text>
+<text x="307" y="602" class="lb">×2</text>
+<text x="309" y="651" class="lb">500 mB</text>
+<text x="695" y="584" class="lb">×1</text>
+</svg>
+<h2 id="alu_u">Глинозём и уран</h2>
+<p>Боксит или глина в серной дают сульфат алюминия, аммиак осаждает глинозём, ванна с коксовым анодом — алюминий. Урановую руду тоже растворяют в серной, аммиак осаждает жёлтый кек, водород восстанавливает его в диоксид — топливо. Отработанные ТВЭЛ растворяют в азотной: плутоний отдельно, уран из раствора — снова в дело.</p>
+<svg class="flow" viewBox="0 0 1702 572" style="max-width:1702px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Глинозём и уран">
+<defs><marker id="aralu_u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adalu_u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M233,72 C294,72 294,72 356,72" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M216,129 C286,129 286,72 356,72" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M489,72 C541,72 541,72 594,72" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M749,72 C802,72 802,222 855,222" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M719,408 C787,408 787,222 855,222" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M988,222 C1039,222 1039,222 1091,222" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1199,222 C1250,222 1250,345 1302,345" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1187,390 C1244,390 1244,345 1302,345" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1441,345 C1497,345 1497,345 1553,345" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M229,186 C292,186 292,186 356,186" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M216,129 C286,129 286,186 356,186" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M489,186 C537,186 537,186 585,186" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M759,186 C807,186 807,336 855,336" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M719,408 C787,408 787,336 855,336" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M988,336 C1036,336 1036,336 1084,336" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1206,336 C1257,336 1257,459 1308,459" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1196,504 C1252,504 1252,459 1308,459" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M1435,459 C1486,459 1486,459 1537,459" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M260,300 C309,300 309,300 359,300" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M219,354 C289,354 289,300 359,300" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M486,300 C537,300 537,300 588,300" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M486,300 C552,300 552,354 618,354" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M756,300 C805,300 805,450 855,450" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M719,408 C787,408 787,450 855,450" class="ln" marker-end="url(#aralu_u)"/>
+<path d="M988,450 C1039,450 1039,450 1091,450" class="ln" marker-end="url(#aralu_u)"/>
+<rect x="51" y="52" width="182" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_orebauxite.png" x="57" y="56" width="32" height="32" class="px"/>
+<image href="img/ci_minecraft_clay_ball.png" x="91" y="56" width="32" height="32" class="px"/>
+<text x="179" y="76" class="pt">Боксит / глина</text>
+<rect x="68" y="109" width="148" height="40" rx="3" class="pill"/>
+<image href="img/ci_sulfuricacid.png" x="74" y="113" width="32" height="32" class="px"/>
+<text x="162" y="133" class="pt">Серная кислота</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="390" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="422" y="118" class="nm">Химический реактор</text></a><text x="422" y="133" class="ut">эпоха 2 · пар 250</text>
+<rect x="594" y="52" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_aluminumsulfate.png" x="600" y="56" width="32" height="32" class="px"/>
+<text x="692" y="76" class="pt">Р-р сульфата Al</text>
+<rect x="624" y="388" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ammonia.png" x="630" y="392" width="32" height="32" class="px"/>
+<text x="692" y="412" class="pt">Аммиак</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="889" y="190" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="268" class="nm">Химический реактор</text></a><text x="921" y="283" class="ut">эпоха 2 · пар 100</text>
+<rect x="1091" y="202" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_alumina.png" x="1097" y="206" width="32" height="32" class="px"/>
+<text x="1165" y="226" class="pt">Глинозём</text>
+<rect x="1103" y="370" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_railcraft_fuel_coke.png" x="1109" y="374" width="32" height="32" class="px"/>
+<text x="1165" y="394" class="pt">Кокс</text>
+<a href="aluminum_cell.html"><image href="img/aluminum_cell.png" x="1339" y="313" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1371" y="391" class="nm">Электролизная ванна</text></a><text x="1371" y="406" class="ut">эпоха 3</text>
+<rect x="1553" y="325" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_ingotaluminum.png" x="1559" y="329" width="32" height="32" class="px"/>
+<text x="1627" y="349" class="pt">Алюминий</text>
+<rect x="54" y="166" width="175" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_crusheduranium.png" x="60" y="170" width="32" height="32" class="px"/>
+<image href="img/ci_ore_crushedpurifieduranium.png" x="94" y="170" width="32" height="32" class="px"/>
+<text x="179" y="190" class="pt">Урановая руда</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="390" y="154" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="422" y="232" class="nm">Химический реактор</text></a><text x="422" y="247" class="ut">эпоха 2 · пар 250</text>
+<rect x="585" y="166" width="174" height="40" rx="3" class="pill"/>
+<image href="img/ci_uranylsulfate.png" x="591" y="170" width="32" height="32" class="px"/>
+<text x="692" y="190" class="pt">Р-р уранилсульфата</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="889" y="304" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="382" class="nm">Химический реактор</text></a><text x="921" y="397" class="ut">эпоха 2 · пар 100</text>
+<rect x="1084" y="316" width="122" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_yellowcake.png" x="1090" y="320" width="32" height="32" class="px"/>
+<text x="1165" y="340" class="pt">Жёлтый кек</text>
+<rect x="1094" y="484" width="102" height="40" rx="3" class="pill"/>
+<image href="img/ci_hydrogen.png" x="1100" y="488" width="32" height="32" class="px"/>
+<text x="1165" y="508" class="pt">Водород</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="1339" y="427" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1371" y="505" class="nm">Реактор высокого</text><text x="1371" y="520" class="nm">давления</text></a><text x="1371" y="535" class="ut">эпоха 4 · пар 250</text>
+<rect x="1537" y="439" width="141" height="40" rx="3" class="pill"/>
+<image href="img/ci_zavod_uranium_dioxide.png" x="1543" y="443" width="32" height="32" class="px"/>
+<text x="1627" y="463" class="pt">Диоксид урана</text>
+<rect x="24" y="280" width="236" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2_reactoruraniumsimpledepleted.png" x="30" y="284" width="32" height="32" class="px"/>
+<image href="img/ci_ic2_reactoruraniumdualdepleted.png" x="64" y="284" width="32" height="32" class="px"/>
+<image href="img/ci_ic2_reactoruraniumquaddepleted.png" x="98" y="284" width="32" height="32" class="px"/>
+<text x="196" y="304" class="pt">Отработанные ТВЭЛ</text>
+<rect x="64" y="334" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitricacid.png" x="70" y="338" width="32" height="32" class="px"/>
+<text x="162" y="358" class="pt">Азотная кислота</text>
+<a href="hp_reactor.html"><image href="img/mb_hp_reactor.png" x="390" y="268" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="422" y="346" class="nm">Реактор высокого</text><text x="422" y="361" class="nm">давления</text></a><text x="422" y="376" class="ut">эпоха 4 · пар 250</text>
+<rect x="588" y="280" width="168" height="40" rx="3" class="pill"/>
+<image href="img/ci_uranylnitrate.png" x="594" y="284" width="32" height="32" class="px"/>
+<text x="692" y="304" class="pt">Р-р уранилнитрата</text>
+<rect x="618" y="334" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2_itemplutoniumsmall.png" x="624" y="338" width="32" height="32" class="px"/>
+<text x="692" y="358" class="pt">Плутоний</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="889" y="418" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="921" y="496" class="nm">Химический реактор</text></a><text x="921" y="511" class="ut">эпоха 2 · пар 100</text>
+<rect x="1091" y="430" width="108" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2_itemuran238.png" x="1097" y="434" width="32" height="32" class="px"/>
+<text x="1165" y="454" class="pt">Уран-238</text>
+<text x="263" y="68" class="lb">×1 / ×8</text>
+<text x="286" y="96" class="lb">1000 mB</text>
+<text x="568" y="68" class="lb">1000 mB / 500 mB</text>
+<text x="775" y="83" class="lb">1000 mB</text>
+<text x="787" y="311" class="lb">250 mB</text>
+<text x="1065" y="218" class="lb">×2</text>
+<text x="1224" y="230" class="lb">×2</text>
+<text x="1215" y="381" class="lb">×1</text>
+<text x="1525" y="341" class="lb">×1</text>
+<text x="260" y="182" class="lb">×1</text>
+<text x="286" y="153" class="lb">500 mB</text>
+<text x="561" y="182" class="lb">1000 mB</text>
+<text x="782" y="197" class="lb">1000 mB</text>
+<text x="787" y="368" class="lb">250 mB</text>
+<text x="1060" y="332" class="lb">×2</text>
+<text x="1231" y="344" class="lb">×1</text>
+<text x="1223" y="495" class="lb">500 mB</text>
+<text x="1511" y="455" class="lb">×1</text>
+<text x="284" y="296" class="lb">×1</text>
+<text x="254" y="344" class="lb">1000 mB / 2000 mB / 4000 mB</text>
+<text x="562" y="296" class="lb">1000 mB / 2000 mB / 4000 mB</text>
+<text x="585" y="344" class="lb">×2 / ×4 / ×8</text>
+<text x="780" y="311" class="lb">1000 mB</text>
+<text x="787" y="425" class="lb">250 mB</text>
+<text x="1065" y="446" class="lb">×5</text>
+</svg>
+<h2 id="ferment">Брожение, спирт, газы</h2>
+<p>Сусло бродит в закрытой бочке сутки — без машины и энергии; выпарной аппарат гонит брагу на спирт, остаток — барда. Спирт или метанол с дистиллятом — хладагент IC2. Опилки и биомасса дают немного биогаза. Установка Линде делит воздух на азот и жидкий кислород для ракеты и конвертера.</p>
+<svg class="flow" viewBox="0 0 1274 497" style="max-width:1274px" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Брожение, спирт, газы">
+<defs><marker id="arferment" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a3a"/></marker><marker id="adferment" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fa0b8"/></marker></defs>
+<style>.px{image-rendering:pixelated}.nm{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}.nt{fill:#c98a3a;font:11px sans-serif;text-anchor:middle}.ut{fill:#8d8a84;font:11px sans-serif;text-anchor:middle}.lb{fill:#a9a59d;font:11px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#202227;stroke-width:4px}.ln{fill:none;stroke:#c98a3a;stroke-width:1.5;opacity:.8}.ln.d{stroke:#7fa0b8;stroke-dasharray:5 4}.pill{fill:#2a2c31;stroke:#3d4047}.pt{fill:#fff;font:12px sans-serif;text-anchor:middle}.hs{fill:#24262b;stroke:#8d8a84;stroke-dasharray:4 3}.ht{fill:#d6d3cc;font:12px sans-serif;text-anchor:middle}a:hover .nm{fill:#c98a3a}</style>
+<path d="M306,84 C373,84 373,84 441,84" class="ln" marker-end="url(#arferment)"/>
+<path d="M207,138 C324,138 324,84 441,84" class="ln" marker-end="url(#arferment)"/>
+<path d="M552,84 C636,84 636,84 720,84" class="ln" marker-end="url(#arferment)"/>
+<path d="M809,84 C873,84 873,72 938,72" class="ln" marker-end="url(#arferment)"/>
+<path d="M1065,72 C1113,72 1113,72 1161,72" class="ln" marker-end="url(#arferment)"/>
+<path d="M222,285 C338,285 338,285 454,285" class="ln" marker-end="url(#arferment)"/>
+<path d="M259,339 C357,339 357,285 454,285" class="ln" marker-end="url(#arferment)"/>
+<path d="M538,285 C616,285 616,285 694,285" class="ln" marker-end="url(#arferment)"/>
+<path d="M266,399 C334,399 334,399 402,399" class="ln" marker-end="url(#arferment)"/>
+<path d="M591,399 C654,399 654,399 717,399" class="ln" marker-end="url(#arferment)"/>
+<path d="M207,138 C313,138 313,156 420,156" class="ln" marker-end="url(#arferment)"/>
+<path d="M572,156 C647,156 647,156 722,156" class="ln" marker-end="url(#arferment)"/>
+<path d="M572,156 C629,156 629,210 687,210" class="ln" marker-end="url(#arferment)"/>
+<rect x="24" y="64" width="282" height="40" rx="3" class="pill"/>
+<image href="img/ci_minecraft_sugar.png" x="30" y="68" width="32" height="32" class="px"/>
+<image href="img/ci_minecraft_wheat.png" x="64" y="68" width="32" height="32" class="px"/>
+<image href="img/ci_minecraft_potato.png" x="98" y="68" width="32" height="32" class="px"/>
+<text x="219" y="88" class="pt">Сахар / зерно / картошка</text>
+<rect x="123" y="118" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_water.png" x="129" y="122" width="32" height="32" class="px"/>
+<text x="185" y="142" class="pt">Вода</text>
+<rect x="446" y="64" width="101" height="40" rx="4" class="hs"/><text x="496" y="89" class="ht">бочка, сутки</text>
+<rect x="720" y="64" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_brew.png" x="726" y="68" width="32" height="32" class="px"/>
+<text x="784" y="88" class="pt">Брага</text>
+<a href="evaporator.html"><image href="img/mb_evaporator.png" x="969" y="40" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="1001" y="118" class="nm">Выпарной аппарат</text></a><text x="1001" y="133" class="ut">эпоха 2 · пар 250</text>
+<rect x="1161" y="52" width="89" height="40" rx="3" class="pill"/>
+<image href="img/ci_bioethanol.png" x="1167" y="56" width="32" height="32" class="px"/>
+<text x="1225" y="76" class="pt">Спирт</text>
+<rect x="107" y="265" width="115" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2distilledwater.png" x="113" y="269" width="32" height="32" class="px"/>
+<text x="185" y="289" class="pt">Дистиллят</text>
+<rect x="70" y="319" width="189" height="40" rx="3" class="pill"/>
+<image href="img/ci_bioethanol.png" x="76" y="323" width="32" height="32" class="px"/>
+<image href="img/ci_methanol.png" x="110" y="323" width="32" height="32" class="px"/>
+<text x="202" y="343" class="pt">Спирт / метанол</text>
+<a href="mixer.html"><image href="img/mixer.png" x="464" y="253" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="496" y="331" class="nm">Смеситель</text></a><text x="496" y="346" class="ut">эпоха 2</text>
+<rect x="694" y="265" width="141" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2coolant.png" x="700" y="269" width="32" height="32" class="px"/>
+<text x="784" y="289" class="pt">Хладагент IC2</text>
+<rect x="64" y="379" width="202" height="40" rx="3" class="pill"/>
+<image href="img/ci_ore_sawdust.png" x="70" y="383" width="32" height="32" class="px"/>
+<image href="img/ci_biomass.png" x="104" y="383" width="32" height="32" class="px"/>
+<text x="202" y="403" class="pt">Опилки / биомасса</text>
+<a href="chem_reactor.html"><image href="img/mb_chem_reactor.png" x="464" y="367" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="496" y="445" class="nm">Химический реактор</text></a><text x="496" y="460" class="ut">эпоха 2 · пар 50 · вода 250</text>
+<rect x="717" y="379" width="95" height="40" rx="3" class="pill"/>
+<image href="img/ci_ic2biogas.png" x="723" y="383" width="32" height="32" class="px"/>
+<text x="784" y="403" class="pt">Биогаз</text>
+<a href="air_separator.html"><image href="img/mb_air_separator.png" x="464" y="124" width="64" height="64" preserveAspectRatio="xMidYMid meet" class="px"/><text x="496" y="202" class="nm">Воздухоразделительная</text><text x="496" y="217" class="nm">установка Линде</text></a><text x="496" y="232" class="ut">эпоха 4</text>
+<rect x="722" y="136" width="84" height="40" rx="3" class="pill"/>
+<image href="img/ci_nitrogen.png" x="728" y="140" width="32" height="32" class="px"/>
+<text x="784" y="160" class="pt">Азот</text>
+<rect x="687" y="190" width="155" height="40" rx="3" class="pill"/>
+<image href="img/ci_liquidoxygen.png" x="693" y="194" width="32" height="32" class="px"/>
+<text x="784" y="214" class="pt">Жидкий кислород</text>
+<text x="678" y="80" class="lb">125 / 80 mB</text>
+<text x="906" y="69" class="lb">1000 mB</text>
+<text x="1137" y="68" class="lb">150 mB</text>
+<text x="280" y="281" class="lb">1000 mB</text>
+<text x="307" y="329" class="lb">250 mB</text>
+<text x="655" y="281" class="lb">1000 mB</text>
+<text x="368" y="395" class="lb">×1 / 1000 mB</text>
+<text x="685" y="395" class="lb">10 mB / 50 mB</text>
+<text x="367" y="150" class="lb">500 mB</text>
+<text x="685" y="152" class="lb">3000 mB</text>
+<text x="658" y="200" class="lb">1000 mB</text>
+</svg><p class="dim"><i>Значки чужих предметов и жидкостей — оригинальные текстуры модов: <a href="https://www.curseforge.com/minecraft/mc-mods/industrial-craft" rel="nofollow">IndustrialCraft 2</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/railcraft" rel="nofollow">Railcraft</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/forestry" rel="nofollow">Forestry</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/buildcraft" rel="nofollow">BuildCraft</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft" rel="nofollow">Pam&#x27;s HarvestCraft</a>, <a href="https://www.minecraft.net/" rel="nofollow">Minecraft</a>.</i></p></main><footer>Генерирует tools/guide.py из docs/game, MACHINES.md, balance и lang мода. Рецепты — в NEI.</footer></body></html>

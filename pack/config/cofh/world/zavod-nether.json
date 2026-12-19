@@ -1,0 +1,106 @@
+{
+    "sulfide_vein_nether": {
+        "template": {
+            "type": "uniform",
+            "generator": "large-vein",
+            "sparse": true
+        },
+        "block": [
+            {
+                "name": "zavod:ore_sulfide",
+                "weight": 70
+            },
+            {
+                "name": "zavod:ore_pyrite_nether",
+                "weight": 30
+            }
+        ],
+        "material": "minecraft:netherrack",
+        "clusterSize": 400,
+        "numClusters": 1,
+        "chunkChance": 40,
+        "minHeight": 8,
+        "maxHeight": 40,
+        "retrogen": true,
+        "biomeRestriction": "none",
+        "dimensionRestriction": "whitelist",
+        "dimensions": [
+            -1
+        ],
+        "__reason__": "Сульфидная медно-никелевая жила норильского типа (1.57.102, docs/nether.md): магматическая руда у лавового моря Ада (Y 31). 70 % руды (никель + медь + платина, богатство - в камнедробилке RC), 30 % пирита - попутное железо и сера в свинцовую камеру. Жила на 40 чанков, ~400 блоков. Ломать - свинозомби рядом встают (HellOres). Ретроген включён: уже открытые чанки Ада получат жилы."
+    },
+    "cinnabar_nether": {
+        "template": {
+            "type": "uniform",
+            "generator": "cluster"
+        },
+        "block": [
+            {
+                "name": "zavod:ore_cinnabar"
+            }
+        ],
+        "material": "minecraft:netherrack",
+        "clusterSize": 8,
+        "numClusters": 2,
+        "chunkChance": 3,
+        "minHeight": 20,
+        "maxHeight": 45,
+        "retrogen": true,
+        "biomeRestriction": "none",
+        "dimensionRestriction": "whitelist",
+        "dimensions": [
+            -1
+        ],
+        "__reason__": "Киноварь (1.57.102, docs/nether.md): ртуть выносят горячие растворы, гнёзда у лавового моря (Y 20-45). 2 гнезда по ~8 блоков в каждом третьем чанке; блок - 2-3 киновари. Наверху киноварь - только спутник красной руды."
+    },
+    "kiruna_nether": {
+        "template": {
+            "type": "uniform",
+            "generator": "large-vein",
+            "sparse": false
+        },
+        "block": [
+            {
+                "name": "zavod:ore_kiruna"
+            }
+        ],
+        "material": "minecraft:netherrack",
+        "clusterSize": 500,
+        "numClusters": 1,
+        "chunkChance": 30,
+        "minHeight": 45,
+        "maxHeight": 110,
+        "retrogen": true,
+        "biomeRestriction": "none",
+        "dimensionRestriction": "whitelist",
+        "dimensions": [
+            -1
+        ],
+        "__reason__": "Магнетит-апатитовая руда, тип Кируна (1.57.109, docs/nether.md): вулканическая железная руда с апатитом, плотное тело ~500 блоков, 1 на 30 чанков, выше лавового моря (Y 45-110). Камнедробилка RC: 2 дроблёной железной + апатит Forestry (удобрение); дробилка IC2: 2 дроблёной железной; печь: железо, апатит теряется. Ломать - свинозомби встают."
+    },
+    "pitchblende_nether": {
+        "template": {
+            "type": "uniform",
+            "generator": "large-vein",
+            "sparse": true
+        },
+        "block": [
+            {
+                "name": "zavod:ore_pitchblende"
+            }
+        ],
+        "material": "minecraft:netherrack",
+        "clusterSize": 40,
+        "numClusters": 1,
+        "chunkChance": 12,
+        "minHeight": 10,
+        "maxHeight": 60,
+        "retrogen": true,
+        "biomeRestriction": "none",
+        "dimensionRestriction": "whitelist",
+        "dimensions": [
+            -1
+        ],
+        "__reason__": "Урановая смолка (1.57.109, docs/nether.md): гидротермальные жилы ~40 блоков, 1 на 12 чанков, Y 10-60. Вдвое богаче руды IC2: дробилка IC2 и камнедробилка RC - 4 дроблёной урановой руды. Ломать - свинозомби встают."
+    }
+}
