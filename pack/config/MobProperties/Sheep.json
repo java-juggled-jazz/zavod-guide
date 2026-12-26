@@ -1,0 +1,44 @@
+{
+  "_name": "Sheep",
+  "_comment": "MODPACK. Detyonyshi (Age < 0) nichego ne roniayut.",
+  "pre_stats": [],
+  "stats": [],
+  "drops": [
+    {
+      "function": "all",
+      "_comment": "Ovtsa: 5-7 baraniny Pam's, 3-5 kostey (1.57.138; bylo bez myasa, 1-3), sherst' rodnaya",
+      "functions": [
+        {
+          "function": "if_check_nbt_Age>-1",
+          "functions": [
+            {
+              "function": "if_burning",
+              "functions": [
+                {
+                  "function": "add",
+                  "id": "harvestcraft:muttoncookedItem",
+                  "count": "5~7"
+                }
+              ]
+            },
+            {
+              "function": "!if_burning",
+              "functions": [
+                {
+                  "function": "add",
+                  "id": "harvestcraft:muttonrawItem",
+                  "count": "5~7"
+                }
+              ]
+            },
+            {
+              "function": "add",
+              "id": "minecraft:bone",
+              "count": "3~5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
