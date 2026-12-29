@@ -1,0 +1,8 @@
+name = "zavod-1.57.222"
+filename = "zavod-1.57.222.jar"
+side = "both"
+
+[download]
+url = "https://java-juggled-jazz.github.io/zavod-guide/pack/files/mods/zavod-1.57.222.jar"
+hash-format = "sha256"
+hash = "271cf2344c174b9a9ccdc1257092ad6f8363dba84fe6c4c0b7f3e90422a36edc"

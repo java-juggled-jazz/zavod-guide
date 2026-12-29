@@ -1,0 +1,24 @@
+{
+  "_name": "Ozelot",
+  "_comment": "MODPACK. Detyonyshi (Age < 0) nichego ne roniayut.",
+  "pre_stats": [],
+  "stats": [],
+  "drops": [
+    {
+      "function": "all",
+      "_comment": "Otselot: 1-2 kosti (1.57.138)",
+      "functions": [
+        {
+          "function": "if_check_nbt_Age>-1",
+          "functions": [
+            {
+              "function": "add",
+              "id": "minecraft:bone",
+              "count": "1~2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
